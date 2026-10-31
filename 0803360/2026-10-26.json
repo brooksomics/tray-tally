@@ -3,7 +3,7 @@
   "district": "0803360",
   "date": "2026-10-26",
   "firstSeen": "2026-10-27",
-  "lastSeen": "2026-10-28",
+  "lastSeen": "2026-10-31",
   "items": [
     {
       "district": "0803360",
@@ -66,7 +66,7 @@
       "calciumMg": 0,
       "ironMg": 0,
       "flags": [],
-      "ingredients": null
+      "ingredients": "IW Applesauce"
     },
     {
       "district": "0803360",

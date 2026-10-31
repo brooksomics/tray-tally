@@ -3,7 +3,7 @@
   "district": "4808940",
   "date": "2026-10-27",
   "firstSeen": "2026-10-27",
-  "lastSeen": "2026-10-28",
+  "lastSeen": "2026-10-31",
   "items": [
     {
       "district": "4808940",
@@ -66,7 +66,7 @@
       "calciumMg": 41.95,
       "ironMg": 2.44,
       "flags": [],
-      "ingredients": null
+      "ingredients": "WGR Reduced Sodium and Reduced Fat Biscuit Dough (WHOLE WHEAT FLOUR, BUTTERMILK, ENRICHED UNBLEACHED WHEAT FLOUR (WHEAT FLOUR, NIACIN,, IRON AS FERROUS SULFATE, THIAMINE MONONITRATE, ENZYME, RIBOFLAVIN, FOLIC ACID), SKIM MILK,, PALM OIL, MALTODEXTRIN, LEAVENING (SODIUM ALUMINUM PHOSPHATE, BAKING SODA), CONTAINS LESS, THAN 2% OF THE FOLLOWING: SUGAR, MODIFIED CORNSTARCH, POTASSIUM CHLORIDE, NATURAL, FLAVOR (CONTAINS MILK INGREDIENTS), SOYBEAN OIL, ARTIFICIAL FLAVOR, SALT, DATEM, SOY LECITHIN., CONTAINS: MILK, SOY, WHEAT, MAY CONTAIN EGG AND SESAME); Chicken Patty, Breakfast, Breaded (INGREDIENTS: Chicken breast meat with rib meat, water, salt, sodium phosphate, onion powder, garlic powder, modified corn starch., BREADED WITH: Whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), salt, spices, sucrose, dried yeast, garlic powder, BATTERED WITH: Water, whole wheat flour, enriched wheat flour(wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), buttermilk solids (buttermilk powder, whey solids, nonfat dry milk), salt, dextrose, citric acid,, leavening (sodium acid pyrophosphate, sodium bicarbonate, monocalcium phosphate), xanthan gum., PREDUSTED WITH: Whole wheat flour, enriched wheat flour(wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), leavening (sodium bicarbonate, monocalcium phosphate, sodium acid pyrophosphate), salt, spices,, corn starch, garlic powder., )"
     },
     {
       "district": "4808940",
@@ -213,7 +213,7 @@
       "calciumMg": 10,
       "ironMg": 0,
       "flags": [],
-      "ingredients": null
+      "ingredients": "Strawberry Kiwi Juice (100% Fruit Juice (Water sufficient to reconstitute Apple, Pear, Strawberry and Kiwi Juice Concentrates), Natural Flavors and Citric Acid.)"
     },
     {
       "district": "4808940",
@@ -497,13 +497,13 @@
       "category": "CONDIMENT",
       "sourceId": "17196",
       "servingSize": null,
-      "kcal": 13,
+      "kcal": 9,
       "sugarG": 0.91,
       "addedSugarG": 0,
-      "saturatedFatG": 0.04,
+      "saturatedFatG": 0.03,
       "fiberG": 0.67,
       "proteinG": 0.09,
-      "sodiumMg": 15.45,
+      "sodiumMg": 8.68,
       "calciumMg": 6.57,
       "ironMg": 0.25,
       "flags": [],

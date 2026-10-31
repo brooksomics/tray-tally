@@ -3257,15 +3257,15 @@
   },
   "ingredients": {
     "49954": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-10-31",
       "ingredients": "Low Fat 1% White Milk"
     },
     "49955": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-10-31",
       "ingredients": "Skim White Milk"
     },
     "49956": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-10-31",
       "ingredients": "Red Apples"
     },
     "49959": {
@@ -3385,7 +3385,7 @@
       "ingredients": "Tangerines"
     },
     "51348": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-10-31",
       "ingredients": "Oranges"
     },
     "55621": {
@@ -3472,6 +3472,10 @@
       "fetchedAt": "2026-10-22",
       "ingredients": "Corn; Water; Unalted Butter"
     },
+    "77890": {
+      "fetchedAt": "2026-10-31",
+      "ingredients": "IW Applesauce"
+    },
     "78480": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Peas"
@@ -3505,7 +3509,7 @@
       "ingredients": "Seasoned Fries; Sauce, DPS Green Chili (Water; Green Chile Chopped; Canned Whole Tomatoes; Onions; Flour; Vegetable Oil; Fresh Jalapeno; Cilantro; Minced Garlic; Salt; Vegetable Base); Shredded Cheddar Cheese"
     },
     "120530": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-10-31",
       "ingredients": "Cheerios-Honey"
     },
     "120535": {

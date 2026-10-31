@@ -3,7 +3,7 @@
   "district": "0610740",
   "date": "2026-10-28",
   "firstSeen": "2026-10-27",
-  "lastSeen": "2026-10-28",
+  "lastSeen": "2026-10-31",
   "items": [
     {
       "district": "0610740",
@@ -255,7 +255,7 @@
       "calciumMg": 0,
       "ironMg": 0,
       "flags": [],
-      "ingredients": null
+      "ingredients": "Mixed Berries, Cups, Frozen, USDA"
     },
     {
       "district": "0610740",
@@ -276,7 +276,7 @@
       "calciumMg": 223.85,
       "ironMg": 1.39,
       "flags": [],
-      "ingredients": null
+      "ingredients": "Romaine Lettuce, raw; Whole Grain Lavash Bread 8\"x10\", Atoria's; Reduced Fat Shredded Mozzarella; Cheese, Mild Cheddar, Shredded, USDA; Turkey Ham, Turkey Combo Pack FC Sliced; Turkey Salami, Turkey Combo Pack FC Sliced; Turkey Bologna, Turkey Combo Pack FC Sliced"
     },
     {
       "district": "0610740",
@@ -297,7 +297,7 @@
       "calciumMg": 0,
       "ironMg": 0,
       "flags": [],
-      "ingredients": null
+      "ingredients": "Italian Dressing, FF, Gallon Size"
     },
     {
       "district": "0610740",
@@ -339,7 +339,7 @@
       "calciumMg": 87.06,
       "ironMg": 3.44,
       "flags": [],
-      "ingredients": null
+      "ingredients": "WG Cheese Tortellini; Basil Pesto without Pine Nuts"
     },
     {
       "district": "0610740",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generated": "2026-10-28",
+  "generated": "2026-10-31",
   "lenses": [
     "federal",
     "california"
@@ -93,7 +93,7 @@
     },
     "freeSugarsFivePercentShare": {
       "value": 0.05,
-      "note": "Free sugars below 5% of energy: WHO's conditional recommendation, and the UK's for ages 2 and up. Free sugars also count sugars in juice; we only see added sugar, so this comparison is lenient",
+      "note": "Free sugars below 5% of energy: WHO's conditional recommendation, and the UK's for ages 2 and up. Free sugars also count sugars in juice: against added sugar alone this comparison is lenient; the dashboard's free-sugars chart adds juice's sugars",
       "source": "WHO, Guideline: sugars intake for adults and children (2015), p.4: 'WHO suggests a further reduction of the intake of free sugars to below 5% of total energy intake (conditional recommendation)'; SACN, Carbohydrates and Health (2015), S.18: 'should not exceed 5% of total dietary energy for age groups from 2 years upwards'. Read 2026-10-09"
     },
     "japanLunchSodium6to7Per1000KcalMg": {
@@ -132,12 +132,12 @@
     "Applying the weekly <10%-of-calories added-sugar limit to one item, or to an unweighted weekly mean of items offered, is a heuristic, not a compliance finding.",
     "Weekly means are estimates over the items that have data; with under half the items known there is no verdict.",
     "These are menu items offered, not what any child took or ate.",
-    "Null means a value wasn't published (e.g. added sugar for Escondido's white milk) or can't be computed (e.g. 0 kcal).",
+    "Null means a value wasn't published or can't be computed (e.g. 0 kcal).",
     "California lens: ab1264NutrientCriterion only says whether an item is high in saturated fat, sodium or added sugar as AB 1264 defines it. Neither true nor false decides whether it is an ultraprocessed food: that also needs a listed additive, a nonnutritive sweetener is an alternative trigger, and some foods are excluded outright (e.g. Class 1 milk, USDA commodity foods, raw and minimally processed foods). AB 1264 restricts nothing yet: the state defines 'UPF of concern' by 2028-06-01, schools begin phasing them out by 2029-07-01, and school meals exclude them from 2035-07-01.",
     "Items over their meal's federal calorie maximum, or with more added-sugar calories than calories, are flagged 'suspect' (likely data-entry errors) and kept.",
     "A side (not an entrée) with more sodium than its whole K-5 meal may average (lunch 1,110 mg, breakfast 540 mg) is flagged 'suspect_sodium' (a likely data-entry error), kept, and left out of the menu sodium density.",
     "An entrée published at 0 g added sugar with 8 g or more total sugars is flagged 'suspect_added_sugar' (its added sugar was likely not recorded), kept at 0 g, and listed under Worst offenders.",
-    "Three added-sugar values aren't the district's own; each is flagged 'estimated_added_sugar'. Escondido's fat-free chocolate milk (unpublished) and pan dulce (published as 0 g) carry 7 g, the value Del Mar Union publishes for items with matching nutrition facts. Del Mar's Oatmeal Chocolate Chip Bar (published as 0 g) carries the 19 g on its maker's label. A new value from the district replaces the estimate."
+    "Some added-sugar values come from vendor labels or recipes rather than the menu: where a district publishes none, or publishes 0 g for an item whose label shows more. Each is flagged 'estimated_added_sugar'. Where the labels confirm a published 0 g, the item keeps 0 g and isn't flagged 'suspect_added_sugar'. An estimate can also give total sugars where a juice is published at 0 g (from USDA FoodData Central). A new value from the district replaces the estimate. Each value and its source is listed in districts.json."
   ],
   "districts": [
     {
@@ -181,19 +181,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -339,19 +339,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -497,19 +497,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -678,19 +678,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -836,19 +836,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -994,19 +994,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -1154,19 +1154,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -1312,19 +1312,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -1472,19 +1472,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -1630,19 +1630,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -1790,19 +1790,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -1948,19 +1948,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -2106,19 +2106,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -2266,19 +2266,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -2424,19 +2424,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -2468,19 +2468,19 @@
                   "servingSize": "Each/6 oz. ",
                   "kcal": 433.036,
                   "sugarG": 21.958,
-                  "addedSugarG": 0,
+                  "addedSugarG": 19,
                   "saturatedFatG": 13.022,
                   "fiberG": 2.931,
                   "proteinG": 7.413,
                   "sodiumMg": 507.026,
                   "flags": [
-                    "suspect_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 247.25,
                   "ironMg": 1.263,
-                  "addedSugarShareKcal": 0,
-                  "ahaShare": 0,
-                  "overMealLimit": false,
+                  "addedSugarShareKcal": 0.176,
+                  "ahaShare": 0.76,
+                  "overMealLimit": true,
                   "entree": true,
                   "ab1264NutrientCriterion": true
                 },
@@ -2584,19 +2584,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -2742,19 +2742,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -2902,19 +2902,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -3060,19 +3060,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -3220,19 +3220,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -3378,19 +3378,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -3536,19 +3536,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -3696,19 +3696,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -3854,19 +3854,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -4012,19 +4012,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -4056,19 +4056,19 @@
                   "servingSize": "Each/6 oz. ",
                   "kcal": 433.036,
                   "sugarG": 21.958,
-                  "addedSugarG": 0,
+                  "addedSugarG": 19,
                   "saturatedFatG": 13.022,
                   "fiberG": 2.931,
                   "proteinG": 7.413,
                   "sodiumMg": 507.026,
                   "flags": [
-                    "suspect_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 247.25,
                   "ironMg": 1.263,
-                  "addedSugarShareKcal": 0,
-                  "ahaShare": 0,
-                  "overMealLimit": false,
+                  "addedSugarShareKcal": 0.176,
+                  "ahaShare": 0.76,
+                  "overMealLimit": true,
                   "entree": true,
                   "ab1264NutrientCriterion": true
                 },
@@ -4172,19 +4172,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -4330,19 +4330,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -4490,19 +4490,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -4648,7 +4648,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -4656,11 +4656,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -4808,7 +4808,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -4816,11 +4816,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -4966,7 +4966,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -4974,11 +4974,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -5124,7 +5124,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -5132,11 +5132,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -5284,7 +5284,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -5292,11 +5292,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -5444,7 +5444,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -5452,11 +5452,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -5602,7 +5602,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -5610,11 +5610,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -5762,7 +5762,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -5770,11 +5770,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -5920,7 +5920,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -5928,11 +5928,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -6080,7 +6080,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -6088,11 +6088,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -6238,7 +6238,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -6246,11 +6246,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -6396,7 +6396,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -6404,11 +6404,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -6556,7 +6556,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -6564,11 +6564,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -6716,7 +6716,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -6724,11 +6724,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -6874,7 +6874,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -6882,11 +6882,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -7034,7 +7034,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -7042,11 +7042,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -7192,7 +7192,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -7200,11 +7200,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -7352,7 +7352,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -7360,11 +7360,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -7512,7 +7512,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -7520,11 +7520,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -7672,7 +7672,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -7680,11 +7680,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -7830,7 +7830,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -7838,11 +7838,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -7988,7 +7988,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -7996,11 +7996,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -8148,7 +8148,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -8156,11 +8156,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -8302,88 +8302,88 @@
               "week": "2026-08-17",
               "basis": "estimate",
               "items": 29,
-              "coverage": 0.862,
-              "meanAddedSugarShareKcal": 0.134,
+              "coverage": 1,
+              "meanAddedSugarShareKcal": 0.115,
               "under10Percent": false
             },
             {
               "week": "2026-08-24",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.857,
-              "meanAddedSugarShareKcal": 0.124,
+              "coverage": 1,
+              "meanAddedSugarShareKcal": 0.106,
               "under10Percent": false
             },
             {
               "week": "2026-08-31",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.857,
-              "meanAddedSugarShareKcal": 0.131,
+              "coverage": 1,
+              "meanAddedSugarShareKcal": 0.113,
               "under10Percent": false
             },
             {
               "week": "2026-09-07",
               "basis": "estimate",
               "items": 28,
-              "coverage": 0.857,
-              "meanAddedSugarShareKcal": 0.122,
+              "coverage": 1,
+              "meanAddedSugarShareKcal": 0.111,
               "under10Percent": false
             },
             {
               "week": "2026-09-14",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.857,
-              "meanAddedSugarShareKcal": 0.131,
+              "coverage": 1,
+              "meanAddedSugarShareKcal": 0.113,
               "under10Percent": false
             },
             {
               "week": "2026-09-21",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.857,
-              "meanAddedSugarShareKcal": 0.124,
+              "coverage": 1,
+              "meanAddedSugarShareKcal": 0.111,
               "under10Percent": false
             },
             {
               "week": "2026-09-28",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.829,
-              "meanAddedSugarShareKcal": 0.136,
+              "coverage": 0.971,
+              "meanAddedSugarShareKcal": 0.116,
               "under10Percent": false
             },
             {
               "week": "2026-10-05",
               "basis": "estimate",
               "items": 21,
-              "coverage": 0.857,
-              "meanAddedSugarShareKcal": 0.152,
+              "coverage": 1,
+              "meanAddedSugarShareKcal": 0.131,
               "under10Percent": false
             },
             {
               "week": "2026-10-12",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.829,
-              "meanAddedSugarShareKcal": 0.136,
+              "coverage": 0.971,
+              "meanAddedSugarShareKcal": 0.116,
               "under10Percent": false
             },
             {
               "week": "2026-10-19",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.829,
-              "meanAddedSugarShareKcal": 0.134,
+              "coverage": 0.971,
+              "meanAddedSugarShareKcal": 0.115,
               "under10Percent": false
             },
             {
               "week": "2026-10-26",
               "basis": "estimate",
               "items": 35,
-              "coverage": 0.829,
-              "meanAddedSugarShareKcal": 0.136,
+              "coverage": 0.971,
+              "meanAddedSugarShareKcal": 0.116,
               "under10Percent": false
             }
           ]
@@ -8406,19 +8406,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -8736,19 +8736,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -9005,19 +9005,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -9247,19 +9247,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -9575,19 +9575,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -9863,19 +9863,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -10193,19 +10193,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -10485,19 +10485,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -10727,19 +10727,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -10994,19 +10994,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -11324,19 +11324,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -11587,19 +11587,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -11835,19 +11835,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -12100,19 +12100,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -12386,19 +12386,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -12651,19 +12651,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -12674,18 +12674,18 @@
                   "servingSize": "Each",
                   "kcal": 310,
                   "sugarG": 10,
-                  "addedSugarG": 0,
+                  "addedSugarG": 8,
                   "saturatedFatG": 1.5,
                   "fiberG": 4,
                   "proteinG": 15,
                   "sodiumMg": 710,
                   "flags": [
-                    "suspect_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 100,
                   "ironMg": 1.44,
-                  "addedSugarShareKcal": 0,
-                  "ahaShare": 0,
+                  "addedSugarShareKcal": 0.103,
+                  "ahaShare": 0.32,
                   "overMealLimit": false,
                   "entree": true,
                   "ab1264NutrientCriterion": true
@@ -12793,7 +12793,7 @@
                   "proteinG": 27.099,
                   "sodiumMg": 749.24,
                   "flags": [
-                    "suspect_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 484.615,
                   "ironMg": 2.529,
@@ -12945,19 +12945,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -13166,19 +13166,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -13363,18 +13363,18 @@
                   "servingSize": "Serving",
                   "kcal": 382.87,
                   "sugarG": 8.069,
-                  "addedSugarG": 0,
+                  "addedSugarG": 4,
                   "saturatedFatG": 2,
                   "fiberG": 5.05,
                   "proteinG": 27.119,
                   "sodiumMg": 973.331,
                   "flags": [
-                    "suspect_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 172.831,
                   "ironMg": 3.325,
-                  "addedSugarShareKcal": 0,
-                  "ahaShare": 0,
+                  "addedSugarShareKcal": 0.042,
+                  "ahaShare": 0.16,
                   "overMealLimit": false,
                   "entree": true,
                   "ab1264NutrientCriterion": true
@@ -13456,19 +13456,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -13723,19 +13723,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -14030,19 +14030,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -14280,19 +14280,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -14522,19 +14522,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -14873,19 +14873,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -15161,19 +15161,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -15493,19 +15493,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -15785,19 +15785,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -16027,19 +16027,19 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
                   "sodiumMg": 150.006,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
                   "calciumMg": 349.998,
                   "ironMg": 0,
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -16294,7 +16294,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -16302,11 +16302,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -16624,7 +16624,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -16632,11 +16632,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -16887,7 +16887,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -16895,11 +16895,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -17135,7 +17135,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -17143,11 +17143,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -17400,7 +17400,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -17408,11 +17408,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -17730,7 +17730,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -17738,11 +17738,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -18039,7 +18039,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -18047,11 +18047,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -18304,7 +18304,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -18312,11 +18312,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -18594,7 +18594,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -18602,11 +18602,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -18884,7 +18884,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -18892,11 +18892,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -19191,7 +19191,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -19199,11 +19199,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -19462,7 +19462,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -19470,11 +19470,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -19750,7 +19750,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -19758,11 +19758,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -20189,7 +20189,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -20197,11 +20197,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -20500,7 +20500,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -20508,11 +20508,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -20878,7 +20878,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -20886,11 +20886,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -21191,7 +21191,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -21199,11 +21199,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -21456,7 +21456,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -21464,11 +21464,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -21813,7 +21813,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -21821,11 +21821,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -22166,7 +22166,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -22174,11 +22174,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -22429,7 +22429,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -22437,11 +22437,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -22721,7 +22721,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -22729,11 +22729,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -23009,7 +23009,7 @@
                   "servingSize": "EACH",
                   "kcal": 120.204,
                   "sugarG": 13.994,
-                  "addedSugarG": null,
+                  "addedSugarG": 0,
                   "saturatedFatG": 1.497,
                   "fiberG": 0,
                   "proteinG": 11,
@@ -23017,11 +23017,11 @@
                   "calciumMg": 349.998,
                   "ironMg": 0,
                   "flags": [
-                    "missing_added_sugar"
+                    "estimated_added_sugar"
                   ],
-                  "addedSugarShareKcal": null,
-                  "ahaShare": null,
-                  "overMealLimit": null,
+                  "addedSugarShareKcal": 0,
+                  "ahaShare": 0,
+                  "overMealLimit": false,
                   "entree": false,
                   "ab1264NutrientCriterion": true
                 },
@@ -23333,88 +23333,88 @@
               "week": "2026-08-17",
               "basis": "estimate",
               "items": 53,
-              "coverage": 0.811,
-              "meanAddedSugarShareKcal": 0.066,
+              "coverage": 0.887,
+              "meanAddedSugarShareKcal": 0.061,
               "under10Percent": true
             },
             {
               "week": "2026-08-24",
               "basis": "estimate",
               "items": 64,
-              "coverage": 0.797,
-              "meanAddedSugarShareKcal": 0.08,
+              "coverage": 0.875,
+              "meanAddedSugarShareKcal": 0.073,
               "under10Percent": true
             },
             {
               "week": "2026-08-31",
               "basis": "estimate",
               "items": 63,
-              "coverage": 0.825,
-              "meanAddedSugarShareKcal": 0.056,
+              "coverage": 0.905,
+              "meanAddedSugarShareKcal": 0.051,
               "under10Percent": true
             },
             {
               "week": "2026-09-07",
               "basis": "estimate",
               "items": 48,
-              "coverage": 0.813,
-              "meanAddedSugarShareKcal": 0.058,
+              "coverage": 0.896,
+              "meanAddedSugarShareKcal": 0.056,
               "under10Percent": true
             },
             {
               "week": "2026-09-14",
               "basis": "estimate",
               "items": 64,
-              "coverage": 0.813,
-              "meanAddedSugarShareKcal": 0.063,
+              "coverage": 0.891,
+              "meanAddedSugarShareKcal": 0.057,
               "under10Percent": true
             },
             {
               "week": "2026-09-21",
               "basis": "estimate",
               "items": 64,
-              "coverage": 0.797,
-              "meanAddedSugarShareKcal": 0.08,
+              "coverage": 0.875,
+              "meanAddedSugarShareKcal": 0.073,
               "under10Percent": true
             },
             {
               "week": "2026-09-28",
               "basis": "estimate",
               "items": 65,
-              "coverage": 0.815,
-              "meanAddedSugarShareKcal": 0.07,
+              "coverage": 0.892,
+              "meanAddedSugarShareKcal": 0.064,
               "under10Percent": true
             },
             {
               "week": "2026-10-05",
               "basis": "estimate",
               "items": 39,
-              "coverage": 0.821,
-              "meanAddedSugarShareKcal": 0.059,
+              "coverage": 0.897,
+              "meanAddedSugarShareKcal": 0.054,
               "under10Percent": true
             },
             {
               "week": "2026-10-12",
               "basis": "estimate",
               "items": 72,
-              "coverage": 0.792,
-              "meanAddedSugarShareKcal": 0.071,
+              "coverage": 0.861,
+              "meanAddedSugarShareKcal": 0.066,
               "under10Percent": true
             },
             {
               "week": "2026-10-19",
               "basis": "estimate",
               "items": 73,
-              "coverage": 0.753,
-              "meanAddedSugarShareKcal": 0.089,
+              "coverage": 0.822,
+              "meanAddedSugarShareKcal": 0.082,
               "under10Percent": true
             },
             {
               "week": "2026-10-26",
               "basis": "estimate",
               "items": 69,
-              "coverage": 0.826,
-              "meanAddedSugarShareKcal": 0.065,
+              "coverage": 0.899,
+              "meanAddedSugarShareKcal": 0.06,
               "under10Percent": true
             }
           ]
@@ -24014,13 +24014,15 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
                   "proteinG": 1.004,
                   "sodiumMg": 0,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
                   "addedSugarShareKcal": 0,
@@ -24637,13 +24639,15 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
                   "proteinG": 1.004,
                   "sodiumMg": 0,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
                   "addedSugarShareKcal": 0,
@@ -25260,13 +25264,15 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
                   "proteinG": 1.004,
                   "sodiumMg": 0,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
                   "addedSugarShareKcal": 0,
@@ -25883,13 +25889,15 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
                   "proteinG": 1.004,
                   "sodiumMg": 0,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
                   "addedSugarShareKcal": 0,
@@ -26394,13 +26402,15 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
                   "proteinG": 1.004,
                   "sodiumMg": 0,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
                   "addedSugarShareKcal": 0,
@@ -27017,13 +27027,15 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
                   "proteinG": 1.004,
                   "sodiumMg": 0,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
                   "addedSugarShareKcal": 0,
@@ -27640,13 +27652,15 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
                   "proteinG": 1.004,
                   "sodiumMg": 0,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
                   "addedSugarShareKcal": 0,
@@ -28263,7 +28277,7 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
@@ -28271,7 +28285,9 @@
                   "sodiumMg": 0,
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -28886,7 +28902,7 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
@@ -28894,7 +28910,9 @@
                   "sodiumMg": 0,
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -29397,7 +29415,7 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
@@ -29405,7 +29423,9 @@
                   "sodiumMg": 0,
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -30020,7 +30040,7 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
@@ -30028,7 +30048,9 @@
                   "sodiumMg": 0,
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -30643,7 +30665,7 @@
                   "sourceId": "41",
                   "servingSize": "Each (4oz)",
                   "kcal": 60,
-                  "sugarG": 0,
+                  "sugarG": 10,
                   "addedSugarG": 0,
                   "saturatedFatG": 0,
                   "fiberG": 0.249,
@@ -30651,7 +30673,9 @@
                   "sodiumMg": 0,
                   "calciumMg": 12.45,
                   "ironMg": 0.212,
-                  "flags": [],
+                  "flags": [
+                    "estimated_added_sugar"
+                  ],
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -50830,7 +50854,7 @@
                   "calciumMg": 0,
                   "ironMg": 0,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "Mixed Berries, Cups, Frozen, USDA",
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -50852,7 +50876,7 @@
                   "calciumMg": 223.85,
                   "ironMg": 1.39,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "Romaine Lettuce, raw; Whole Grain Lavash Bread 8\"x10\", Atoria's; Reduced Fat Shredded Mozzarella; Cheese, Mild Cheddar, Shredded, USDA; Turkey Ham, Turkey Combo Pack FC Sliced; Turkey Salami, Turkey Combo Pack FC Sliced; Turkey Bologna, Turkey Combo Pack FC Sliced",
                   "addedSugarShareKcal": 0.008,
                   "ahaShare": 0.02,
                   "overMealLimit": false,
@@ -50874,7 +50898,7 @@
                   "calciumMg": 0,
                   "ironMg": 0,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "Italian Dressing, FF, Gallon Size",
                   "addedSugarShareKcal": 0.533,
                   "ahaShare": 0.08,
                   "overMealLimit": false,
@@ -50918,7 +50942,7 @@
                   "calciumMg": 87.06,
                   "ironMg": 3.44,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "WG Cheese Tortellini; Basil Pesto without Pine Nuts",
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -51047,18 +51071,18 @@
                   "category": "ENTREE",
                   "sourceId": "237438",
                   "servingSize": null,
-                  "kcal": 290,
+                  "kcal": 380,
                   "sugarG": 6,
                   "addedSugarG": 3,
-                  "saturatedFatG": 1,
+                  "saturatedFatG": 5.5,
                   "fiberG": 8,
                   "proteinG": 13,
-                  "sodiumMg": 450,
+                  "sodiumMg": 640,
                   "calciumMg": 113,
                   "ironMg": 3,
                   "flags": [],
                   "ingredients": "Chipotle Black Bean Burger Patty; Bun, Hamburger, 3.5\"",
-                  "addedSugarShareKcal": 0.041,
+                  "addedSugarShareKcal": 0.032,
                   "ahaShare": 0.12,
                   "overMealLimit": false,
                   "entree": true,
@@ -55746,7 +55770,7 @@
                   "calciumMg": 41.95,
                   "ironMg": 2.44,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "WGR Reduced Sodium and Reduced Fat Biscuit Dough (WHOLE WHEAT FLOUR, BUTTERMILK, ENRICHED UNBLEACHED WHEAT FLOUR (WHEAT FLOUR, NIACIN,, IRON AS FERROUS SULFATE, THIAMINE MONONITRATE, ENZYME, RIBOFLAVIN, FOLIC ACID), SKIM MILK,, PALM OIL, MALTODEXTRIN, LEAVENING (SODIUM ALUMINUM PHOSPHATE, BAKING SODA), CONTAINS LESS, THAN 2% OF THE FOLLOWING: SUGAR, MODIFIED CORNSTARCH, POTASSIUM CHLORIDE, NATURAL, FLAVOR (CONTAINS MILK INGREDIENTS), SOYBEAN OIL, ARTIFICIAL FLAVOR, SALT, DATEM, SOY LECITHIN., CONTAINS: MILK, SOY, WHEAT, MAY CONTAIN EGG AND SESAME); Chicken Patty, Breakfast, Breaded (INGREDIENTS: Chicken breast meat with rib meat, water, salt, sodium phosphate, onion powder, garlic powder, modified corn starch., BREADED WITH: Whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), salt, spices, sucrose, dried yeast, garlic powder, BATTERED WITH: Water, whole wheat flour, enriched wheat flour(wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), buttermilk solids (buttermilk powder, whey solids, nonfat dry milk), salt, dextrose, citric acid,, leavening (sodium acid pyrophosphate, sodium bicarbonate, monocalcium phosphate), xanthan gum., PREDUSTED WITH: Whole wheat flour, enriched wheat flour(wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), leavening (sodium bicarbonate, monocalcium phosphate, sodium acid pyrophosphate), salt, spices,, corn starch, garlic powder., )",
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -55900,7 +55924,7 @@
                   "calciumMg": 10,
                   "ironMg": 0,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "Strawberry Kiwi Juice (100% Fruit Juice (Water sufficient to reconstitute Apple, Pear, Strawberry and Kiwi Juice Concentrates), Natural Flavors and Citric Acid.)",
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -62762,13 +62786,13 @@
                   "category": "CONDIMENT",
                   "sourceId": "17196",
                   "servingSize": null,
-                  "kcal": 13,
+                  "kcal": 9,
                   "sugarG": 0.91,
                   "addedSugarG": 0,
-                  "saturatedFatG": 0.04,
+                  "saturatedFatG": 0.03,
                   "fiberG": 0.67,
                   "proteinG": 0.09,
-                  "sodiumMg": 15.45,
+                  "sodiumMg": 8.68,
                   "calciumMg": 6.57,
                   "ironMg": 0.25,
                   "flags": [],
@@ -62777,7 +62801,7 @@
                   "ahaShare": 0,
                   "overMealLimit": false,
                   "entree": false,
-                  "ab1264NutrientCriterion": true
+                  "ab1264NutrientCriterion": false
                 },
                 {
                   "item": "Seasoned Corn / Elotes sazonados",
@@ -66345,7 +66369,7 @@
                   "calciumMg": 114.29,
                   "ironMg": 1.91,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "Beef Sausage & Cheese Bagel 26-27",
                   "addedSugarShareKcal": 0.063,
                   "ahaShare": 0.12,
                   "overMealLimit": false,
@@ -76358,7 +76382,7 @@
                   "calciumMg": 0,
                   "ironMg": 0,
                   "flags": [],
-                  "ingredients": null,
+                  "ingredients": "IW Applesauce",
                   "addedSugarShareKcal": 0,
                   "ahaShare": 0,
                   "overMealLimit": false,
@@ -109128,28 +109152,6 @@
                   "ab1264NutrientCriterion": true
                 },
                 {
-                  "item": "Grape PB&J Sandwich & Cheese Stick",
-                  "category": "ENTREE",
-                  "sourceId": "167493",
-                  "servingSize": null,
-                  "kcal": 380,
-                  "sugarG": 15,
-                  "addedSugarG": 12,
-                  "saturatedFatG": 6.5,
-                  "fiberG": 4,
-                  "proteinG": 15,
-                  "sodiumMg": 470,
-                  "calciumMg": 263,
-                  "ironMg": 1,
-                  "flags": [],
-                  "ingredients": "PB&J Sandwich (Peanut Butter: Peanuts, Sugar, Contains 2% Or Less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed And Soybean), Mono And Diglycerides, Salt. Bread: Unbleached Whole Wheat Flour, Enriched Unbleached Flour (Wheat Flour, Malted Barley Flour, Niacin, Ferrous Sulfate, Thiamin Mononitrate, Riboflavin, Folic Acid), Water, Sugar, Yeast, Contains 2% Or Less of: Wheat Gluten, Soybean Oil, Salt, Dough Conditioners (Mono And Diglycerides, Sodium Stearoyl Lactylate, Datem, Enzymes, Ascorbic Acid, Calcium Peroxide). Grape Jelly: Sugar, Grape Juice, Contains 2% Or Less of: Pectin, Citric Acid, Potassium Sorbate (Preservative).); String Cheese (Pasteurized Part-Skim Milk, Cheese Cultures, Salt, Enzymes)",
-                  "addedSugarShareKcal": 0.126,
-                  "ahaShare": 0.48,
-                  "overMealLimit": true,
-                  "entree": true,
-                  "ab1264NutrientCriterion": true
-                },
-                {
                   "item": "Honey Mustard",
                   "category": "CONDIMENTS",
                   "sourceId": "147790",
@@ -109326,28 +109328,6 @@
                   "ab1264NutrientCriterion": false
                 },
                 {
-                  "item": "PB & Honey Sandwich & Cheese Stick",
-                  "category": "ENTREE",
-                  "sourceId": "242576",
-                  "servingSize": null,
-                  "kcal": 380,
-                  "sugarG": 16,
-                  "addedSugarG": 13,
-                  "saturatedFatG": 6.5,
-                  "fiberG": 4,
-                  "proteinG": 15,
-                  "sodiumMg": 470,
-                  "calciumMg": 263,
-                  "ironMg": 1,
-                  "flags": [],
-                  "ingredients": "PB & Honey Sandwich (PEANUT BUTTER: PEANUTS, SUGAR, CONTAINS 2% OR LESS OF: MOLASSES, FULLY HYDROGENATED VEGETABLE OILS (RAPESEED AND SOYBEAN), MONO AND DIGLYCERIDES, SALT. BREAD: UNBLEACHED WHOLE WHEAT FLOUR, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, SUGAR, YEAST, CONTAINS 2% OR LESS OF: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONER (MONO AND DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, DATEM, ASCORBIC ACID, ENZYMES, CALCIUM PEROXIDE). HONEY SPREAD: SUGAR, WATER, HONEY, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE), NATURAL FLAVOR, CALCIUM CHLORIDE.); String Cheese (Pasteurized Part-Skim Milk, Cheese Cultures, Salt, Enzymes)",
-                  "addedSugarShareKcal": 0.137,
-                  "ahaShare": 0.52,
-                  "overMealLimit": true,
-                  "entree": true,
-                  "ab1264NutrientCriterion": true
-                },
-                {
                   "item": "Peanut Butter & Honey Sandwich",
                   "category": "ENTREE",
                   "sourceId": "242551",
@@ -109364,6 +109344,72 @@
                   "flags": [],
                   "ingredients": "PB & Honey Sandwich (PEANUT BUTTER: PEANUTS, SUGAR, CONTAINS 2% OR LESS OF: MOLASSES, FULLY HYDROGENATED VEGETABLE OILS (RAPESEED AND SOYBEAN), MONO AND DIGLYCERIDES, SALT. BREAD: UNBLEACHED WHOLE WHEAT FLOUR, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, SUGAR, YEAST, CONTAINS 2% OR LESS OF: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONER (MONO AND DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, DATEM, ASCORBIC ACID, ENZYMES, CALCIUM PEROXIDE). HONEY SPREAD: SUGAR, WATER, HONEY, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE), NATURAL FLAVOR, CALCIUM CHLORIDE.)",
                   "addedSugarShareKcal": 0.173,
+                  "ahaShare": 0.52,
+                  "overMealLimit": true,
+                  "entree": true,
+                  "ab1264NutrientCriterion": true
+                },
+                {
+                  "item": "Pre-K Grape PB&J & Cheese Stick",
+                  "category": "ENTREE",
+                  "sourceId": "256218",
+                  "servingSize": null,
+                  "kcal": 380,
+                  "sugarG": 14,
+                  "addedSugarG": 12,
+                  "saturatedFatG": 7,
+                  "fiberG": 4,
+                  "proteinG": 16,
+                  "sodiumMg": 470,
+                  "calciumMg": 243,
+                  "ironMg": 1,
+                  "flags": [],
+                  "ingredients": "PB&J Sandwich (Peanut Butter: Peanuts, Sugar, Contains 2% Or Less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed And Soybean), Mono And Diglycerides, Salt. Bread: Unbleached Whole Wheat Flour, Enriched Unbleached Flour (Wheat Flour, Malted Barley Flour, Niacin, Ferrous Sulfate, Thiamin Mononitrate, Riboflavin, Folic Acid), Water, Sugar, Yeast, Contains 2% Or Less of: Wheat Gluten, Soybean Oil, Salt, Dough Conditioners (Mono And Diglycerides, Sodium Stearoyl Lactylate, Datem, Enzymes, Ascorbic Acid, Calcium Peroxide). Grape Jelly: Sugar, Grape Juice, Contains 2% Or Less of: Pectin, Citric Acid, Potassium Sorbate (Preservative).); String Cheese (Pasteurized Part-Skim Milk, Cheese Cultures, Salt, Enzymes)",
+                  "addedSugarShareKcal": 0.126,
+                  "ahaShare": 0.48,
+                  "overMealLimit": true,
+                  "entree": true,
+                  "ab1264NutrientCriterion": true
+                },
+                {
+                  "item": "Pre-K PB & Honey & Cheese Stick",
+                  "category": "ENTREE",
+                  "sourceId": "256219",
+                  "servingSize": null,
+                  "kcal": 380,
+                  "sugarG": 15,
+                  "addedSugarG": 13,
+                  "saturatedFatG": 7,
+                  "fiberG": 4,
+                  "proteinG": 16,
+                  "sodiumMg": 470,
+                  "calciumMg": 243,
+                  "ironMg": 1,
+                  "flags": [],
+                  "ingredients": "PB & Honey Sandwich (PEANUT BUTTER: PEANUTS, SUGAR, CONTAINS 2% OR LESS OF: MOLASSES, FULLY HYDROGENATED VEGETABLE OILS (RAPESEED AND SOYBEAN), MONO AND DIGLYCERIDES, SALT. BREAD: UNBLEACHED WHOLE WHEAT FLOUR, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, SUGAR, YEAST, CONTAINS 2% OR LESS OF: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONER (MONO AND DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, DATEM, ASCORBIC ACID, ENZYMES, CALCIUM PEROXIDE). HONEY SPREAD: SUGAR, WATER, HONEY, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE), NATURAL FLAVOR, CALCIUM CHLORIDE.); String Cheese (Pasteurized Part-Skim Milk, Cheese Cultures, Salt, Enzymes)",
+                  "addedSugarShareKcal": 0.137,
+                  "ahaShare": 0.52,
+                  "overMealLimit": true,
+                  "entree": true,
+                  "ab1264NutrientCriterion": true
+                },
+                {
+                  "item": "Pre-K Strawberry PB&J & Cheese Stick",
+                  "category": "ENTREE",
+                  "sourceId": "256220",
+                  "servingSize": null,
+                  "kcal": 380,
+                  "sugarG": 14,
+                  "addedSugarG": 13,
+                  "saturatedFatG": 7,
+                  "fiberG": 4,
+                  "proteinG": 16,
+                  "sodiumMg": 470,
+                  "calciumMg": 244,
+                  "ironMg": 1,
+                  "flags": [],
+                  "ingredients": "Strawberry PB&J Sandwich (PEANUT BUTTER: PEANUTS, SUGAR, CONTAINS 2% OR LESS OF:, MOLASSES, FULLY HYDROGENATED VEGETABLE OILS (RAPESEED AND SOYBEAN), MONO AND DIGLYCERIDES, SALT. BREAD: UNBLEACHED WHOLE WHEAT FLOUR, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID),, WATER, SUGAR, YEAST, CONTAINS 2% OR LESS OF: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONER (MONO AND DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, DATEM, ENZYMES, ASCORBIC ACID, CALCIUM PEROXIDE. STRAWBERRY JAM: SUGAR, STRAWBERRIES, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE).SUGAR, STRAWBERRIES, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE)); String Cheese (Pasteurized Part-Skim Milk, Cheese Cultures, Salt, Enzymes)",
+                  "addedSugarShareKcal": 0.137,
                   "ahaShare": 0.52,
                   "overMealLimit": true,
                   "entree": true,
@@ -109562,28 +109608,6 @@
                   "flags": [],
                   "ingredients": "Strawberry PB&J Sandwich (PEANUT BUTTER: PEANUTS, SUGAR, CONTAINS 2% OR LESS OF:, MOLASSES, FULLY HYDROGENATED VEGETABLE OILS (RAPESEED AND SOYBEAN), MONO AND DIGLYCERIDES, SALT. BREAD: UNBLEACHED WHOLE WHEAT FLOUR, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID),, WATER, SUGAR, YEAST, CONTAINS 2% OR LESS OF: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONER (MONO AND DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, DATEM, ENZYMES, ASCORBIC ACID, CALCIUM PEROXIDE. STRAWBERRY JAM: SUGAR, STRAWBERRIES, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE).SUGAR, STRAWBERRIES, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE))",
                   "addedSugarShareKcal": 0.173,
-                  "ahaShare": 0.52,
-                  "overMealLimit": true,
-                  "entree": true,
-                  "ab1264NutrientCriterion": true
-                },
-                {
-                  "item": "Strawberry PB&J Sandwich & Cheese Stick",
-                  "category": "ENTREE",
-                  "sourceId": "242575",
-                  "servingSize": null,
-                  "kcal": 380,
-                  "sugarG": 15,
-                  "addedSugarG": 13,
-                  "saturatedFatG": 6.5,
-                  "fiberG": 4,
-                  "proteinG": 15,
-                  "sodiumMg": 470,
-                  "calciumMg": 264,
-                  "ironMg": 1,
-                  "flags": [],
-                  "ingredients": "Strawberry PB&J Sandwich (PEANUT BUTTER: PEANUTS, SUGAR, CONTAINS 2% OR LESS OF:, MOLASSES, FULLY HYDROGENATED VEGETABLE OILS (RAPESEED AND SOYBEAN), MONO AND DIGLYCERIDES, SALT. BREAD: UNBLEACHED WHOLE WHEAT FLOUR, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID),, WATER, SUGAR, YEAST, CONTAINS 2% OR LESS OF: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONER (MONO AND DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, DATEM, ENZYMES, ASCORBIC ACID, CALCIUM PEROXIDE. STRAWBERRY JAM: SUGAR, STRAWBERRIES, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE).SUGAR, STRAWBERRIES, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE)); String Cheese (Pasteurized Part-Skim Milk, Cheese Cultures, Salt, Enzymes)",
-                  "addedSugarShareKcal": 0.137,
                   "ahaShare": 0.52,
                   "overMealLimit": true,
                   "entree": true,
