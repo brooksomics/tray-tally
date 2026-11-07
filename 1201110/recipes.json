@@ -2351,7 +2351,7 @@
       }
     },
     "242569": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 242569,
         "recipeServingID": 242569,
@@ -2370,7 +2370,11 @@
         "protein": 18,
         "proteinUOM": "g",
         "sodium": 230,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 10,
+        "calciumUOM": "mg",
+        "iron": 1.5,
+        "ironUOM": "mg"
       }
     },
     "242572": {
@@ -2482,7 +2486,7 @@
       }
     },
     "242579": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 242579,
         "recipeServingID": 242579,
@@ -2501,7 +2505,11 @@
         "protein": 16.47,
         "proteinUOM": "g",
         "sodium": 704.65,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 22.33,
+        "calciumUOM": "mg",
+        "iron": 2.07,
+        "ironUOM": "mg"
       }
     },
     "250583": {
@@ -2640,7 +2648,7 @@
       }
     },
     "250588": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 250588,
         "recipeServingID": 250588,
@@ -2659,11 +2667,15 @@
         "protein": 0.54,
         "proteinUOM": "g",
         "sodium": 56.75,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 7.97,
+        "calciumUOM": "mg",
+        "iron": 0.19,
+        "ironUOM": "mg"
       }
     },
     "251106": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 251106,
         "recipeServingID": 251106,
@@ -2673,7 +2685,7 @@
         "caloriesUOM": "kcals",
         "sugar": 11,
         "sugarUOM": "g",
-        "addedSugar": 10,
+        "addedSugar": 0,
         "addedSugarUOM": "g",
         "saturatedFat": 0,
         "saturatedFatUOM": "g",
@@ -2682,11 +2694,15 @@
         "protein": 6,
         "proteinUOM": "g",
         "sodium": 590,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 40,
+        "calciumUOM": "mg",
+        "iron": 1.8,
+        "ironUOM": "mg"
       }
     },
     "254042": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 254042,
         "recipeServingID": 254042,
@@ -2705,7 +2721,11 @@
         "protein": 14,
         "proteinUOM": "g",
         "sodium": 400,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 2,
+        "calciumUOM": "mg",
+        "iron": 1.08,
+        "ironUOM": "mg"
       }
     },
     "254043": {

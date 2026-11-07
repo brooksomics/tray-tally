@@ -757,6 +757,33 @@
         "ironUOM": "mg"
       }
     },
+    "158292": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 158292,
+        "recipeServingID": 158292,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 310,
+        "caloriesUOM": "kcals",
+        "sugar": 2.5,
+        "sugarUOM": "g",
+        "addedSugar": 1,
+        "addedSugarUOM": "g",
+        "saturatedFat": 5.25,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4,
+        "dietaryFiberUOM": "g",
+        "protein": 18.5,
+        "proteinUOM": "g",
+        "sodium": 355,
+        "sodiumUOM": "mg",
+        "calcium": 43,
+        "calciumUOM": "mg",
+        "iron": 3.5,
+        "ironUOM": "mg"
+      }
+    },
     "158294": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -835,6 +862,33 @@
         "calcium": 15,
         "calciumUOM": "mg",
         "iron": 1,
+        "ironUOM": "mg"
+      }
+    },
+    "160379": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 160379,
+        "recipeServingID": 160379,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 340,
+        "caloriesUOM": "kcals",
+        "sugar": 7,
+        "sugarUOM": "g",
+        "addedSugar": 4,
+        "addedSugarUOM": "g",
+        "saturatedFat": 7,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4,
+        "dietaryFiberUOM": "g",
+        "protein": 19,
+        "proteinUOM": "g",
+        "sodium": 480,
+        "sodiumUOM": "mg",
+        "calcium": 400,
+        "calciumUOM": "mg",
+        "iron": 2.1,
         "ironUOM": "mg"
       }
     },
@@ -1594,6 +1648,33 @@
         "ironUOM": "mg"
       }
     },
+    "183841": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 183841,
+        "recipeServingID": 183841,
+        "recipeCategoryDescription": "GRAINS",
+        "servingSize": null,
+        "calories": 220,
+        "caloriesUOM": "kcals",
+        "sugar": 14,
+        "sugarUOM": "g",
+        "addedSugar": 10,
+        "addedSugarUOM": "g",
+        "saturatedFat": 1,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4,
+        "dietaryFiberUOM": "g",
+        "protein": 4,
+        "proteinUOM": "g",
+        "sodium": 120,
+        "sodiumUOM": "mg",
+        "calcium": 40,
+        "calciumUOM": "mg",
+        "iron": 2,
+        "ironUOM": "mg"
+      }
+    },
     "183842": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -2215,6 +2296,33 @@
         "ironUOM": "mg"
       }
     },
+    "228100": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 228100,
+        "recipeServingID": 228100,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 310,
+        "caloriesUOM": "kcals",
+        "sugar": 6,
+        "sugarUOM": "g",
+        "addedSugar": 3,
+        "addedSugarUOM": "g",
+        "saturatedFat": 4,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4,
+        "dietaryFiberUOM": "g",
+        "protein": 16,
+        "proteinUOM": "g",
+        "sodium": 660,
+        "sodiumUOM": "mg",
+        "calcium": 170,
+        "calciumUOM": "mg",
+        "iron": 2,
+        "ironUOM": "mg"
+      }
+    },
     "228558": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -2432,7 +2540,7 @@
       }
     },
     "238935": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 238935,
         "recipeServingID": 238935,
@@ -2451,7 +2559,11 @@
         "protein": 20,
         "proteinUOM": "g",
         "sodium": 790,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 120,
+        "calciumUOM": "mg",
+        "iron": 2.7,
+        "ironUOM": "mg"
       }
     },
     "238936": {
@@ -2613,7 +2725,7 @@
       }
     },
     "248926": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 248926,
         "recipeServingID": 248926,
@@ -2632,7 +2744,11 @@
         "protein": 9,
         "proteinUOM": "g",
         "sodium": 470,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 70,
+        "calciumUOM": "mg",
+        "iron": 2.2,
+        "ironUOM": "mg"
       }
     },
     "251382": {
@@ -2848,7 +2964,7 @@
       }
     },
     "252305": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 252305,
         "recipeServingID": 252305,
@@ -2867,7 +2983,11 @@
         "protein": 0,
         "proteinUOM": "g",
         "sodium": 10,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 0,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
       }
     },
     "252885": {
@@ -3021,7 +3141,7 @@
       }
     },
     "252891": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 252891,
         "recipeServingID": 252891,
@@ -3040,7 +3160,11 @@
         "protein": 3.13,
         "proteinUOM": "g",
         "sodium": 76.98,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 2.43,
+        "calciumUOM": "mg",
+        "iron": 0.05,
+        "ironUOM": "mg"
       }
     },
     "252892": {
@@ -3098,7 +3222,7 @@
       }
     },
     "252894": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 252894,
         "recipeServingID": 252894,
@@ -3117,7 +3241,11 @@
         "protein": 18.33,
         "proteinUOM": "g",
         "sodium": 567.7,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 12,
+        "calciumUOM": "mg",
+        "iron": 1.7,
+        "ironUOM": "mg"
       }
     },
     "252895": {
@@ -3144,7 +3272,7 @@
       }
     },
     "252896": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 252896,
         "recipeServingID": 252896,
@@ -3163,7 +3291,11 @@
         "protein": 2.05,
         "proteinUOM": "g",
         "sodium": 38.48,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 2.07,
+        "calciumUOM": "mg",
+        "iron": 0.05,
+        "ironUOM": "mg"
       }
     },
     "253689": {
@@ -3192,6 +3324,87 @@
         "iron": 0.01,
         "ironUOM": "mg"
       }
+    },
+    "254359": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 254359,
+        "recipeServingID": 254359,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 415,
+        "caloriesUOM": "kcals",
+        "sugar": 1.94,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 10.26,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3.96,
+        "dietaryFiberUOM": "g",
+        "protein": 28.45,
+        "proteinUOM": "g",
+        "sodium": 949.42,
+        "sodiumUOM": "mg",
+        "calcium": 388.61,
+        "calciumUOM": "mg",
+        "iron": 1.75,
+        "ironUOM": "mg"
+      }
+    },
+    "254360": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 254360,
+        "recipeServingID": 254360,
+        "recipeCategoryDescription": "MILK",
+        "servingSize": null,
+        "calories": 120,
+        "caloriesUOM": "kcals",
+        "sugar": 19,
+        "sugarUOM": "g",
+        "addedSugar": 7,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 8,
+        "proteinUOM": "g",
+        "sodium": 150,
+        "sodiumUOM": "mg",
+        "calcium": 250,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
+    "254361": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 254361,
+        "recipeServingID": 254361,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 330,
+        "caloriesUOM": "kcals",
+        "sugar": 4.17,
+        "sugarUOM": "g",
+        "addedSugar": 1,
+        "addedSugarUOM": "g",
+        "saturatedFat": 4.05,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3.33,
+        "dietaryFiberUOM": "g",
+        "protein": 25.72,
+        "proteinUOM": "g",
+        "sodium": 1012.15,
+        "sodiumUOM": "mg",
+        "calcium": 89.02,
+        "calciumUOM": "mg",
+        "iron": 1.9,
+        "ironUOM": "mg"
+      }
     }
   },
   "ingredients": {
@@ -3216,7 +3429,7 @@
       "ingredients": "Sweet Potato Waffle Fries 26-27"
     },
     "156800": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Milk 1% 26-27"
     },
     "156801": {
@@ -3228,7 +3441,7 @@
       "ingredients": "Milk Skim 26-27"
     },
     "156814": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Apple Slices 26-27"
     },
     "156818": {
@@ -3264,7 +3477,7 @@
       "ingredients": "Chili Lime Seasoning 26-27"
     },
     "156849": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Ranch Dressing PC 26-27"
     },
     "156859": {
@@ -3299,12 +3512,16 @@
       "fetchedAt": "2026-10-23",
       "ingredients": "Mixed Fruit Cup 26-27"
     },
+    "160379": {
+      "fetchedAt": "2026-11-07",
+      "ingredients": "Cheese Calzone 26-27"
+    },
     "160795": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Applesauce Cup 26-27"
     },
     "163406": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Soybutter & Jelly Sandwich 26-27"
     },
     "164470": {
@@ -3340,7 +3557,7 @@
       "ingredients": "Soft Strawberry Oatmeal Bar 26-27"
     },
     "175127": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Boiling Water 26-27 ; Beans, Vegetarian Refried 26-27; Fajita Blend Seasoning 26-27"
     },
     "175128": {
@@ -3436,7 +3653,7 @@
       "ingredients": "Orange 26-27"
     },
     "205641": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Celery Sticks 26-27"
     },
     "205648": {
@@ -3467,6 +3684,10 @@
       "fetchedAt": "2026-10-23",
       "ingredients": "Mozzarella String Cheese FF (C) 26-27"
     },
+    "228100": {
+      "fetchedAt": "2026-11-07",
+      "ingredients": "Cheeseburger Calzone 26-27"
+    },
     "228558": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Broccoli Florets (Local) 26-27; Dressing, Teriyaki 26-27 (Teriyaki Sauce 26-27; Mayonnaise 26-27; Distilled Vinegar 26-27)"
@@ -3488,7 +3709,7 @@
       "ingredients": "Salsa Cups 26-27"
     },
     "238932": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Marinara Sauce 26-27"
     },
     "238933": {
@@ -3540,11 +3761,11 @@
       "ingredients": "Applesauce Cup (C) 26-27"
     },
     "251385": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Milk, Whole Half Pint 50/cs 26-27"
     },
     "251386": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Milk 1% Chocolate 26-27"
     },
     "251388": {
@@ -3598,6 +3819,10 @@
     "252896": {
       "fetchedAt": "2026-10-23",
       "ingredients": "Corn (C) 26-27; Butter Bud Sauce 26-27 (Boiling Water 26-27 ; Butter Flakes 26-27); Fajita Blend Seasoning 26-27"
+    },
+    "254360": {
+      "fetchedAt": "2026-11-07",
+      "ingredients": "Milk Skim Cookies N' Cream 26-27"
     }
   }
 }

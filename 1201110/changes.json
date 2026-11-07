@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "changes": [
+    {
+      "date": "2026-11-07",
+      "recipeID": 251106,
+      "recipeServingID": 251106,
+      "field": "addedSugar",
+      "from": 10,
+      "to": 0
+    }
+  ]
+}

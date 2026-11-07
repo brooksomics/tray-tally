@@ -1837,6 +1837,33 @@
         "ironUOM": "mg"
       }
     },
+    "4765": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 4822,
+        "recipeServingID": 4765,
+        "recipeCategoryDescription": "ENTREE LUNCH/SUPPER",
+        "servingSize": "EACH",
+        "calories": 418,
+        "caloriesUOM": "kcals",
+        "sugar": 1.18,
+        "sugarUOM": "g",
+        "addedSugar": null,
+        "addedSugarUOM": "g",
+        "saturatedFat": 8.07,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4.19,
+        "dietaryFiberUOM": "g",
+        "protein": 22.56,
+        "proteinUOM": "g",
+        "sodium": 863,
+        "sodiumUOM": "mg",
+        "calcium": 143.79,
+        "calciumUOM": "mg",
+        "iron": 2.73,
+        "ironUOM": "mg"
+      }
+    },
     "4769": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -3805,6 +3832,33 @@
         "calcium": 247.25,
         "calciumUOM": "mg",
         "iron": 1.263,
+        "ironUOM": "mg"
+      }
+    },
+    "5168": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 5224,
+        "recipeServingID": 5168,
+        "recipeCategoryDescription": "ENTREE LUNCH/SUPPER",
+        "servingSize": "Each",
+        "calories": 431.001,
+        "caloriesUOM": "kcals",
+        "sugar": 2.001,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 8.595,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 7.119,
+        "dietaryFiberUOM": "g",
+        "protein": 21.631,
+        "proteinUOM": "g",
+        "sodium": 855.526,
+        "sodiumUOM": "mg",
+        "calcium": 114.006,
+        "calciumUOM": "mg",
+        "iron": 4.739,
         "ironUOM": "mg"
       }
     },

@@ -2649,6 +2649,33 @@
         "ironUOM": "mg"
       }
     },
+    "223536": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 223536,
+        "recipeServingID": 223536,
+        "recipeCategoryDescription": "GRAINS",
+        "servingSize": null,
+        "calories": 217,
+        "caloriesUOM": "kcals",
+        "sugar": 3.43,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 7.2,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1.76,
+        "dietaryFiberUOM": "g",
+        "protein": 6.65,
+        "proteinUOM": "g",
+        "sodium": 414.6,
+        "sodiumUOM": "mg",
+        "calcium": 103.64,
+        "calciumUOM": "mg",
+        "iron": 1.08,
+        "ironUOM": "mg"
+      }
+    },
     "225238": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -2758,7 +2785,7 @@
       }
     },
     "232532": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 232532,
         "recipeServingID": 232532,
@@ -2777,7 +2804,11 @@
         "protein": 11.5,
         "proteinUOM": "g",
         "sodium": 370,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 235,
+        "calciumUOM": "mg",
+        "iron": 0.84,
+        "ironUOM": "mg"
       }
     },
     "235541": {
@@ -2835,7 +2866,7 @@
       }
     },
     "243956": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-07",
       "record": {
         "recipeID": 243956,
         "recipeServingID": 243956,
@@ -2854,7 +2885,11 @@
         "protein": 0.3,
         "proteinUOM": "g",
         "sodium": 0.78,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 33.13,
+        "calciumUOM": "mg",
+        "iron": 0.06,
+        "ironUOM": "mg"
       }
     },
     "249524": {
@@ -2985,6 +3020,33 @@
         "calcium": 26.6,
         "calciumUOM": "mg",
         "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
+    "249532": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 249532,
+        "recipeServingID": 249532,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 167,
+        "caloriesUOM": "kcals",
+        "sugar": 0,
+        "sugarUOM": "g",
+        "addedSugar": 1,
+        "addedSugarUOM": "g",
+        "saturatedFat": 3.18,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 17,
+        "proteinUOM": "g",
+        "sodium": 433.2,
+        "sodiumUOM": "mg",
+        "calcium": 9,
+        "calciumUOM": "mg",
+        "iron": 1,
         "ironUOM": "mg"
       }
     },
@@ -3257,15 +3319,15 @@
   },
   "ingredients": {
     "49954": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Low Fat 1% White Milk"
     },
     "49955": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Skim White Milk"
     },
     "49956": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Red Apples"
     },
     "49959": {
@@ -3385,7 +3447,7 @@
       "ingredients": "Tangerines"
     },
     "51348": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Oranges"
     },
     "55621": {
@@ -3468,6 +3530,10 @@
       "fetchedAt": "2026-10-22",
       "ingredients": "Marinara Sauce; Penne Pasta; Ground Beef; Ground Turkey"
     },
+    "77870": {
+      "fetchedAt": "2026-11-07",
+      "ingredients": "Mandarin Oranges"
+    },
     "77875": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Corn; Water; Unalted Butter"
@@ -3496,6 +3562,10 @@
       "fetchedAt": "2026-10-22",
       "ingredients": "Milk 1% White; Cornmeal; Flour; Corn; Liquid Whole Eggs; Brown Sugar; Sugar; Honey; Unalted Butter; Vegetable Oil; Baking Powder; Salt"
     },
+    "102660": {
+      "fetchedAt": "2026-11-07",
+      "ingredients": "IW Pumpkin Bread"
+    },
     "103614": {
       "fetchedAt": "2026-10-22",
       "ingredients": "IW Belgian Waffle"
@@ -3509,7 +3579,7 @@
       "ingredients": "Seasoned Fries; Sauce, DPS Green Chili (Water; Green Chile Chopped; Canned Whole Tomatoes; Onions; Flour; Vegetable Oil; Fresh Jalapeno; Cilantro; Minced Garlic; Salt; Vegetable Base); Shredded Cheddar Cheese"
     },
     "120530": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-07",
       "ingredients": "Cheerios-Honey"
     },
     "120535": {

@@ -946,6 +946,33 @@
         "ironUOM": "mg"
       }
     },
+    "275": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 274,
+        "recipeServingID": 275,
+        "recipeCategoryDescription": "Fruit",
+        "servingSize": "1/2 cup",
+        "calories": 96,
+        "caloriesUOM": "kcals",
+        "sugar": 0,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4.8,
+        "dietaryFiberUOM": "g",
+        "protein": 0.96,
+        "proteinUOM": "g",
+        "sodium": 0,
+        "sodiumUOM": "mg",
+        "calcium": 0,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
     "300": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -1513,6 +1540,60 @@
         "ironUOM": "mg"
       }
     },
+    "464": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 462,
+        "recipeServingID": 464,
+        "recipeCategoryDescription": "Grains",
+        "servingSize": "Each ",
+        "calories": 160,
+        "caloriesUOM": "kcals",
+        "sugar": 4,
+        "sugarUOM": "g",
+        "addedSugar": 4,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3,
+        "dietaryFiberUOM": "g",
+        "protein": 7,
+        "proteinUOM": "g",
+        "sodium": 135,
+        "sodiumUOM": "mg",
+        "calcium": null,
+        "calciumUOM": "mg",
+        "iron": null,
+        "ironUOM": "mg"
+      }
+    },
+    "465": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 463,
+        "recipeServingID": 465,
+        "recipeCategoryDescription": "Vegetables",
+        "servingSize": "Serving (1/2 Cup)",
+        "calories": 100,
+        "caloriesUOM": "kcals",
+        "sugar": 0,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1,
+        "dietaryFiberUOM": "g",
+        "protein": 1,
+        "proteinUOM": "g",
+        "sodium": 190,
+        "sodiumUOM": "mg",
+        "calcium": null,
+        "calciumUOM": "mg",
+        "iron": null,
+        "ironUOM": "mg"
+      }
+    },
     "471": {
       "fetchedAt": "2026-10-27",
       "record": {
@@ -1537,6 +1618,33 @@
         "calcium": null,
         "calciumUOM": "mg",
         "iron": null,
+        "ironUOM": "mg"
+      }
+    },
+    "472": {
+      "fetchedAt": "2026-11-07",
+      "record": {
+        "recipeID": 470,
+        "recipeServingID": 472,
+        "recipeCategoryDescription": "Entree",
+        "servingSize": "1#6 scoop",
+        "calories": 252.422,
+        "caloriesUOM": "kcals",
+        "sugar": 4.121,
+        "sugarUOM": "g",
+        "addedSugar": 2.371,
+        "addedSugarUOM": "g",
+        "saturatedFat": 2.456,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1.75,
+        "dietaryFiberUOM": "g",
+        "protein": 14.396,
+        "proteinUOM": "g",
+        "sodium": 615.578,
+        "sodiumUOM": "mg",
+        "calcium": 9.415,
+        "calciumUOM": "mg",
+        "iron": 0.17,
         "ironUOM": "mg"
       }
     },
