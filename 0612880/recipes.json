@@ -2701,6 +2701,33 @@
         "ironUOM": "mg"
       }
     },
+    "4979": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 5035,
+        "recipeServingID": 4979,
+        "recipeCategoryDescription": "FRUIT",
+        "servingSize": "Serving (4 Halves)",
+        "calories": 42,
+        "caloriesUOM": "kcals",
+        "sugar": 6.2,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 2.1,
+        "dietaryFiberUOM": "g",
+        "protein": 0.8,
+        "proteinUOM": "g",
+        "sodium": 2.1,
+        "sodiumUOM": "mg",
+        "calcium": 18,
+        "calciumUOM": "mg",
+        "iron": 0.216,
+        "ironUOM": "mg"
+      }
+    },
     "4980": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -3346,6 +3373,33 @@
         "calcium": 13.608,
         "calciumUOM": "mg",
         "iron": 0.238,
+        "ironUOM": "mg"
+      }
+    },
+    "5135": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 5191,
+        "recipeServingID": 5135,
+        "recipeCategoryDescription": "ENTREE LUNCH/SUPPER",
+        "servingSize": "5.30 oz. ",
+        "calories": 515,
+        "caloriesUOM": "kcals",
+        "sugar": 8,
+        "sugarUOM": "g",
+        "addedSugar": 4,
+        "addedSugarUOM": "g",
+        "saturatedFat": 1.5,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 9,
+        "dietaryFiberUOM": "g",
+        "protein": 21,
+        "proteinUOM": "g",
+        "sodium": 1110,
+        "sodiumUOM": "mg",
+        "calcium": 60,
+        "calciumUOM": "mg",
+        "iron": 3.42,
         "ironUOM": "mg"
       }
     },

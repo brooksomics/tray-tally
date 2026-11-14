@@ -973,6 +973,33 @@
         "ironUOM": "mg"
       }
     },
+    "31058": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 31058,
+        "recipeServingID": 31058,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 250,
+        "caloriesUOM": "kcals",
+        "sugar": 3.24,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.48,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 6.24,
+        "dietaryFiberUOM": "g",
+        "protein": 11.99,
+        "proteinUOM": "g",
+        "sodium": 198.12,
+        "sodiumUOM": "mg",
+        "calcium": 57.59,
+        "calciumUOM": "mg",
+        "iron": 2.5,
+        "ironUOM": "mg"
+      }
+    },
     "32886": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -1105,6 +1132,33 @@
         "calcium": 250,
         "calciumUOM": "mg",
         "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
+    "38517": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 38517,
+        "recipeServingID": 38517,
+        "recipeCategoryDescription": "VEGETABLES",
+        "servingSize": null,
+        "calories": 44,
+        "caloriesUOM": "kcals",
+        "sugar": 2,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.09,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 2.03,
+        "dietaryFiberUOM": "g",
+        "protein": 1.15,
+        "proteinUOM": "g",
+        "sodium": 89.83,
+        "sodiumUOM": "mg",
+        "calcium": 44.12,
+        "calciumUOM": "mg",
+        "iron": 0.4,
         "ironUOM": "mg"
       }
     },
@@ -1798,6 +1852,60 @@
         "ironUOM": "mg"
       }
     },
+    "146320": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 146320,
+        "recipeServingID": 146320,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 340,
+        "caloriesUOM": "kcals",
+        "sugar": 3,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 6,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3,
+        "dietaryFiberUOM": "g",
+        "protein": 20,
+        "proteinUOM": "g",
+        "sodium": 640,
+        "sodiumUOM": "mg",
+        "calcium": 500,
+        "calciumUOM": "mg",
+        "iron": 2,
+        "ironUOM": "mg"
+      }
+    },
+    "146321": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 146321,
+        "recipeServingID": 146321,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 390,
+        "caloriesUOM": "kcals",
+        "sugar": 3,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 8,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3,
+        "dietaryFiberUOM": "g",
+        "protein": 20,
+        "proteinUOM": "g",
+        "sodium": 600,
+        "sodiumUOM": "mg",
+        "calcium": 500,
+        "calciumUOM": "mg",
+        "iron": 2,
+        "ironUOM": "mg"
+      }
+    },
     "146332": {
       "fetchedAt": "2026-10-27",
       "record": {
@@ -1957,6 +2065,33 @@
         "calcium": 0,
         "calciumUOM": "mg",
         "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
+    "152068": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 152068,
+        "recipeServingID": 152068,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 327,
+        "caloriesUOM": "kcals",
+        "sugar": 12.93,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 1.05,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1.99,
+        "dietaryFiberUOM": "g",
+        "protein": 16.01,
+        "proteinUOM": "g",
+        "sodium": 517.01,
+        "sodiumUOM": "mg",
+        "calcium": 6.56,
+        "calciumUOM": "mg",
+        "iron": 1.48,
         "ironUOM": "mg"
       }
     },
@@ -3393,7 +3528,7 @@
       "ingredients": "Tenders (Gold Creek: Chicken breast meat with rib meat, water, salt, sodium phosphate, onion, powder, garlic powder, modified corn starch BREADED WITH: Whole wheat flour, enriched, wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, ribofloavin, folic acid), salt,, spices, sucrose, dried yeast, garlic powder, )"
     },
     "17079": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Whole Wheat Pullman O/T SL (Whole wheat flour, enriched wheat flour(wheat flour, calcium sulfate, ferrous sulfate, niacin, thiamine hydrochloride ,riboflavin, folic acid, and tricalcium phosphate), sugar, soybean oil, salt, wheat gluten, dry yeast (yeast, soritan monostearate, ascorbic acid), dough improver (wheat flour, diacetyl tartaric acid Esters of mono and diglycerides, absorbic acid, enzymes, soybean oil,  potassium  iodate) .                                                                                                              Allergens:                                                                                                             Contains wheat/gluten. Processed in a facility that also processes milk, egg, tree nuts. ); SunButter, Bulk (ROASTED SUNFLOWER SEEDS, SUGAR, MONO-DIGLYCERIDES, SALT); Concord Grape Jelly (Concord Grapes, Sugar, Fruit Pectin, Citric Acid, Sodium Citrate.)"
     },
     "17090": {
@@ -3493,12 +3628,16 @@
       "ingredients": "Peaches, sliced; Crisp Crumble Top (Butter Spread, Vegan, Smart Balance (Vegetable Oil Blend (Canola, Palm, and Olive Oils), Water, contains less than 2% of Salt, Pea Protein, Natural and Artificial Flavors, Sunflower Lecithin, Vitamin A Palmitate, Beta-Carotene (Color), Vitamin D, Monoglycerides of Vegetable Fatty Acids (Emulsifier); and Potassium Sorbate, Lactic Acid, Calcium Disodium EDTA (To Preserve Freshness).); Oats; Sugar Light &amp; Dark Brown Sugar; AP Flour; CINNAMON,GROUND); Lemon Juice New; CORNSTARCH"
     },
     "22489": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Ranch (Soybean Oil, Cultured Buttermilk, Water, Egg Yolk, Distilled Vinegar, Contains Less Than 2% Of Sugar, Salt, Garlic*, Buttermilk Solids, Spice, Xanthan Gum, Onion*, Corn Starch, guar Gum, Yeast Extract., *Dried)"
     },
     "22697": {
       "fetchedAt": "2026-10-20",
       "ingredients": "Enchilada Sauce (Enchilada Sauce (Water, Tomato Puree (Water, Tomato Paste), Modified, Food Starch, Less Than 2% Of: Salt, Distilled Vinegar,, Sugar, Chili Pepper, Soybean Oil, Citric Acid, Onion, Powder, Red Pepper, Natural Flavors); Chopped Onion; Pepper, Bell, Fresh, Green; Tomato Paste, Canned; Oil, Canola; Pinto Bean Seasoning (Removed in CN25 CHILI POWDER; Chipotle Powder; Cumin; Granulated Salt)); Chicken Fajita Strips (Tyson: Boneless, skinless chicken, water, contains 2% or less of the following: dehydrated garlic, dehydrated onion, dextrose, garlic powder, isolated soy protein, maltodextrin, modified food starch, natural flavor, onion powder, salt, spices, vinegar, yeast extract.                      ); Tortilla, Corn, 5.75\" 60 ct (Whole Kernel Corn, Water, Calcium Propionate, Fumaric Acid, Trace of Lime); Shredded Cheddar Cheese (Cheddar Cheese (cultured pasteurized milk, salt, enzymes, annato (color), anticaking blend (potato starch, cellulose, natamycin (natural mold inhibitor). ); Cheese, Mozzarella (Pasteurized Part Skim Milk, Cheese Cultures, Salt, Enzymes, Potato Starch and Powdered, Cellulose (to prevent caking), Sorbic Acid, Natamycin (a preservative) )"
+    },
+    "31058": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Edamame; Fried Rice (Brown Rice (Long grain parboiled brown rice.); WATER; Peas, Frozen; Carrots, Shredded; Sauce, Soy, Light (Water, soybeans, salt, sugar, vinegar, lactic acid); Onion, Yellow, Fresh; Sesame Oil Non GMO; GARLIC,RAW; Oil, Canola; Vegetable Base (CUSTOM CULINARY: A blend of vegetables (Powders [Tomato, Onion, Carrot, Garlic], Vegetable Purees [Carrot, Celery, Onion], Tomato Paste), Water, Yeast Extract, Torula Yeast, Canola Oil, Palm Oil, Sugar, Potassium Chloride, Salt, Contains 2 percent or less of Natural Flavoring, Extract of Carrot, Disodium Inosinate, Disodium Guanylate.                                                        , ); Oil, Canola; Oil, Canola; Garlic Powder; ONIONS,SPRING OR SCALLIONS (INCL TOPS&amp;BULB),RAW; Removed in CN25 GINGER,GROUND; Granulated Salt)"
     },
     "32886": {
       "fetchedAt": "2026-10-31",
@@ -3513,12 +3652,16 @@
       "ingredients": "Milk, Fat Free Chocolate, Half Pint"
     },
     "35788": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Milk, 1%, Half Pint"
     },
     "35789": {
       "fetchedAt": "2026-10-23",
       "ingredients": "Milk, Skim, Half Pint"
+    },
+    "38517": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Green Beans, No Salt Added, Frozen; GARLIC,RAW; Oil, Canola; Granulated Salt"
     },
     "39475": {
       "fetchedAt": "2026-10-20",
@@ -3541,7 +3684,7 @@
       "ingredients": "WATER; Brown Rice (Long grain parboiled brown rice.); Diced Tomatoes (Tomatoes, Tomato Juice, Less Than 2% of: Salt, Calcium Chloride, Citric Acid); Tomato Paste, Canned; Canned Corn; Peas, Frozen; Pepper, Bell, Fresh, Green; Onion, Yellow, Fresh; Oil, Canola; Vegetable Base (CUSTOM CULINARY: A blend of vegetables (Powders [Tomato, Onion, Carrot, Garlic], Vegetable Purees [Carrot, Celery, Onion], Tomato Paste), Water, Yeast Extract, Torula Yeast, Canola Oil, Palm Oil, Sugar, Potassium Chloride, Salt, Contains 2 percent or less of Natural Flavoring, Extract of Carrot, Disodium Inosinate, Disodium Guanylate.                                                        , ); Garlic Powder; Cumin"
     },
     "65610": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Roll, White Wheat (White Whole Wheat Flour:, Water,  Enriched Wheat Flour(wheat flour, calcium sulfate, ferrous sulfate, niacin, thiamine hydrochloride ,riboflavin, folic acid, and tricalcium phosphate), Sugar, Soybean Oil, 9-Grain Cereal (Red Wheat, Oat Groats, Triticale Berries, Rye Berries, Dehulled Barley, Soft White Wheat, Spilt Berries, hard white wheat, flax seed), Salt, Wheat Gluten, Dry Yeast, dough improver (wheat flour, diacetyl tartaric acid, Easters of mono and diglycerides, absorbic acid, enzymes, soybean oil,  potassium iodate)                                                                     Allergens:                                                                                                             Contains wheat/gluten. Processed in a facility that also processes milk, egg, tree nuts. ); Butter Spread, Vegan, Smart Balance (Vegetable Oil Blend (Canola, Palm, and Olive Oils), Water, contains less than 2% of Salt, Pea Protein, Natural and Artificial Flavors, Sunflower Lecithin, Vitamin A Palmitate, Beta-Carotene (Color), Vitamin D, Monoglycerides of Vegetable Fatty Acids (Emulsifier); and Potassium Sorbate, Lactic Acid, Calcium Disodium EDTA (To Preserve Freshness).)"
     },
     "89719": {
@@ -3561,11 +3704,11 @@
       "ingredients": "RS Cocoa Puffs (Whole Grain Corn, Sugar, Corn Meal, Corn Syrup, Cocoa Processed with Alkali, Canola and/or Sunflower Oil, Caramel Color, Salt, Fructose, Refiner's Syrup, Baking Soda, Natural Flavor. Vitamins and Minerals: Tricalcium Phosphate, Calcium Carbonate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.)"
     },
     "115137": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-14",
       "ingredients": "BEANS,KIDNEY,ALL TYPES,MATURE SEEDS,CND; LETTUCE,COS OR ROMAINE,RAW; Cucumber, Raw; Cherry/Grape Tomato; Shredded Cheddar Cheese (Cheddar Cheese (cultured pasteurized milk, salt, enzymes, annato (color), anticaking blend (potato starch, cellulose, natamycin (natural mold inhibitor). ); Carrots, Shredded"
     },
     "115138": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-14",
       "ingredients": "LETTUCE,COS OR ROMAINE,RAW; Cucumber, Raw; Turkey Breast (Turkey breast meat, turkey broth, contains 2% or less salt, sugar, rosemary extract, baking soda); Cherry/Grape Tomato; Shredded Cheddar Cheese (Cheddar Cheese (cultured pasteurized milk, salt, enzymes, annato (color), anticaking blend (potato starch, cellulose, natamycin (natural mold inhibitor). ); Carrots, Shredded"
     },
     "115139": {
@@ -3617,7 +3760,7 @@
       "ingredients": "Cherries, Frozen ; Blueberries, Frozen, Bulk"
     },
     "146311": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Carrots, Shredded; LETTUCE,COS OR ROMAINE,RAW; Cherry/Grape Tomato"
     },
     "146332": {
@@ -3643,6 +3786,10 @@
     "152067": {
       "fetchedAt": "2026-10-31",
       "ingredients": "Blueberries, Frozen, Bulk"
+    },
+    "152068": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "CP-Chicken, Mandarin Orange with Sauce, 6-5 lb, appx 168 serv/case (Chicken: Dark meat chicken chunks, water, cornstarch, white whole grain wheat flour, soybean oil, liquid whole eggs, salt, white pepper powder, garlic, ginger, and green onion., Sauce: Sugar, vinegar, water, soy sauce (water, soybeans, salt, sugar, wheat flour, extract of mushroom),modified starch, garlic, mandarin orange juice and peel,, ginger, green onion, and chili powder.); Fried Rice (Brown Rice (Long grain parboiled brown rice.); WATER; Peas, Frozen; Carrots, Shredded; Sauce, Soy, Light (Water, soybeans, salt, sugar, vinegar, lactic acid); Onion, Yellow, Fresh; Sesame Oil Non GMO; GARLIC,RAW; Oil, Canola; Vegetable Base (CUSTOM CULINARY: A blend of vegetables (Powders [Tomato, Onion, Carrot, Garlic], Vegetable Purees [Carrot, Celery, Onion], Tomato Paste), Water, Yeast Extract, Torula Yeast, Canola Oil, Palm Oil, Sugar, Potassium Chloride, Salt, Contains 2 percent or less of Natural Flavoring, Extract of Carrot, Disodium Inosinate, Disodium Guanylate.                                                        , ); Oil, Canola; Oil, Canola; Garlic Powder; ONIONS,SPRING OR SCALLIONS (INCL TOPS&amp;BULB),RAW; Removed in CN25 GINGER,GROUND; Granulated Salt)"
     },
     "153087": {
       "fetchedAt": "2026-10-22",
@@ -3717,7 +3864,7 @@
       "ingredients": "Cheese Sauce, Alfredo (WATER, PASTEURIZED PROCESS CHEESE (cheddar cheese [pasteurized milk, cheese culture, salt, enzymes], water, cream, sodium phosphates and potassium phosphates, seasoning [potassium chloride, flavor (contains maltodextrin)], salt), NONFAT DRY MILK,, CHEESE FLAVOR (whey, cheddar cheese [milk, cheese cultures, salt,, enzymes], buttermilk solids, butter), CONTAINS LESS THAN 2% OF, ROMANO CHEESE (sheep’s milk, cheese culture, salt, enzymes),, BUTTER FLAVORING (whey solids, enzyme-modified butter [butter,, buttermilk powder, enzymes], maltodextrin, salt, dehydrated butter, [butter, buttermilk powder], guar gum, annatto and turmeric [for color]),, MODIFIED FOOD STARCH, SODIUM PHOSPHATES AND, POTASSIUM PHOSPHATES, DEHYDRATED GARLIC, SPICES,, CITRIC ACID); Pasta, Penne, Enriched (SEMOLINA (WHEAT), NIACIN, IRON (FERROUS SULFATE), THIAMIN MONONITRATE,, RIBOFLAVIN AND FOLIC ACID)"
     },
     "202939": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Apples, Sliced, Red"
     },
     "204769": {
@@ -3765,7 +3912,7 @@
       "ingredients": "6\" Whole Grain Cheese Breadsticks (Crust: Flour blend [Whole-wheat flour, Enriched flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, enzyme, folic acid)], Water, Brown sugar, Corn oil, Dough conditioner (soybean oil, mono and diglycerides, soy shortening flakes), Salt, vital wheat gluten, Yeast, L-cysteine. Cheeses: Mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes). Reduced fat/reduced sodium mozzarella cheese (pasteurized part skim milk, nonfat milk, modified food starch*, cheese culture, salt, potassium chloride*, natural flavors*, annatto, vitamin A palmitate, enzymes), *Ingredients not in regular mozzarella cheese.); Herb Compound Butter Blend (vegan) (Butter Spread, Vegan, Smart Balance (Vegetable Oil Blend (Canola, Palm, and Olive Oils), Water, contains less than 2% of Salt, Pea Protein, Natural and Artificial Flavors, Sunflower Lecithin, Vitamin A Palmitate, Beta-Carotene (Color), Vitamin D, Monoglycerides of Vegetable Fatty Acids (Emulsifier); and Potassium Sorbate, Lactic Acid, Calcium Disodium EDTA (To Preserve Freshness).); Garlic Powder; Spice, Italian Blend)"
     },
     "229055": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Diced Strawberry Cups, Frozen*"
     },
     "230039": {
@@ -3813,7 +3960,7 @@
       "ingredients": "Chicken Bites New SY 26-27 (4 each) (Ingredients: Chicken breast meat with rib meat, water, salt, sodium phosphate, onion powder, garlic powder, and modified corn starch., , Breaded With: Whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), salt, spices, sugar, oleoresin paprika, dried yeast, and garlic powder.  , , Battered With: Water, whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), buttermilk blend (buttermilk, whey solids), salt, dextrose, citric acid, leavening (sodium acid pyrophosphate, sodium bicarbonate, monocalcium phosphate), oleoresin paprika, and xanthan gum.  , , Predusted With: Whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), leavening (sodium bicarbonate, monocalcium phosphate, sodium acid pyrophosphate), salt, spices, corn starch, garlic powder, and oleoresin paprika.  , , Note: Breading is set in vegetable oil.)"
     },
     "252686": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Milk, 2%, Half Pint"
     },
     "252688": {

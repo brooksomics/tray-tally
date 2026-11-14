@@ -1756,6 +1756,33 @@
         "ironUOM": "mg"
       }
     },
+    "188471": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 188471,
+        "recipeServingID": 188471,
+        "recipeCategoryDescription": "OTHER",
+        "servingSize": null,
+        "calories": 50,
+        "caloriesUOM": "kcals",
+        "sugar": 1,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 3,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 1,
+        "proteinUOM": "g",
+        "sodium": 10,
+        "sodiumUOM": "mg",
+        "calcium": 30,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
     "190523": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -2212,6 +2239,33 @@
         "calcium": 10,
         "calciumUOM": "mg",
         "iron": 0.2,
+        "ironUOM": "mg"
+      }
+    },
+    "223511": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 223511,
+        "recipeServingID": 223511,
+        "recipeCategoryDescription": "VEGETABLES",
+        "servingSize": null,
+        "calories": 95,
+        "caloriesUOM": "kcals",
+        "sugar": 2.31,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.72,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1.52,
+        "dietaryFiberUOM": "g",
+        "protein": 1.24,
+        "proteinUOM": "g",
+        "sodium": 3.41,
+        "sodiumUOM": "mg",
+        "calcium": 28.17,
+        "calciumUOM": "mg",
+        "iron": 0.6,
         "ironUOM": "mg"
       }
     },
@@ -2941,7 +2995,7 @@
       }
     },
     "252304": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-14",
       "record": {
         "recipeID": 252304,
         "recipeServingID": 252304,
@@ -2960,7 +3014,11 @@
         "protein": 5.21,
         "proteinUOM": "g",
         "sodium": 169.24,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 92.4,
+        "calciumUOM": "mg",
+        "iron": 0.16,
+        "ironUOM": "mg"
       }
     },
     "252305": {
@@ -3405,12 +3463,97 @@
         "iron": 1.9,
         "ironUOM": "mg"
       }
+    },
+    "254363": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 254363,
+        "recipeServingID": 254363,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 498,
+        "caloriesUOM": "kcals",
+        "sugar": 2.07,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 7.19,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4.18,
+        "dietaryFiberUOM": "g",
+        "protein": 29.44,
+        "proteinUOM": "g",
+        "sodium": 1049.26,
+        "sodiumUOM": "mg",
+        "calcium": 209.38,
+        "calciumUOM": "mg",
+        "iron": 0.37,
+        "ironUOM": "mg"
+      }
+    },
+    "254893": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 254893,
+        "recipeServingID": 254893,
+        "recipeCategoryDescription": "VEGETABLES",
+        "servingSize": null,
+        "calories": 31,
+        "caloriesUOM": "kcals",
+        "sugar": 3.06,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 2.1,
+        "dietaryFiberUOM": "g",
+        "protein": 0.04,
+        "proteinUOM": "g",
+        "sodium": 82.73,
+        "sodiumUOM": "mg",
+        "calcium": 2.15,
+        "calciumUOM": "mg",
+        "iron": 0.05,
+        "ironUOM": "mg"
+      }
+    },
+    "254895": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 254895,
+        "recipeServingID": 254895,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 346,
+        "caloriesUOM": "kcals",
+        "sugar": 5.05,
+        "sugarUOM": "g",
+        "addedSugar": 1,
+        "addedSugarUOM": "g",
+        "saturatedFat": 3.52,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3.31,
+        "dietaryFiberUOM": "g",
+        "protein": 24.17,
+        "proteinUOM": "g",
+        "sodium": 1043.16,
+        "sodiumUOM": "mg",
+        "calcium": 35.04,
+        "calciumUOM": "mg",
+        "iron": 1.73,
+        "ironUOM": "mg"
+      }
     }
   },
   "ingredients": {
     "142961": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Breaded Chicken Breast 26-27; Hamburger Bun WG 26-27"
+    },
+    "142969": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Chicken Fried Steak 26-27; Gravy, Turkey 26-27 (Boiling Water 26-27 ; Cold Water 26-27; Turkey Gravy Mix 26-27); Small Dinner Roll 26-27"
     },
     "156784": {
       "fetchedAt": "2026-10-31",
@@ -3424,12 +3567,16 @@
       "fetchedAt": "2026-10-22",
       "ingredients": "Cowboy Bread 26-27"
     },
+    "156792": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Yellow Cheese Sauce 26-27; Tortilla Chips 26-27; Beef, Taco Meat 26-27; Mild Cheddar Cheese Shredded 26-27"
+    },
     "156793": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Sweet Potato Waffle Fries 26-27"
     },
     "156800": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Milk 1% 26-27"
     },
     "156801": {
@@ -3589,7 +3736,7 @@
       "ingredients": "Black Beans, Taco Fiesta 26-27"
     },
     "181724": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Texas Pete's Hot Sauce, PC 26-27"
     },
     "181726": {
@@ -3611,6 +3758,10 @@
     "185644": {
       "fetchedAt": "2026-10-22",
       "ingredients": "White Creamy Cheese Sauce 26-27; Penne Pasta 26-27; Chicken Fajita Strips 26-27"
+    },
+    "188471": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Sour Cream, PC 26-27"
     },
     "190523": {
       "fetchedAt": "2026-10-22",
@@ -3676,6 +3827,10 @@
       "fetchedAt": "2026-10-23",
       "ingredients": "Berry Blend Juice 26-27"
     },
+    "223511": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Zucchini Squash (Local) 26-27; Yellow Squash (Local) 26-27; Canola Oil 26-27; Sweet Basil & Tarragon Seasoning 26-27; Fajita Blend Seasoning 26-27"
+    },
     "225985": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Chicken Fajita Strips 26-27; Flatbread 26-27; Mayonnaise 26-27; Cold Water 26-27; Lemon Juice 26-27; Fajita Blend Seasoning 26-27; Chili Powder (Badia) 26-27; Cilantro 1lb 26-27"
@@ -3697,7 +3852,7 @@
       "ingredients": "Blueberry Apple Juice 26-27"
     },
     "229130": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Soybutter & Strawberry Jelly Sandwich 26-27"
     },
     "229131": {
@@ -3705,7 +3860,7 @@
       "ingredients": "Milk Skim Strawberry 26-27"
     },
     "238931": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Salsa Cups 26-27"
     },
     "238932": {
@@ -3761,11 +3916,11 @@
       "ingredients": "Applesauce Cup (C) 26-27"
     },
     "251385": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Milk, Whole Half Pint 50/cs 26-27"
     },
     "251386": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Milk 1% Chocolate 26-27"
     },
     "251388": {
@@ -3805,7 +3960,7 @@
       "ingredients": "Peas 26-27; Carrot Slices (C) 26-27; Butter Bud Sauce 26-27 (Boiling Water 26-27 ; Butter Flakes 26-27); Fajita Blend Seasoning 26-27"
     },
     "252893": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Mixed Fruit (C) 26-27"
     },
     "252894": {
@@ -3817,11 +3972,11 @@
       "ingredients": "Pizza Cheese 26-27; Chicken Fajita Strips 30# CS (C) 26-27; BBQ Sauce 26-27; Mild Cheddar Cheese Shredded 26-27; Veg, Green Chiles, Diced, Canned, 6/#10 (P) 26-27; Diced Red Onion 26-27; Cilantro 1lb 26-27"
     },
     "252896": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Corn (C) 26-27; Butter Bud Sauce 26-27 (Boiling Water 26-27 ; Butter Flakes 26-27); Fajita Blend Seasoning 26-27"
     },
     "254360": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Milk Skim Cookies N' Cream 26-27"
     }
   }

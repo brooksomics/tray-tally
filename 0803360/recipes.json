@@ -433,6 +433,33 @@
         "ironUOM": "mg"
       }
     },
+    "50013": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 50013,
+        "recipeServingID": 50013,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 353,
+        "caloriesUOM": "kcals",
+        "sugar": 3.27,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 4.55,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 8.64,
+        "dietaryFiberUOM": "g",
+        "protein": 11.84,
+        "proteinUOM": "g",
+        "sodium": 784.14,
+        "sodiumUOM": "mg",
+        "calcium": 221.93,
+        "calciumUOM": "mg",
+        "iron": 2.97,
+        "ironUOM": "mg"
+      }
+    },
     "50014": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -1135,6 +1162,33 @@
         "ironUOM": "mg"
       }
     },
+    "55648": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 55648,
+        "recipeServingID": 55648,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 309,
+        "caloriesUOM": "kcals",
+        "sugar": 8.59,
+        "sugarUOM": "g",
+        "addedSugar": 3.93,
+        "addedSugarUOM": "g",
+        "saturatedFat": 3.23,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4.7,
+        "dietaryFiberUOM": "g",
+        "protein": 20.95,
+        "proteinUOM": "g",
+        "sodium": 584.11,
+        "sodiumUOM": "mg",
+        "calcium": 88.8,
+        "calciumUOM": "mg",
+        "iron": 2.39,
+        "ironUOM": "mg"
+      }
+    },
     "55652": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -1294,7 +1348,7 @@
       }
     },
     "74458": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-14",
       "record": {
         "recipeID": 74458,
         "recipeServingID": 74458,
@@ -1313,7 +1367,11 @@
         "protein": 1.46,
         "proteinUOM": "g",
         "sodium": 192.41,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 9.78,
+        "calciumUOM": "mg",
+        "iron": 0.39,
+        "ironUOM": "mg"
       }
     },
     "74464": {
@@ -2022,7 +2080,7 @@
       }
     },
     "136429": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-14",
       "record": {
         "recipeID": 136429,
         "recipeServingID": 136429,
@@ -2041,7 +2099,11 @@
         "protein": 6.85,
         "proteinUOM": "g",
         "sodium": 295.68,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 52.94,
+        "calciumUOM": "mg",
+        "iron": 2.48,
+        "ironUOM": "mg"
       }
     },
     "140211": {
@@ -2272,6 +2334,33 @@
         "calcium": 201.79,
         "calciumUOM": "mg",
         "iron": 5.04,
+        "ironUOM": "mg"
+      }
+    },
+    "164659": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 164659,
+        "recipeServingID": 164659,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 236,
+        "caloriesUOM": "kcals",
+        "sugar": 8.59,
+        "sugarUOM": "g",
+        "addedSugar": 3.93,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.02,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4.7,
+        "dietaryFiberUOM": "g",
+        "protein": 16.58,
+        "proteinUOM": "g",
+        "sodium": 654.11,
+        "sodiumUOM": "mg",
+        "calcium": 104.67,
+        "calciumUOM": "mg",
+        "iron": 5.45,
         "ironUOM": "mg"
       }
     },
@@ -2727,6 +2816,33 @@
         "calcium": 248.71,
         "calciumUOM": "mg",
         "iron": 2.44,
+        "ironUOM": "mg"
+      }
+    },
+    "226794": {
+      "fetchedAt": "2026-11-14",
+      "record": {
+        "recipeID": 226794,
+        "recipeServingID": 226794,
+        "recipeCategoryDescription": "CONDIMENTS",
+        "servingSize": null,
+        "calories": 44,
+        "caloriesUOM": "kcals",
+        "sugar": 0.41,
+        "sugarUOM": "g",
+        "addedSugar": 0.04,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.43,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0.4,
+        "dietaryFiberUOM": "g",
+        "protein": 0.56,
+        "proteinUOM": "g",
+        "sodium": 155.54,
+        "sodiumUOM": "mg",
+        "calcium": 11.34,
+        "calciumUOM": "mg",
+        "iron": 0.29,
         "ironUOM": "mg"
       }
     },
@@ -3319,11 +3435,11 @@
   },
   "ingredients": {
     "49954": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Low Fat 1% White Milk"
     },
     "49955": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Skim White Milk"
     },
     "49956": {
@@ -3359,11 +3475,11 @@
       "ingredients": "Cucumber; Roma Tomato; Cider Vinegar; Vegetable Oil; Parmesan Cheese; Salt; Black Pepper; Dry Mustard; Crushed Red Pepper; Parsley; Oregano Flakes; Basil Flakes"
     },
     "49990": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Peanut Butter; Whole Wheat Sandwich Bread; Grape Jelly"
     },
     "49993": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Mustard"
     },
     "49995": {
@@ -3382,12 +3498,16 @@
       "fetchedAt": "2026-10-27",
       "ingredients": "Seasoned Meat Mixture (Ground Beef; Ground Turkey; Canned Whole Tomatoes; Water; Onions; Chili Powder; Ground Cumin; Granulated Garlic; Salt; Crushed Red Pepper); Tortilla Chips; Cheddar Cheese Sauce"
     },
+    "50013": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Homemade Refried Beans (Pinto Beans; Onions; Vegetable Oil; Sliced Jalapeno Peppers; Salt); 8\" Flour Tortilla; Shredded Cheddar Cheese"
+    },
     "50014": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Seasoned Meat Mixture (Ground Beef; Ground Turkey; Canned Whole Tomatoes; Water; Onions; Chili Powder; Ground Cumin; Granulated Garlic; Salt; Crushed Red Pepper); Taco Shells; Shredded Cheddar Cheese"
     },
     "50033": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Baby Carrots"
     },
     "50035": {
@@ -3395,7 +3515,7 @@
       "ingredients": "Broccoli"
     },
     "50042": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Canned Whole Tomatoes; Red Onions; Cilantro; Lemon Jucie; Fresh Jalapeno; Minced Garlic; Crushed Red Pepper; Salt"
     },
     "50045": {
@@ -3463,7 +3583,7 @@
       "ingredients": "Hot Dog Bun; Hot Dog"
     },
     "55635": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Cucumber"
     },
     "55636": {
@@ -3487,7 +3607,7 @@
       "ingredients": "Watermelon"
     },
     "55660": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Low Fat 1%  Chocolate Milk"
     },
     "55661": {
@@ -3507,7 +3627,7 @@
       "ingredients": "Granola, Cinnamon"
     },
     "74458": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Corn; Zucchini; Roma Tomato; Onions; Green Peppers; Red Peppers; Vegetable Oil; Salt; Black Pepper"
     },
     "74464": {
@@ -3515,7 +3635,7 @@
       "ingredients": "Parmesan Cheese"
     },
     "76351": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Mayo IW Packet"
     },
     "76353": {
@@ -3555,7 +3675,7 @@
       "ingredients": "Homestyle Chicken Patty; Hamburger Bun"
     },
     "99422": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Cucumber; Chili Lime Seasoning"
     },
     "100734": {
@@ -3587,7 +3707,7 @@
       "ingredients": "Blueberries"
     },
     "120536": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Canned Peaches"
     },
     "120537": {
@@ -3623,7 +3743,7 @@
       "ingredients": "Garbanzo Beans (1 no 10 can=12 cups drained.  3.25 qts  with liquid ); Cucumber; Red Peppers; Red Onions; Cider Vinegar; Vegetable Oil; Sugar; Minced Garlic; Salt; Dry Mustard; Crushed Red Pepper; Oregano Flakes; Parsley"
     },
     "140211": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Whole Wheat Sandwich Bread; Chickpea Butter; Grape Jelly"
     },
     "141503": {
@@ -3679,7 +3799,7 @@
       "ingredients": "Pancakes, Bulk; Pork Sausage Patty"
     },
     "212426": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Apple Slices, Unsweetened Canned; Strawberries"
     },
     "212435": {
@@ -3687,7 +3807,7 @@
       "ingredients": "Whole Wheat Sandwich Bread; Sliced Ham; American Cheese"
     },
     "212437": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Whole Wheat Sandwich Bread; Oven Roasted Turkey Breast; American Cheese"
     },
     "212440": {
@@ -3702,8 +3822,12 @@
       "fetchedAt": "2026-10-22",
       "ingredients": "Yogurt, Strawberry IW; Muffin, Sweet Potato Chocolate Chip Muffin (Canned Sweet Potato; Flour; Brown Sugar; Liquid Whole Eggs; 1% Buttermilk; Vegetable Oil; Chocolate Chips; Brown Sugar; Flour; Unalted Butter; Oats; Baking Soda; Salt; Ground Cinnamon; Salt; Ground Cinnamon); Mozzarella String Cheese"
     },
+    "226794": {
+      "fetchedAt": "2026-11-14",
+      "ingredients": "Water; Green Chile Chopped; Canned Whole Tomatoes; Onions; Flour; Vegetable Oil; Fresh Jalapeno; Cilantro; Minced Garlic; Salt; Vegetable Base"
+    },
     "229358": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-14",
       "ingredients": "Apple Slices, Fresh IW"
     },
     "235541": {
