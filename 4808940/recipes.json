@@ -1541,7 +1541,7 @@
       }
     },
     "115141": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 115141,
         "recipeServingID": 115141,
@@ -1560,7 +1560,11 @@
         "protein": 0.23,
         "proteinUOM": "g",
         "sodium": 27.64,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 11.34,
+        "calciumUOM": "mg",
+        "iron": 0.32,
+        "ironUOM": "mg"
       }
     },
     "115143": {
@@ -1645,7 +1649,7 @@
       }
     },
     "131208": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 131208,
         "recipeServingID": 131208,
@@ -1664,7 +1668,11 @@
         "protein": 18.78,
         "proteinUOM": "g",
         "sodium": 346.98,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 281.4,
+        "calciumUOM": "mg",
+        "iron": 4.86,
+        "ironUOM": "mg"
       }
     },
     "131209": {
@@ -1776,7 +1784,7 @@
       }
     },
     "138379": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 138379,
         "recipeServingID": 138379,
@@ -1795,7 +1803,11 @@
         "protein": 19.16,
         "proteinUOM": "g",
         "sodium": 748,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 417,
+        "calciumUOM": "mg",
+        "iron": 2,
+        "ironUOM": "mg"
       }
     },
     "138380": {
@@ -2096,7 +2108,7 @@
       }
     },
     "153087": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 153087,
         "recipeServingID": 153087,
@@ -2115,7 +2127,11 @@
         "protein": 3.5,
         "proteinUOM": "g",
         "sodium": 100.38,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 5,
+        "calciumUOM": "mg",
+        "iron": 0.8,
+        "ironUOM": "mg"
       }
     },
     "157101": {
@@ -2443,7 +2459,7 @@
       }
     },
     "187754": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 187754,
         "recipeServingID": 187754,
@@ -2462,7 +2478,11 @@
         "protein": 12,
         "proteinUOM": "g",
         "sodium": 900,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 13,
+        "calciumUOM": "mg",
+        "iron": 2,
+        "ironUOM": "mg"
       }
     },
     "187756": {
@@ -2574,7 +2594,7 @@
       }
     },
     "202521": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 202521,
         "recipeServingID": 202521,
@@ -2593,7 +2613,11 @@
         "protein": 17.19,
         "proteinUOM": "g",
         "sodium": 808.88,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 423.28,
+        "calciumUOM": "mg",
+        "iron": 5.56,
+        "ironUOM": "mg"
       }
     },
     "202939": {
@@ -2678,7 +2702,7 @@
       }
     },
     "214180": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 214180,
         "recipeServingID": 214180,
@@ -2697,7 +2721,11 @@
         "protein": 0.38,
         "proteinUOM": "g",
         "sodium": 1.6,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 8.76,
+        "calciumUOM": "mg",
+        "iron": 0.17,
+        "ironUOM": "mg"
       }
     },
     "216375": {
@@ -2728,7 +2756,7 @@
       }
     },
     "219507": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 219507,
         "recipeServingID": 219507,
@@ -2747,7 +2775,11 @@
         "protein": 0,
         "proteinUOM": "g",
         "sodium": 0,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 20,
+        "calciumUOM": "mg",
+        "iron": 0.5,
+        "ironUOM": "mg"
       }
     },
     "219508": {
@@ -2994,7 +3026,7 @@
       }
     },
     "230039": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 230039,
         "recipeServingID": 230039,
@@ -3013,11 +3045,15 @@
         "protein": 14.73,
         "proteinUOM": "g",
         "sodium": 302.55,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 245.02,
+        "calciumUOM": "mg",
+        "iron": 2.28,
+        "ironUOM": "mg"
       }
     },
     "230040": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 230040,
         "recipeServingID": 230040,
@@ -3036,7 +3072,11 @@
         "protein": 9,
         "proteinUOM": "g",
         "sodium": 209,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 235,
+        "calciumUOM": "mg",
+        "iron": 1.44,
+        "ironUOM": "mg"
       }
     },
     "230041": {
@@ -3067,7 +3107,7 @@
       }
     },
     "230042": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 230042,
         "recipeServingID": 230042,
@@ -3086,7 +3126,11 @@
         "protein": 18.53,
         "proteinUOM": "g",
         "sodium": 597.5,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 41.74,
+        "calciumUOM": "mg",
+        "iron": 1.91,
+        "ironUOM": "mg"
       }
     },
     "234976": {
@@ -3144,7 +3188,7 @@
       }
     },
     "242365": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 242365,
         "recipeServingID": 242365,
@@ -3163,7 +3207,11 @@
         "protein": 24.57,
         "proteinUOM": "g",
         "sodium": 429.48,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 279.4,
+        "calciumUOM": "mg",
+        "iron": 4.1,
+        "ironUOM": "mg"
       }
     },
     "242366": {
@@ -3329,7 +3377,7 @@
       }
     },
     "244372": {
-      "fetchedAt": "2026-10-20",
+      "fetchedAt": "2026-11-21",
       "record": {
         "recipeID": 244372,
         "recipeServingID": 244372,
@@ -3348,7 +3396,11 @@
         "protein": 10.56,
         "proteinUOM": "g",
         "sodium": 633.11,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 90.69,
+        "calciumUOM": "mg",
+        "iron": 3.4,
+        "ironUOM": "mg"
       }
     },
     "249891": {
@@ -3536,11 +3588,11 @@
       "ingredients": "Vegetable Broth/Stock (WATER; Vegetable Base (CUSTOM CULINARY: A blend of vegetables (Powders [Tomato, Onion, Carrot, Garlic], Vegetable Purees [Carrot, Celery, Onion], Tomato Paste), Water, Yeast Extract, Torula Yeast, Canola Oil, Palm Oil, Sugar, Potassium Chloride, Salt, Contains 2 percent or less of Natural Flavoring, Extract of Carrot, Disodium Inosinate, Disodium Guanylate.                                                        , )); Fritos; Lentil (lentils); Diced Tomatoes (Tomatoes, Tomato Juice, Less Than 2% of: Salt, Calcium Chloride, Citric Acid); Onion, Yellow, Fresh; Fresh Red Bell Pepper; Pepper, Poblano, Fresh; Tomato Paste (Tomato Paste, Citric Acid); Removed in CN25 CHILI POWDER; Oil, Canola; GARLIC,RAW; Cumin; Granulated Salt"
     },
     "17098": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Cinnamon Toast Crunch (Whole Grain Wheat, Sugar, Rice Flour, Polydextrose, Canola and/or Sunflower Oil, Maltodextrin, Dextrose, Salt, Cinnamon, Trisodium Phosphate, Soy Lecithin, Caramel Color. BHT Added to Preserve Freshness. Vitamins and Minerals: Calcium Carbonate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.)"
     },
     "17126": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Whole Wheat Pullman O/T SL (Whole wheat flour, enriched wheat flour(wheat flour, calcium sulfate, ferrous sulfate, niacin, thiamine hydrochloride ,riboflavin, folic acid, and tricalcium phosphate), sugar, soybean oil, salt, wheat gluten, dry yeast (yeast, soritan monostearate, ascorbic acid), dough improver (wheat flour, diacetyl tartaric acid Esters of mono and diglycerides, absorbic acid, enzymes, soybean oil,  potassium  iodate) .                                                                                                              Allergens:                                                                                                             Contains wheat/gluten. Processed in a facility that also processes milk, egg, tree nuts. ); Butter Spread, Vegan, Smart Balance (Vegetable Oil Blend (Canola, Palm, and Olive Oils), Water, contains less than 2% of Salt, Pea Protein, Natural and Artificial Flavors, Sunflower Lecithin, Vitamin A Palmitate, Beta-Carotene (Color), Vitamin D, Monoglycerides of Vegetable Fatty Acids (Emulsifier); and Potassium Sorbate, Lactic Acid, Calcium Disodium EDTA (To Preserve Freshness).)"
     },
     "17127": {
@@ -3582,6 +3634,10 @@
     "17164": {
       "fetchedAt": "2026-10-20",
       "ingredients": "Removed in CN25 GRAPES,RED OR GRN (EURO TYPE,SUCH AS THOMPSON SEEDLESS),RAW"
+    },
+    "17168": {
+      "fetchedAt": "2026-11-21",
+      "ingredients": "Peaches, sliced"
     },
     "17188": {
       "fetchedAt": "2026-11-07",
@@ -3640,7 +3696,7 @@
       "ingredients": "Edamame; Fried Rice (Brown Rice (Long grain parboiled brown rice.); WATER; Peas, Frozen; Carrots, Shredded; Sauce, Soy, Light (Water, soybeans, salt, sugar, vinegar, lactic acid); Onion, Yellow, Fresh; Sesame Oil Non GMO; GARLIC,RAW; Oil, Canola; Vegetable Base (CUSTOM CULINARY: A blend of vegetables (Powders [Tomato, Onion, Carrot, Garlic], Vegetable Purees [Carrot, Celery, Onion], Tomato Paste), Water, Yeast Extract, Torula Yeast, Canola Oil, Palm Oil, Sugar, Potassium Chloride, Salt, Contains 2 percent or less of Natural Flavoring, Extract of Carrot, Disodium Inosinate, Disodium Guanylate.                                                        , ); Oil, Canola; Oil, Canola; Garlic Powder; ONIONS,SPRING OR SCALLIONS (INCL TOPS&amp;BULB),RAW; Removed in CN25 GINGER,GROUND; Granulated Salt)"
     },
     "32886": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Concord Grape Jelly (Concord Grapes, Sugar, Fruit Pectin, Citric Acid, Sodium Citrate.)"
     },
     "33509": {
@@ -3652,7 +3708,7 @@
       "ingredients": "Milk, Fat Free Chocolate, Half Pint"
     },
     "35788": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Milk, 1%, Half Pint"
     },
     "35789": {
@@ -3700,7 +3756,7 @@
       "ingredients": "BBQ Drumstick (Glazed Chicken Drumsticks (Chicken drumsticks, water, contains 2% or less of the following: brown sugar, canola oil, caramelized sugar, carrot powder, citric acid, garlic powder,, maltodextrin, modified food starch, natural flavors, onion powder, salt, sodium phosphates, spice, sugar, vegetable stock (onion, celery, carrot), xanthan gum,, yeast extract. Blanched in vegetable oil.); BBQ Sauce (Ketchup ES (Tomato Concentrate, sugar, vinegar, salt, natural flavors, potassium chloride, onion powder. citric acid, garlic powder); Onion, Yellow, Fresh; WATER; Honey Pure Clover; Rice Vinegar; Hot Sauce (Distilled Vinegar, Aged Cayenne Red Peppers, Salt, Water, Canola Oil, Paprika, Xanthan Gum, Natural Butter Type Flavor And Garlic Powder.); Butter Spread, Vegan, Smart Balance (Vegetable Oil Blend (Canola, Palm, and Olive Oils), Water, contains less than 2% of Salt, Pea Protein, Natural and Artificial Flavors, Sunflower Lecithin, Vitamin A Palmitate, Beta-Carotene (Color), Vitamin D, Monoglycerides of Vegetable Fatty Acids (Emulsifier); and Potassium Sorbate, Lactic Acid, Calcium Disodium EDTA (To Preserve Freshness).); Tomato Paste (Tomato Paste, Citric Acid); GARLIC,RAW; Ground Black Pepper; Spice, Paprika; Granulated Salt); Ground Black Pepper; Granulated Salt); Shells and Cheese (Cheese Sauce, Yellow (CHEDDAR CHEESE (pasteurized milk, cheese culture, salt, enzymes), WATER, NONFAT DRY MILK, RICE FLOUR, POTASSIUM CITRATE, CONTAINS LESS THAN 2% OF SALT, PAPRIKA EXTRACT, ANNATTO EXTRACT); Pasta, Medium Shells  (Durum wheat semolina, niacin, iron (ferrous sulfate), thiamin mononitrate, riboflavin, folic acid); Cheese, Mozzarella (Pasteurized Part Skim Milk, Cheese Cultures, Salt, Enzymes, Potato Starch and Powdered, Cellulose (to prevent caking), Sorbic Acid, Natamycin (a preservative) ); Shredded Cheddar Cheese (Cheddar Cheese (cultured pasteurized milk, salt, enzymes, annato (color), anticaking blend (potato starch, cellulose, natamycin (natural mold inhibitor). ); Granulated Salt)"
     },
     "95736": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-21",
       "ingredients": "RS Cocoa Puffs (Whole Grain Corn, Sugar, Corn Meal, Corn Syrup, Cocoa Processed with Alkali, Canola and/or Sunflower Oil, Caramel Color, Salt, Fructose, Refiner's Syrup, Baking Soda, Natural Flavor. Vitamins and Minerals: Tricalcium Phosphate, Calcium Carbonate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.)"
     },
     "115137": {
@@ -3724,7 +3780,7 @@
       "ingredients": "Cherry/Grape Tomato"
     },
     "115158": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Cereal, Blueberry Chex (Whole Grain Rice, Rice, Sugar, Canola Oil, Blueberry Powder, Salt, Molasses, Natural Flavor. Vitamin E (mixed tocopherols)                                           Minerals: Calcium Carbonate, Iron and Zinc (mineral nutrients), Vitamin C (sodium ascorbate), A B Vitamin (niacinamide), Vitamin B2 (riboflavin), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin mononitrate), Vitamin A (palmitate), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.)"
     },
     "131206": {
@@ -3800,7 +3856,7 @@
       "ingredients": "Rebellyous Plant Based Kickin Tenders (INGREDIENTS: Rehydrated Soy Protein (Water, Soy Protein Concentrate, Soy Protein Isolate), Canola Oil, Breading (Enriched Wheat Flour [Wheat Flour, Niacin,, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid], Vinegar, Vegetable Oil [Canola and/or Sunflower], Salt, Baking Soda, Yeast, Spice Extractives), Methylcellulose, Seasoning(Maltodextrin, Sugar, Salt, Yeast Extract, Onion Powder, Dehydrated Garlic, Natural Flavor, Spices, Torula Yeast, Citric Acid, Extractives of Turmeric [Color]), Corn Starch, Salt.); Fried Rice (Brown Rice (Long grain parboiled brown rice.); WATER; Peas, Frozen; Carrots, Shredded; Sauce, Soy, Light (Water, soybeans, salt, sugar, vinegar, lactic acid); Onion, Yellow, Fresh; Sesame Oil Non GMO; GARLIC,RAW; Oil, Canola; Vegetable Base (CUSTOM CULINARY: A blend of vegetables (Powders [Tomato, Onion, Carrot, Garlic], Vegetable Purees [Carrot, Celery, Onion], Tomato Paste), Water, Yeast Extract, Torula Yeast, Canola Oil, Palm Oil, Sugar, Potassium Chloride, Salt, Contains 2 percent or less of Natural Flavoring, Extract of Carrot, Disodium Inosinate, Disodium Guanylate.                                                        , ); Oil, Canola; Oil, Canola; Garlic Powder; ONIONS,SPRING OR SCALLIONS (INCL TOPS&amp;BULB),RAW; Removed in CN25 GINGER,GROUND; Granulated Salt)"
     },
     "162339": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Orange Tangerine Juice (100% Fruit Juice (Water sufficient to reconstitute Pear, Orange, Tangerine and/or Apple Juice concentrates), Natural Flavors and Citric Acid)"
     },
     "163005": {
@@ -3824,7 +3880,7 @@
       "ingredients": "Mayonnaise (Soybean Oil, Water, Egg, Distilled Vinegar, Egg Yolk,, Contains 2% or less of Salt, Sugar, Lemon Juice Concentrate, Calcium Disodium Edta, Paprika Extract, Natural Flavor); Grated Parmesan Cheese (PARMESAN CHEESE (CULTURED PASTEURIZED PART-SKIM MILK, SALT, ENZYMES), POWDERED CELLULOSE ADDED TO, PREVENT CAKING, SALT, POTASSIUM SORBATE (PRESERVATIVE)., CONTAINS: MILK); Mustard (Distilled vinegar and water, mustard seed, salt, turmeric, paprika.); Oil, Canola; GARLIC,RAW; Lemon Juice New; Ground Black Pepper"
     },
     "171643": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Trix Cereal (Whole Grain Corn, Rice Flour, Sugar, Corn Syrup, Canola and/or Sunflower Oil, Color (vegetable and fruit juice, annatto extract, turmeric extract), Salt, Trisodium Phosphate, Natural Flavor, Citric Acid, Malic Acid, Rosemary Extract. Vitamins and Minerals: Calcium Carbonate, Tricalcium Phosphate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.)"
     },
     "171927": {
@@ -3943,6 +3999,10 @@
       "fetchedAt": "2026-10-20",
       "ingredients": "Applesauce Razzleberry, Unsweetened, Cup, 4.5 oz"
     },
+    "242372": {
+      "fetchedAt": "2026-11-21",
+      "ingredients": "French Toast Sticks (SY 26-27) (BREAD (WHOLE WHEAT FLOUR, WATER, ENRICHED WHEAT FLOUR [WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID], WHEAT GLUTEN, SUGAR, YEAST, SALT, SOYBEAN OIL, CULTURED WHEAT FLOUR, VINEGAR, SOY LECITHIN, ASCORBIC ACID, ENZYME), WATER, WHOLE WHEAT FLOUR, SOYBEAN OIL, SUGAR, ENRICHED YELLOW CORN FLOUR (YELLOW CORN FLOUR, NIACIN, IRON AS FERROUS SULFATE, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), CONTAINS LESS THAN 2% OF THE FOLLOWING: SOY FLOUR, SALT, GUM ARABIC, DRIED YEAST, NATURAL FLAV, CARRAGEENAN, LEAVENING (BAKING SODA, MONOCALCIUM PHOSPHATE), DEXTROSE, SOY LECITHIN.)"
+    },
     "242374": {
       "fetchedAt": "2026-10-23",
       "ingredients": "Scrambled Eggs (Liquid Eggs (Whole Eggs, Citric Acid, 0.15% Water Added As a Carrier For Citric Acid. Citric Acid Added To Preserve Color., ); 1% Lowfat Milk; Ground Black Pepper); Tortilla, Flour, 6\" (Enriched Wheat Flour (Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin,, Folic Acid), Malted Barley Flour, Water, Soybean Oil and Hydrogenated Soybean Oil, Baking Powder (sodium Bicarbonate, Corn Starch, Sodium Aluminum Sulfate,, Calcium Sulfate, Monocalcium Phosphate), Salt); Shredded Cheddar Cheese (Cheddar Cheese (cultured pasteurized milk, salt, enzymes, annato (color), anticaking blend (potato starch, cellulose, natamycin (natural mold inhibitor). ); Potatoes, Seasoned, Diced (Potatoes, Vegetable Oil (Contains One Or More Of The Following Oils:, Canola, Soybean, Cottonseed, Sunflower, Corn), Bleached Enriched, Wheat Flour (Flour, Niacin, Reduced Iron, Thiamine Mononitrate,, Riboflavin, Folic Acid). Contains 2% or less of Caramel Color, Cocoa, Powder (Processed With Alkali), Degermed Yellow Corn Meal, Dextrin,, Dextrose, Garlic Powder, Leavening (Sodium Acid Pyrophosphate,, Sodium Bicarbonate), Natural Garlic Flavor, Onion Powder, Paprika, Extract (color), Rice Flour, Salt, Sodium Acid Pyrophosphate Added To, Maintain Color, Spices, Tapioca Starch, Tapioca Starch - Modified,, Xanthan Gum. )"
@@ -3960,7 +4020,7 @@
       "ingredients": "Chicken Bites New SY 26-27 (4 each) (Ingredients: Chicken breast meat with rib meat, water, salt, sodium phosphate, onion powder, garlic powder, and modified corn starch., , Breaded With: Whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), salt, spices, sugar, oleoresin paprika, dried yeast, and garlic powder.  , , Battered With: Water, whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), buttermilk blend (buttermilk, whey solids), salt, dextrose, citric acid, leavening (sodium acid pyrophosphate, sodium bicarbonate, monocalcium phosphate), oleoresin paprika, and xanthan gum.  , , Predusted With: Whole wheat flour, enriched wheat flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), leavening (sodium bicarbonate, monocalcium phosphate, sodium acid pyrophosphate), salt, spices, corn starch, garlic powder, and oleoresin paprika.  , , Note: Breading is set in vegetable oil.)"
     },
     "252686": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Milk, 2%, Half Pint"
     },
     "252688": {

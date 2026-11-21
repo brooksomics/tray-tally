@@ -1108,6 +1108,60 @@
         "ironUOM": "mg"
       }
     },
+    "162031": {
+      "fetchedAt": "2026-11-21",
+      "record": {
+        "recipeID": 162031,
+        "recipeServingID": 162031,
+        "recipeCategoryDescription": "GRAIN",
+        "servingSize": null,
+        "calories": 141,
+        "caloriesUOM": "kcals",
+        "sugar": 11.91,
+        "sugarUOM": "g",
+        "addedSugar": 11.91,
+        "addedSugarUOM": "g",
+        "saturatedFat": 1.66,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1,
+        "dietaryFiberUOM": "g",
+        "protein": 2.5,
+        "proteinUOM": "g",
+        "sodium": 125,
+        "sodiumUOM": "mg",
+        "calcium": 54,
+        "calciumUOM": "mg",
+        "iron": 0.5,
+        "ironUOM": "mg"
+      }
+    },
+    "162036": {
+      "fetchedAt": "2026-11-21",
+      "record": {
+        "recipeID": 162036,
+        "recipeServingID": 162036,
+        "recipeCategoryDescription": "CONDIMENTS",
+        "servingSize": null,
+        "calories": 110,
+        "caloriesUOM": "kcals",
+        "sugar": 24,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1,
+        "dietaryFiberUOM": "g",
+        "protein": 0,
+        "proteinUOM": "g",
+        "sodium": 10,
+        "sodiumUOM": "mg",
+        "calcium": 0,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
     "163712": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -2053,6 +2107,60 @@
         "ironUOM": "mg"
       }
     },
+    "225262": {
+      "fetchedAt": "2026-11-21",
+      "record": {
+        "recipeID": 225262,
+        "recipeServingID": 225262,
+        "recipeCategoryDescription": "ENTREE",
+        "servingSize": null,
+        "calories": 103,
+        "caloriesUOM": "kcals",
+        "sugar": 0,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.51,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 18.08,
+        "proteinUOM": "g",
+        "sodium": 710.77,
+        "sodiumUOM": "mg",
+        "calcium": 1.62,
+        "calciumUOM": "mg",
+        "iron": 0.41,
+        "ironUOM": "mg"
+      }
+    },
+    "225264": {
+      "fetchedAt": "2026-11-21",
+      "record": {
+        "recipeID": 225264,
+        "recipeServingID": 225264,
+        "recipeCategoryDescription": "GRAIN",
+        "servingSize": null,
+        "calories": 190,
+        "caloriesUOM": "kcals",
+        "sugar": 6,
+        "sugarUOM": "g",
+        "addedSugar": 5,
+        "addedSugarUOM": "g",
+        "saturatedFat": 1,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1,
+        "dietaryFiberUOM": "g",
+        "protein": 5,
+        "proteinUOM": "g",
+        "sodium": 280,
+        "sodiumUOM": "mg",
+        "calcium": 40,
+        "calciumUOM": "mg",
+        "iron": 1.9,
+        "ironUOM": "mg"
+      }
+    },
     "227792": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -2893,11 +3001,11 @@
   },
   "ingredients": {
     "147698": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-11-21",
       "ingredients": "1% White Milk (Low Fat Milk, Vitamin A palmitate, Vitamin D3)"
     },
     "147699": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Chocolate Milk (Grade A skim milk, liquid sucrose (sugar, water), cocoa (processed with alkali, corn starch, salt, carrageenan, guar gum, natural flavor, vitamin A palmitate, vitamin D3)"
     },
     "147701": {
@@ -2921,11 +3029,11 @@
       "ingredients": "Mixed Fruit (Peaches, Pears, Grapes, Water, White Grape Juice Concentrate, Ascorbic Acid (100% Vitamin C), Citric Acid)"
     },
     "147719": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Assorted 100% Juice"
     },
     "147720": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Strawberry Milk (Grade A Skim Milk, Liquid Sucrose (Sugar, Water), Natural Flavor, Beet Juice Powder Guar Gum, Carrageenan, Vitamin A Palmitate, Vitamin D3)"
     },
     "147723": {
@@ -2977,7 +3085,7 @@
       "ingredients": "Corn (U.S. Grade B whole kernel corn that is canned with no added salt); Salt (Salt, potassium iodide, dextrose, sodium bicarbonate and yellow prussiate of soda); Black Pepper (Ground black pepper)"
     },
     "147775": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Green Beans (U.S. Grade B or better cut green beans that are low-sodium.); Ham Base (Smoked Ham [Cured With Water, Salt, Sodium Lactate, Natural Hickory Smoke Flavor, Corn Syrup, Dextrose, Sodium Phosphates, Sugar, Sodium Diacetate, Sodium Erythorbate, Sodium Nitrite], Salt, Dextrose, Sugar, Yeast Extract, Whey, Xanthan Gum, Spice Extractive); Black Pepper (Ground black pepper)"
     },
     "147780": {
@@ -3056,6 +3164,14 @@
       "fetchedAt": "2026-10-23",
       "ingredients": "Water; Grits (ENRICHED WHITE CORN GRITS (CORN GRITS, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID)); Salt (Salt, potassium iodide, dextrose, sodium bicarbonate and yellow prussiate of soda); Margarine (PALM OIL, WATER, SOYBEAN OIL, SALT, CONTAINS LESS THAN 2% OF SOY LECITHIN, POTASSIUM SORBATE (A PRESERVATIVE), VEGETABLE MONO & DIGLYCERIDES, CITRIC ACID, NATURAL & ARTIFICIAL FLAVOR, BETA CAROTENE (COLOR), VITAMIN A PALMITATE ADDED, WHEY)"
     },
+    "162031": {
+      "fetchedAt": "2026-11-21",
+      "ingredients": "Pumpkin Bread (WATER, WHOLE WHEAT FLOUR, ENRICHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMINE MONONITRATE, RIBOFLAVIN. FOLIC ACID), GRANULATED SUGAR, SOYBEAN OIL, PUMPKIN, EGG WHITES. DEFATTED SOY FLOUR, SODIUM ACID PYROPHOSPHTE, WHEAT GLUTEN, SODIUM BICARBONATE, MODIFIED CORN STARCH, MODIFIED WHEAT STARCH. DEXTROSE, MONO- AND DIGLYCERIDES, DRY HONEY SOLIDS. CORN STARCH, CINNAMON, SALT, GROUND GINGER, GUAR GUM, XANTHAN GUM, MONOCALCIUM PHOSPHATE, GROUND CLOVES, SOY LECITHIN, WHEY); Whipped cream (Water, High Fructose Corn Syrup, Hydrogenated Vegetable Oil (Palm, Palm Kernel, Coconut And/Or Cottonseed), Contains Less Than 2% of the Following: *Sodium Caseinate (A Milk Derivative), Dextrose, Artificial Flavor, Polysorbate 60, Sorbitan Monostearate, Guar Gum, Xanthan Gum, Colored With Turmeric And Annatto Extracts. *Not a Source of Lactose)"
+    },
+    "162036": {
+      "fetchedAt": "2026-11-21",
+      "ingredients": "Cranberry Sauce (Cranberries,High Fructose Corn Syrup,Filtered Water,Corn Syrup,Citric Acid)"
+    },
     "163712": {
       "fetchedAt": "2026-11-14",
       "ingredients": "Satsuma (Satsuma)"
@@ -3105,7 +3221,7 @@
       "ingredients": "Trix Cereal (Whole Grain Corn, Rice Flour, Sugar, Corn Syrup, Canola and/or Sunflower Oil, Color (vegetable and fruit juice, annatto extract, turmeric extract), Salt, Trisodium Phosphate, Natural Flavor, Citric Acid, Malic Acid, Rosemary, Extract. Vitamins and Minerals: Calcium Carbonate, Tricalcium Phosphate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin, mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3)"
     },
     "179059": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Lactose-Free Milk (Fat Free Milk, Lactase Enzyme, Vitamin A Palmitate, Vitamin D3)"
     },
     "179063": {
@@ -3129,7 +3245,7 @@
       "ingredients": "Garlic Bread (Bread: Water, enriched wheat flour ([wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], malted barley flour), whole wheat flour, multi-grain flour blend (whole wheat flour, golden flaxseed meal, whole oat flour, rye meal), contains 2% or less of: wheat gluten, soybean oil, sugar, yeast, salt, potassium chloride, malted barley flour, dextrose, corn protein, ascorbic acid added as a dough conditioner, microbial enzymes, corn meal. Spread: soybean oil, water, crushed garlic, palm oil, salt, contains 2% or less of: onion powder, vegetable monoglycerides, citrus fiber, natural flavor, spice, natural garlic flavor, beta-carotene (color))"
     },
     "179077": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Mashed Potatoes (Potatoes, Water.  Contains 2% or less of Cream Cheese (Pasteurized Milk and Cream, Cheese Culture, Salt, Locust Bean Gum), Creamer (Whey, Milk Protein Concentrate), Modified Cellulose, Salt, Sodium Acid Pyrophosphate Added To Maintain Color, Spices, Vegetable Oil (Soybean And/Or Canola Oil), Whole Milk Powder (Pasteurized Skim Milk, Cream))"
     },
     "179078": {
@@ -3195,6 +3311,14 @@
     "210315": {
       "fetchedAt": "2026-11-14",
       "ingredients": "Apple Slices (Apples, calcium ascorbate (to maintain freshness and color))"
+    },
+    "225262": {
+      "fetchedAt": "2026-11-21",
+      "ingredients": "Turkey, Breast Steak (Turkey Breast Meat, Turkey Broth, Contains 2% Or Less Sea Salt, Dextrose, Carrageenan, Sodium Phosphate, Salt, Vegetable Oil); Water; Gravy Mix, Brown BEK Bag (FOOD STARCH-MODIFIED, ENRICHED BLEACHED FLOUR (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), AUTOLYZED YEAST EXTRACT, SALT, HYDROLYZED VEGETABLE PROTEIN (CORN, SOY, AND/OR WHEAT), PALM OIL, MONOSODIUM GLUTAMATE, ONION, NATURAL FLAVORS, Contains less than 2%: BEEF FAT, SPICES, SODIUM CASEINATE, CORN SYRUP SOLIDS, MALTODEXTRIN, LACTIC ACID, GUM ARABIC, SOY LECITHIN, CITRIC ACID, MONO & DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, COLOR ADDED)"
+    },
+    "225264": {
+      "fetchedAt": "2026-11-21",
+      "ingredients": "Dough, Dinner Roll White (ENRICHED BLEACHED FLOUR (WHEAT FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, YEAST, SUGAR, SOYBEAN OIL, Contains less than 2%: SALT, WHEY, DATEM, MONO & DIGLYCERIDES, CALCIUM SULFATE, MONOCALCIUM PHOSPHATE, WHEAT STARCH, AMMONIUM CHLORIDE, CORN STARCH, WHEAT FLOUR, ASCORBIC ACID (ADDED AS A DOUGH CONDITIONER), POTASSIUM BROMATE, AMMONIUM SULFATE, L-CYSTEINE, COLOR ADDED, ENZYMES)"
     },
     "227792": {
       "fetchedAt": "2026-10-22",
@@ -3265,7 +3389,7 @@
       "ingredients": "Philly Beef (Ground Beef (not more than 20% fat), Beef Stock, Contains 2% or less of: Salt, Sodium Phosphate, Beef Flavor, Modified Food Starch, Brown Sugar, Dextrose, Tomato Powder, Natural Flavors, Spices, Citric Acid, Grill Flavor (from Sunflower Oil)); Water; Korean Soy Garlic Sauce (WATER, SUGAR, GARLIC PUREE, GLUTEN FREE SOY SAUCE (WATER, SOYBEANS, SALT), BROWN SUGAR, MODIFIED FOOD STARCH, DISTILLED VINEGAR, CARAMEL COLOR, SALT, XANTHAN GUM, SPICE, SUGARCANE MOLASSES); Broccoli (Broccoli); Brown Rice (Long grain parboiled brown rice); Salt (Salt, potassium iodide, dextrose, sodium bicarbonate and yellow prussiate of soda); Oil (Soybean oil)"
     },
     "250583": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-11-21",
       "ingredients": "Cinnamon Apples (Apples, Water, White Grape Juice Concentrate, Natural Flavor, Ascorbic Acid (Vitamin C), Citric Acid, Salt)"
     },
     "250584": {
