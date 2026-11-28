@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "recipes": {
     "4396": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4451,
         "recipeServingID": 4396,
@@ -29,7 +29,7 @@
       }
     },
     "4400": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4455,
         "recipeServingID": 4400,
@@ -56,7 +56,7 @@
       }
     },
     "4409": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4464,
         "recipeServingID": 4409,
@@ -83,7 +83,7 @@
       }
     },
     "4420": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4475,
         "recipeServingID": 4420,
@@ -110,7 +110,7 @@
       }
     },
     "4432": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4487,
         "recipeServingID": 4432,
@@ -137,7 +137,7 @@
       }
     },
     "4433": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4488,
         "recipeServingID": 4433,
@@ -164,7 +164,7 @@
       }
     },
     "4437": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4492,
         "recipeServingID": 4437,
@@ -191,7 +191,7 @@
       }
     },
     "4471": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4526,
         "recipeServingID": 4471,
@@ -218,7 +218,7 @@
       }
     },
     "4474": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4529,
         "recipeServingID": 4474,
@@ -245,7 +245,7 @@
       }
     },
     "4477": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4532,
         "recipeServingID": 4477,
@@ -272,7 +272,7 @@
       }
     },
     "4484": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4539,
         "recipeServingID": 4484,
@@ -299,7 +299,7 @@
       }
     },
     "4487": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4542,
         "recipeServingID": 4487,
@@ -326,7 +326,7 @@
       }
     },
     "4488": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4543,
         "recipeServingID": 4488,
@@ -353,7 +353,7 @@
       }
     },
     "4511": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4566,
         "recipeServingID": 4511,
@@ -380,7 +380,7 @@
       }
     },
     "4521": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4576,
         "recipeServingID": 4521,
@@ -407,7 +407,7 @@
       }
     },
     "4522": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4577,
         "recipeServingID": 4522,
@@ -434,7 +434,7 @@
       }
     },
     "4524": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4579,
         "recipeServingID": 4524,
@@ -461,7 +461,7 @@
       }
     },
     "4542": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4597,
         "recipeServingID": 4542,
@@ -488,7 +488,7 @@
       }
     },
     "4551": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4606,
         "recipeServingID": 4551,
@@ -515,7 +515,7 @@
       }
     },
     "4552": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4607,
         "recipeServingID": 4552,
@@ -542,7 +542,7 @@
       }
     },
     "4561": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4616,
         "recipeServingID": 4561,
@@ -569,7 +569,7 @@
       }
     },
     "4573": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4628,
         "recipeServingID": 4573,
@@ -596,34 +596,34 @@
       }
     },
     "4580": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4635,
         "recipeServingID": 4580,
         "recipeCategoryDescription": "ENTREE LUNCH/SUPPER",
         "servingSize": "8oz serving",
-        "calories": 498.525,
+        "calories": 323.564,
         "caloriesUOM": "kcals",
-        "sugar": 12.806,
+        "sugar": 5.575,
         "sugarUOM": "g",
         "addedSugar": 1,
         "addedSugarUOM": "g",
-        "saturatedFat": 4.411,
+        "saturatedFat": 2.112,
         "saturatedFatUOM": "g",
-        "dietaryFiber": 7.087,
+        "dietaryFiber": 5.112,
         "dietaryFiberUOM": "g",
-        "protein": 22.766,
+        "protein": 9.858,
         "proteinUOM": "g",
-        "sodium": 925.723,
+        "sodium": 190.77,
         "sodiumUOM": "mg",
-        "calcium": 9.81,
+        "calcium": 0.365,
         "calciumUOM": "mg",
-        "iron": 3.675,
+        "iron": 3.108,
         "ironUOM": "mg"
       }
     },
     "4591": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4646,
         "recipeServingID": 4591,
@@ -650,7 +650,7 @@
       }
     },
     "4602": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4657,
         "recipeServingID": 4602,
@@ -677,7 +677,7 @@
       }
     },
     "4623": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4678,
         "recipeServingID": 4623,
@@ -704,7 +704,7 @@
       }
     },
     "4629": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4684,
         "recipeServingID": 4629,
@@ -731,7 +731,7 @@
       }
     },
     "4645": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4700,
         "recipeServingID": 4645,
@@ -758,7 +758,7 @@
       }
     },
     "4647": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4702,
         "recipeServingID": 4647,
@@ -785,7 +785,7 @@
       }
     },
     "4649": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4704,
         "recipeServingID": 4649,
@@ -812,7 +812,7 @@
       }
     },
     "4651": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4706,
         "recipeServingID": 4651,
@@ -839,7 +839,7 @@
       }
     },
     "4652": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4707,
         "recipeServingID": 4652,
@@ -866,7 +866,7 @@
       }
     },
     "4663": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4718,
         "recipeServingID": 4663,
@@ -893,7 +893,7 @@
       }
     },
     "4665": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4720,
         "recipeServingID": 4665,
@@ -920,7 +920,7 @@
       }
     },
     "4675": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4730,
         "recipeServingID": 4675,
@@ -947,7 +947,7 @@
       }
     },
     "4678": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4733,
         "recipeServingID": 4678,
@@ -974,7 +974,7 @@
       }
     },
     "4679": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4734,
         "recipeServingID": 4679,
@@ -1001,7 +1001,7 @@
       }
     },
     "4681": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4736,
         "recipeServingID": 4681,
@@ -1028,7 +1028,7 @@
       }
     },
     "4683": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4738,
         "recipeServingID": 4683,
@@ -1055,7 +1055,7 @@
       }
     },
     "4684": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4739,
         "recipeServingID": 4684,
@@ -1082,7 +1082,7 @@
       }
     },
     "4685": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4740,
         "recipeServingID": 4685,
@@ -1109,7 +1109,7 @@
       }
     },
     "4687": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4742,
         "recipeServingID": 4687,
@@ -1136,7 +1136,7 @@
       }
     },
     "4689": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4744,
         "recipeServingID": 4689,
@@ -1163,7 +1163,7 @@
       }
     },
     "4691": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4746,
         "recipeServingID": 4691,
@@ -1190,7 +1190,7 @@
       }
     },
     "4702": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4758,
         "recipeServingID": 4702,
@@ -1217,7 +1217,7 @@
       }
     },
     "4703": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4759,
         "recipeServingID": 4703,
@@ -1244,7 +1244,7 @@
       }
     },
     "4705": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4762,
         "recipeServingID": 4705,
@@ -1271,7 +1271,7 @@
       }
     },
     "4707": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4764,
         "recipeServingID": 4707,
@@ -1298,7 +1298,7 @@
       }
     },
     "4710": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4767,
         "recipeServingID": 4710,
@@ -1325,7 +1325,7 @@
       }
     },
     "4712": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4769,
         "recipeServingID": 4712,
@@ -1352,7 +1352,7 @@
       }
     },
     "4717": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4774,
         "recipeServingID": 4717,
@@ -1379,7 +1379,7 @@
       }
     },
     "4718": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4775,
         "recipeServingID": 4718,
@@ -1406,7 +1406,7 @@
       }
     },
     "4719": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4776,
         "recipeServingID": 4719,
@@ -1433,7 +1433,7 @@
       }
     },
     "4720": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4777,
         "recipeServingID": 4720,
@@ -1460,7 +1460,7 @@
       }
     },
     "4729": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4786,
         "recipeServingID": 4729,
@@ -1487,7 +1487,7 @@
       }
     },
     "4734": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4791,
         "recipeServingID": 4734,
@@ -1514,7 +1514,7 @@
       }
     },
     "4738": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4795,
         "recipeServingID": 4738,
@@ -1541,7 +1541,7 @@
       }
     },
     "4739": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4796,
         "recipeServingID": 4739,
@@ -1568,7 +1568,7 @@
       }
     },
     "4746": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4803,
         "recipeServingID": 4746,
@@ -1595,7 +1595,7 @@
       }
     },
     "4748": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4805,
         "recipeServingID": 4748,
@@ -1622,7 +1622,7 @@
       }
     },
     "4749": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4806,
         "recipeServingID": 4749,
@@ -1649,7 +1649,7 @@
       }
     },
     "4750": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4807,
         "recipeServingID": 4750,
@@ -1676,7 +1676,7 @@
       }
     },
     "4751": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4808,
         "recipeServingID": 4751,
@@ -1730,7 +1730,7 @@
       }
     },
     "4753": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4810,
         "recipeServingID": 4753,
@@ -1757,7 +1757,7 @@
       }
     },
     "4755": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4812,
         "recipeServingID": 4755,
@@ -1784,7 +1784,7 @@
       }
     },
     "4757": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4814,
         "recipeServingID": 4757,
@@ -1811,7 +1811,7 @@
       }
     },
     "4760": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4817,
         "recipeServingID": 4760,
@@ -1838,7 +1838,7 @@
       }
     },
     "4764": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4821,
         "recipeServingID": 4764,
@@ -1892,7 +1892,7 @@
       }
     },
     "4769": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4826,
         "recipeServingID": 4769,
@@ -1919,7 +1919,7 @@
       }
     },
     "4770": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4827,
         "recipeServingID": 4770,
@@ -1946,7 +1946,7 @@
       }
     },
     "4773": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4830,
         "recipeServingID": 4773,
@@ -1973,7 +1973,7 @@
       }
     },
     "4774": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4831,
         "recipeServingID": 4774,
@@ -2000,7 +2000,7 @@
       }
     },
     "4792": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4849,
         "recipeServingID": 4792,
@@ -2027,7 +2027,7 @@
       }
     },
     "4796": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4853,
         "recipeServingID": 4796,
@@ -2054,7 +2054,7 @@
       }
     },
     "4800": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4857,
         "recipeServingID": 4800,
@@ -2081,7 +2081,7 @@
       }
     },
     "4804": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4861,
         "recipeServingID": 4804,
@@ -2108,7 +2108,7 @@
       }
     },
     "4807": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4864,
         "recipeServingID": 4807,
@@ -2135,7 +2135,7 @@
       }
     },
     "4812": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4869,
         "recipeServingID": 4812,
@@ -2162,7 +2162,7 @@
       }
     },
     "4867": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4923,
         "recipeServingID": 4867,
@@ -2189,7 +2189,7 @@
       }
     },
     "4882": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4938,
         "recipeServingID": 4882,
@@ -2216,7 +2216,7 @@
       }
     },
     "4883": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4939,
         "recipeServingID": 4883,
@@ -2243,7 +2243,7 @@
       }
     },
     "4890": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4946,
         "recipeServingID": 4890,
@@ -2270,7 +2270,7 @@
       }
     },
     "4899": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4955,
         "recipeServingID": 4899,
@@ -2297,7 +2297,7 @@
       }
     },
     "4905": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4961,
         "recipeServingID": 4905,
@@ -2324,7 +2324,7 @@
       }
     },
     "4907": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4963,
         "recipeServingID": 4907,
@@ -2351,7 +2351,7 @@
       }
     },
     "4910": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4966,
         "recipeServingID": 4910,
@@ -2378,7 +2378,7 @@
       }
     },
     "4913": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4969,
         "recipeServingID": 4913,
@@ -2405,7 +2405,7 @@
       }
     },
     "4914": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4970,
         "recipeServingID": 4914,
@@ -2432,7 +2432,7 @@
       }
     },
     "4915": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4971,
         "recipeServingID": 4915,
@@ -2459,7 +2459,7 @@
       }
     },
     "4916": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4972,
         "recipeServingID": 4916,
@@ -2486,7 +2486,7 @@
       }
     },
     "4917": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4973,
         "recipeServingID": 4917,
@@ -2513,7 +2513,7 @@
       }
     },
     "4918": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4974,
         "recipeServingID": 4918,
@@ -2540,7 +2540,7 @@
       }
     },
     "4920": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4976,
         "recipeServingID": 4920,
@@ -2567,7 +2567,7 @@
       }
     },
     "4921": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4977,
         "recipeServingID": 4921,
@@ -2594,7 +2594,7 @@
       }
     },
     "4939": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4995,
         "recipeServingID": 4939,
@@ -2621,7 +2621,7 @@
       }
     },
     "4943": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 4999,
         "recipeServingID": 4943,
@@ -2648,7 +2648,7 @@
       }
     },
     "4952": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5008,
         "recipeServingID": 4952,
@@ -2675,7 +2675,7 @@
       }
     },
     "4961": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5017,
         "recipeServingID": 4961,
@@ -2729,7 +2729,7 @@
       }
     },
     "4977": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5033,
         "recipeServingID": 4977,
@@ -2783,7 +2783,7 @@
       }
     },
     "4980": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5036,
         "recipeServingID": 4980,
@@ -2810,7 +2810,7 @@
       }
     },
     "4981": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5037,
         "recipeServingID": 4981,
@@ -2864,7 +2864,7 @@
       }
     },
     "4987": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5043,
         "recipeServingID": 4987,
@@ -2891,7 +2891,7 @@
       }
     },
     "4988": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5044,
         "recipeServingID": 4988,
@@ -2918,7 +2918,7 @@
       }
     },
     "5008": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5064,
         "recipeServingID": 5008,
@@ -2945,7 +2945,7 @@
       }
     },
     "5009": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5065,
         "recipeServingID": 5009,
@@ -2972,7 +2972,7 @@
       }
     },
     "5011": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5067,
         "recipeServingID": 5011,
@@ -2999,7 +2999,7 @@
       }
     },
     "5051": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5107,
         "recipeServingID": 5051,
@@ -3026,7 +3026,7 @@
       }
     },
     "5056": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5112,
         "recipeServingID": 5056,
@@ -3053,7 +3053,7 @@
       }
     },
     "5058": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5114,
         "recipeServingID": 5058,
@@ -3080,7 +3080,7 @@
       }
     },
     "5060": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5116,
         "recipeServingID": 5060,
@@ -3107,7 +3107,7 @@
       }
     },
     "5062": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5118,
         "recipeServingID": 5062,
@@ -3134,7 +3134,7 @@
       }
     },
     "5063": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5119,
         "recipeServingID": 5063,
@@ -3161,7 +3161,7 @@
       }
     },
     "5066": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5122,
         "recipeServingID": 5066,
@@ -3188,7 +3188,7 @@
       }
     },
     "5079": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5135,
         "recipeServingID": 5079,
@@ -3215,7 +3215,7 @@
       }
     },
     "5084": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5140,
         "recipeServingID": 5084,
@@ -3242,7 +3242,7 @@
       }
     },
     "5091": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5147,
         "recipeServingID": 5091,
@@ -3269,7 +3269,7 @@
       }
     },
     "5092": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5148,
         "recipeServingID": 5092,
@@ -3296,7 +3296,7 @@
       }
     },
     "5102": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5158,
         "recipeServingID": 5102,
@@ -3323,7 +3323,7 @@
       }
     },
     "5113": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5169,
         "recipeServingID": 5113,
@@ -3350,7 +3350,7 @@
       }
     },
     "5117": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5173,
         "recipeServingID": 5117,
@@ -3377,7 +3377,7 @@
       }
     },
     "5129": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5185,
         "recipeServingID": 5129,
@@ -3404,7 +3404,7 @@
       }
     },
     "5130": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5186,
         "recipeServingID": 5130,
@@ -3431,7 +3431,7 @@
       }
     },
     "5131": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5187,
         "recipeServingID": 5131,
@@ -3485,7 +3485,7 @@
       }
     },
     "5136": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5192,
         "recipeServingID": 5136,
@@ -3512,7 +3512,7 @@
       }
     },
     "5137": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5193,
         "recipeServingID": 5137,
@@ -3539,7 +3539,7 @@
       }
     },
     "5139": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5195,
         "recipeServingID": 5139,
@@ -3566,7 +3566,7 @@
       }
     },
     "5141": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5197,
         "recipeServingID": 5141,
@@ -3593,7 +3593,7 @@
       }
     },
     "5142": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5198,
         "recipeServingID": 5142,
@@ -3620,7 +3620,7 @@
       }
     },
     "5143": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5199,
         "recipeServingID": 5143,
@@ -3647,7 +3647,7 @@
       }
     },
     "5144": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5200,
         "recipeServingID": 5144,
@@ -3674,7 +3674,7 @@
       }
     },
     "5145": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5201,
         "recipeServingID": 5145,
@@ -3701,7 +3701,7 @@
       }
     },
     "5149": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5205,
         "recipeServingID": 5149,
@@ -3728,7 +3728,7 @@
       }
     },
     "5151": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5207,
         "recipeServingID": 5151,
@@ -3755,7 +3755,7 @@
       }
     },
     "5154": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5210,
         "recipeServingID": 5154,
@@ -3782,7 +3782,7 @@
       }
     },
     "5155": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5211,
         "recipeServingID": 5155,
@@ -3809,7 +3809,7 @@
       }
     },
     "5156": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5212,
         "recipeServingID": 5156,
@@ -3836,7 +3836,7 @@
       }
     },
     "5157": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5213,
         "recipeServingID": 5157,
@@ -3863,7 +3863,7 @@
       }
     },
     "5158": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5214,
         "recipeServingID": 5158,
@@ -3890,7 +3890,7 @@
       }
     },
     "5160": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5216,
         "recipeServingID": 5160,
@@ -3917,7 +3917,7 @@
       }
     },
     "5162": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5218,
         "recipeServingID": 5162,
@@ -3944,7 +3944,7 @@
       }
     },
     "5167": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5223,
         "recipeServingID": 5167,
@@ -3964,7 +3964,7 @@
         "proteinUOM": "g",
         "sodium": 507.026,
         "sodiumUOM": "mg",
-        "calcium": 247.25,
+        "calcium": 247.251,
         "calciumUOM": "mg",
         "iron": 1.263,
         "ironUOM": "mg"
@@ -3998,7 +3998,7 @@
       }
     },
     "5170": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-11-28",
       "record": {
         "recipeID": 5226,
         "recipeServingID": 5170,

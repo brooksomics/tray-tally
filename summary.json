@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generated": "2026-11-21",
+  "generated": "2026-11-28",
   "lenses": [
     "federal",
     "california"
@@ -161,7 +161,7 @@
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0612880 (households with public-school children)"
         }
       },
-      "reformulations": 3,
+      "reformulations": 4,
       "series": [
         {
           "menu": "Elementary Breakfast",
@@ -2476,7 +2476,7 @@
                   "flags": [
                     "estimated_added_sugar"
                   ],
-                  "calciumMg": 247.25,
+                  "calciumMg": 247.251,
                   "ironMg": 1.263,
                   "addedSugarShareKcal": 0.176,
                   "ahaShare": 0.76,
@@ -4064,7 +4064,7 @@
                   "flags": [
                     "estimated_added_sugar"
                   ],
-                  "calciumMg": 247.25,
+                  "calciumMg": 247.251,
                   "ironMg": 1.263,
                   "addedSugarShareKcal": 0.176,
                   "ahaShare": 0.76,
@@ -13975,8 +13975,8 @@
                   "proteinG": 22.766,
                   "sodiumMg": 925.723,
                   "flags": [],
-                  "calciumMg": 9.81,
-                  "ironMg": 3.675,
+                  "calciumMg": 0.365,
+                  "ironMg": 3.108,
                   "addedSugarShareKcal": 0.008,
                   "ahaShare": 0.04,
                   "overMealLimit": false,
