@@ -1,0 +1,60 @@
+# Publish the dashboard to GitHub Pages: dashboard/ from main plus the data
+# branch's summary.json, in the repo's own layout (the page reads
+# ../data/summary.json). Runs after every fetch, when the dashboard changes
+# on main, and by hand. The fetch job's push to `data` uses GITHUB_TOKEN,
+# and such pushes start no workflow, hence workflow_run. A fetch that failed
+# for one district still committed the others, so deploy either way.
+# Never fetches menus: it only republishes what the data branch holds.
+# One-time setup: Settings > Pages > Source: GitHub Actions.
+name: pages
+
+on:
+  workflow_run:
+    workflows: [fetch]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: [dashboard/**]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false # let a started deploy finish
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data
+          persist-credentials: false
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/data
+          cp -R dashboard _site/dashboard
+          cp data/summary.json _site/data/summary.json
+          printf '%s\n' '<!doctype html><meta charset="utf-8"><title>School Meal Tracker</title><meta http-equiv="refresh" content="0; url=dashboard/"><a href="dashboard/">School Meal Tracker</a>' > _site/index.html
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write # to deploy to Pages
+      id-token: write # to verify the deployment's origin
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
