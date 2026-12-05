@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "changes": [
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "calories",
+      "from": 13,
+      "to": 9
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "sugar",
+      "from": 0.91,
+      "to": 0.65
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "saturatedFat",
+      "from": 0.04,
+      "to": 0.03
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "dietaryFiber",
+      "from": 0.67,
+      "to": 0.45
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "protein",
+      "from": 0.09,
+      "to": 0.06
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "sodium",
+      "from": 15.45,
+      "to": 8.68
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "calcium",
+      "from": 6.57,
+      "to": 4.26
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 17196,
+      "recipeServingID": 17196,
+      "field": "iron",
+      "from": 0.25,
+      "to": 0.16
+    }
+  ]
+}

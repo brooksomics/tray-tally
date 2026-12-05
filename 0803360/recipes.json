@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "recipes": {
     "49954": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49954,
         "recipeServingID": 49954,
@@ -29,7 +29,7 @@
       }
     },
     "49955": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49955,
         "recipeServingID": 49955,
@@ -56,7 +56,7 @@
       }
     },
     "49956": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49956,
         "recipeServingID": 49956,
@@ -83,7 +83,7 @@
       }
     },
     "49959": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49959,
         "recipeServingID": 49959,
@@ -110,7 +110,7 @@
       }
     },
     "49961": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49961,
         "recipeServingID": 49961,
@@ -137,7 +137,7 @@
       }
     },
     "49968": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49968,
         "recipeServingID": 49968,
@@ -164,7 +164,7 @@
       }
     },
     "49969": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49969,
         "recipeServingID": 49969,
@@ -191,7 +191,7 @@
       }
     },
     "49980": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49980,
         "recipeServingID": 49980,
@@ -272,7 +272,7 @@
       }
     },
     "49990": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49990,
         "recipeServingID": 49990,
@@ -299,7 +299,7 @@
       }
     },
     "49993": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49993,
         "recipeServingID": 49993,
@@ -326,7 +326,7 @@
       }
     },
     "49995": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 49995,
         "recipeServingID": 49995,
@@ -380,7 +380,7 @@
       }
     },
     "50006": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 50006,
         "recipeServingID": 50006,
@@ -515,7 +515,7 @@
       }
     },
     "50033": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 50033,
         "recipeServingID": 50033,
@@ -650,7 +650,7 @@
       }
     },
     "50047": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 50047,
         "recipeServingID": 50047,
@@ -839,7 +839,7 @@
       }
     },
     "51065": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 51065,
         "recipeServingID": 51065,
@@ -866,7 +866,7 @@
       }
     },
     "51069": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 51069,
         "recipeServingID": 51069,
@@ -974,7 +974,7 @@
       }
     },
     "51348": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 51348,
         "recipeServingID": 51348,
@@ -1082,7 +1082,7 @@
       }
     },
     "55635": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 55635,
         "recipeServingID": 55635,
@@ -1136,7 +1136,7 @@
       }
     },
     "55638": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 55638,
         "recipeServingID": 55638,
@@ -1271,7 +1271,7 @@
       }
     },
     "55660": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 55660,
         "recipeServingID": 55660,
@@ -1537,7 +1537,7 @@
       }
     },
     "76353": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 76353,
         "recipeServingID": 76353,
@@ -1556,11 +1556,15 @@
         "protein": 25.04,
         "proteinUOM": "g",
         "sodium": 768.29,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 84.22,
+        "calciumUOM": "mg",
+        "iron": 12.44,
+        "ironUOM": "mg"
       }
     },
     "76354": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-05",
       "record": {
         "recipeID": 76354,
         "recipeServingID": 76354,
@@ -1579,7 +1583,11 @@
         "protein": 28.08,
         "proteinUOM": "g",
         "sodium": 996.1,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 166.74,
+        "calciumUOM": "mg",
+        "iron": 12.44,
+        "ironUOM": "mg"
       }
     },
     "77862": {
@@ -2588,6 +2596,33 @@
         "ironUOM": "mg"
       }
     },
+    "190106": {
+      "fetchedAt": "2026-12-05",
+      "record": {
+        "recipeID": 190106,
+        "recipeServingID": 190106,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 66,
+        "caloriesUOM": "kcals",
+        "sugar": 7.2,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.9,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 4.8,
+        "proteinUOM": "g",
+        "sodium": 78,
+        "sodiumUOM": "mg",
+        "calcium": 180,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
     "191841": {
       "fetchedAt": "2026-11-21",
       "record": {
@@ -3502,6 +3537,33 @@
         "sodiumUOM": "mg"
       }
     },
+    "253366": {
+      "fetchedAt": "2026-12-05",
+      "record": {
+        "recipeID": 253366,
+        "recipeServingID": 253366,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 387,
+        "caloriesUOM": "kcals",
+        "sugar": 3.01,
+        "sugarUOM": "g",
+        "addedSugar": 2,
+        "addedSugarUOM": "g",
+        "saturatedFat": 11.1,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4.03,
+        "dietaryFiberUOM": "g",
+        "protein": 21.87,
+        "proteinUOM": "g",
+        "sodium": 745.57,
+        "sodiumUOM": "mg",
+        "calcium": 327.38,
+        "calciumUOM": "mg",
+        "iron": 1.69,
+        "ironUOM": "mg"
+      }
+    },
     "253367": {
       "fetchedAt": "2026-10-23",
       "record": {
@@ -3664,6 +3726,33 @@
         "ironUOM": "mg"
       }
     },
+    "256576": {
+      "fetchedAt": "2026-12-05",
+      "record": {
+        "recipeID": 256576,
+        "recipeServingID": 256576,
+        "recipeCategoryDescription": "ENTREES",
+        "servingSize": null,
+        "calories": 380,
+        "caloriesUOM": "kcals",
+        "sugar": 4.09,
+        "sugarUOM": "g",
+        "addedSugar": 2,
+        "addedSugarUOM": "g",
+        "saturatedFat": 9.74,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 4.27,
+        "dietaryFiberUOM": "g",
+        "protein": 21.78,
+        "proteinUOM": "g",
+        "sodium": 816.13,
+        "sodiumUOM": "mg",
+        "calcium": 280.93,
+        "calciumUOM": "mg",
+        "iron": 1.84,
+        "ironUOM": "mg"
+      }
+    },
     "256577": {
       "fetchedAt": "2026-11-21",
       "record": {
@@ -3694,15 +3783,15 @@
   },
   "ingredients": {
     "49954": {
-      "fetchedAt": "2026-11-21",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Low Fat 1% White Milk"
     },
     "49955": {
-      "fetchedAt": "2026-11-21",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Skim White Milk"
     },
     "49956": {
-      "fetchedAt": "2026-11-21",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Red Apples"
     },
     "49959": {
@@ -3734,11 +3823,11 @@
       "ingredients": "Cucumber; Roma Tomato; Cider Vinegar; Vegetable Oil; Parmesan Cheese; Salt; Black Pepper; Dry Mustard; Crushed Red Pepper; Parsley; Oregano Flakes; Basil Flakes"
     },
     "49990": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Peanut Butter; Whole Wheat Sandwich Bread; Grape Jelly"
     },
     "49993": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Mustard"
     },
     "49995": {
@@ -3766,7 +3855,7 @@
       "ingredients": "Seasoned Meat Mixture (Ground Beef; Ground Turkey; Canned Whole Tomatoes; Water; Onions; Chili Powder; Ground Cumin; Granulated Garlic; Salt; Crushed Red Pepper); Taco Shells; Shredded Cheddar Cheese"
     },
     "50033": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Baby Carrots"
     },
     "50035": {
@@ -3870,7 +3959,7 @@
       "ingredients": "Watermelon"
     },
     "55660": {
-      "fetchedAt": "2026-11-21",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Low Fat 1%  Chocolate Milk"
     },
     "55661": {
@@ -3906,7 +3995,7 @@
       "ingredients": "Parmesan Cheese"
     },
     "76351": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Mayo IW Packet"
     },
     "76353": {
@@ -3934,7 +4023,7 @@
       "ingredients": "IW Applesauce"
     },
     "78480": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Peas"
     },
     "81620": {
@@ -3978,7 +4067,7 @@
       "ingredients": "Blueberries"
     },
     "120536": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Canned Peaches"
     },
     "120537": {
@@ -4014,7 +4103,7 @@
       "ingredients": "Garbanzo Beans (1 no 10 can=12 cups drained.  3.25 qts  with liquid ); Cucumber; Red Peppers; Red Onions; Cider Vinegar; Vegetable Oil; Sugar; Minced Garlic; Salt; Dry Mustard; Crushed Red Pepper; Oregano Flakes; Parsley"
     },
     "140211": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Whole Wheat Sandwich Bread; Chickpea Butter; Grape Jelly"
     },
     "141503": {
@@ -4070,7 +4159,7 @@
       "ingredients": "Pancakes, Bulk; Pork Sausage Patty"
     },
     "212426": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Apple Slices, Unsweetened Canned; Strawberries"
     },
     "212435": {
@@ -4078,7 +4167,7 @@
       "ingredients": "Whole Wheat Sandwich Bread; Sliced Ham; American Cheese"
     },
     "212437": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Whole Wheat Sandwich Bread; Oven Roasted Turkey Breast; American Cheese"
     },
     "212440": {
@@ -4122,7 +4211,7 @@
       "ingredients": "Alfredo Sauce; Penne Pasta"
     },
     "249529": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-05",
       "ingredients": "Baby Carrots; Oranges; Water; Sugar; Unalted Butter"
     },
     "249531": {
@@ -4149,6 +4238,10 @@
       "fetchedAt": "2026-10-23",
       "ingredients": "Hamburger Bun; Pulled Pork; Sliced Provolone Cheese; Sliced Ham; Homemade Refried Beans (Pinto Beans; Onions; Vegetable Oil; Sliced Jalapeno Peppers; Salt); Oranges; Lemon Jucie; Vegetable Oil; Minced Garlic; Chili Powder; Paprika; Crushed Red Pepper; Ground Cumin"
     },
+    "253366": {
+      "fetchedAt": "2026-12-05",
+      "ingredients": "Whole Wheat Sandwich Bread; Sliced Provolone Cheese; Shredded Mozzarella Cheese; Unalted Butter; Granulated Garlic; Parsley"
+    },
     "253367": {
       "fetchedAt": "2026-10-23",
       "ingredients": "Corn Cobette"
@@ -4172,6 +4265,10 @@
     "255416": {
       "fetchedAt": "2026-11-21",
       "ingredients": "Water; Pre-Made Stuffing Mix; Unalted Butter"
+    },
+    "256576": {
+      "fetchedAt": "2026-12-05",
+      "ingredients": "Whole Wheat Sandwich Bread; Shredded Mozzarella Cheese; Sliced Provolone Cheese; Marinara Sauce; Turkey Pepperoni; Unalted Butter; Parmesan Cheese; Basil Flakes"
     },
     "256577": {
       "fetchedAt": "2026-11-21",

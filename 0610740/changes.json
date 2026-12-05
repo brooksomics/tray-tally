@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "changes": [
+    {
+      "date": "2026-12-05",
+      "recipeID": 237438,
+      "recipeServingID": 237438,
+      "field": "calories",
+      "from": 290,
+      "to": 380
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 237438,
+      "recipeServingID": 237438,
+      "field": "saturatedFat",
+      "from": 1,
+      "to": 5.5
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 237438,
+      "recipeServingID": 237438,
+      "field": "protein",
+      "from": 13,
+      "to": 20
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 237438,
+      "recipeServingID": 237438,
+      "field": "sodium",
+      "from": 450,
+      "to": 640
+    },
+    {
+      "date": "2026-12-05",
+      "recipeID": 237438,
+      "recipeServingID": 237438,
+      "field": "calcium",
+      "from": 113,
+      "to": 317
+    }
+  ]
+}
