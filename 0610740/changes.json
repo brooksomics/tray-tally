@@ -40,6 +40,54 @@
       "field": "calcium",
       "from": 113,
       "to": 317
+    },
+    {
+      "date": "2026-12-11",
+      "recipeID": 243511,
+      "recipeServingID": 243511,
+      "field": "calories",
+      "from": 110,
+      "to": 190
+    },
+    {
+      "date": "2026-12-11",
+      "recipeID": 243511,
+      "recipeServingID": 243511,
+      "field": "sugar",
+      "from": 6,
+      "to": 7
+    },
+    {
+      "date": "2026-12-11",
+      "recipeID": 243511,
+      "recipeServingID": 243511,
+      "field": "saturatedFat",
+      "from": 0,
+      "to": 4
+    },
+    {
+      "date": "2026-12-11",
+      "recipeID": 243511,
+      "recipeServingID": 243511,
+      "field": "protein",
+      "from": 2,
+      "to": 8
+    },
+    {
+      "date": "2026-12-11",
+      "recipeID": 243511,
+      "recipeServingID": 243511,
+      "field": "sodium",
+      "from": 160,
+      "to": 360
+    },
+    {
+      "date": "2026-12-11",
+      "recipeID": 243511,
+      "recipeServingID": 243511,
+      "field": "calcium",
+      "from": 90,
+      "to": 288
     }
   ]
 }
