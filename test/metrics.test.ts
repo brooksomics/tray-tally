@@ -175,7 +175,7 @@ test("summary names the district, lens, sources and caveats", () => {
   assert.equal(summary.references.ahaDailyAddedSugarG.value, 25);
   assert.deepEqual(series("Elementary Breakfast")?.primary, true);
   assert.equal(d.wealth?.frpmPercent.value, 72.6);
-  assert.equal(d.wealth?.medianHouseholdIncome?.value, 87874);
+  assert.equal(d.wealth?.medianHouseholdIncome?.value, 95871);
 });
 
 test("writeSummary summarizes what the runner stored", async () => {
