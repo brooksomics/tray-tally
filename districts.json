@@ -408,6 +408,55 @@
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/1201110 (households with public-school children)"
         }
       }
+    },
+    {
+      "id": "4816110",
+      "name": "Cypress-Fairbanks ISD",
+      "state": "TX",
+      "platform": "schoolcafe",
+      "params": {
+        "schoolId": "bb1c0115-9817-4ac0-8819-f96b20d859a8",
+        "servingLine": "PD Lunch Elementary",
+        "maxDetails": 25,
+        "pauseMs": 1000
+      },
+      "note": "SchoolCafé menus are per school, so one representative elementary is queried: A. Robison (first elementary in the district's school list). Serving lines differ per meal: 'Breakfast - ELE' and 'PD Lunch Elementary'. Adam Elementary has the same breakfast line but lunch on 'TD Lunch Elementary'. Week of 2026-12-07: breakfast matched Adam's item for item; lunch had the same entrées except Robison's extra Roasted Chicken & Swiss on Brioche (Dec 8), with side and naming differences (e.g. 'PD Baked Beans' vs 'Baked Beans'); which elementaries use the PD or TD line is UNVERIFIED. SchoolCafé site CFISD (ISDId 44). Categories 'BREAKFAST ENTREE' and 'LUNCH ENTREE' contain ENTREE, so no entreeCategories. NCES 4816110 from educationdata.urban.org. This note never leaves the repo.",
+      "menus": [
+        {
+          "id": 1,
+          "mealType": "Breakfast",
+          "servingLine": "Breakfast - ELE",
+          "name": "Elementary Breakfast",
+          "meal": "breakfast",
+          "grades": "K-5",
+          "primary": true
+        },
+        {
+          "id": 2,
+          "mealType": "Lunch",
+          "name": "Elementary Lunch",
+          "meal": "lunch",
+          "grades": "K-5",
+          "primary": true
+        }
+      ],
+      "wealth": {
+        "frpmPercent": {
+          "value": 58.8,
+          "year": "2024-25",
+          "source": "NCES Common Core of Data 2024-25 (educationdata.urban.org, leaid 4816110): students eligible for free or reduced-price lunch / enrollment (pre-K included), non-charter schools reporting both (91 of 94)"
+        },
+        "medianHouseholdIncome": {
+          "value": 92879,
+          "year": "2020-24",
+          "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/4816110 (all households)"
+        },
+        "parentsMedianHouseholdIncome": {
+          "value": 96896,
+          "year": "2020-24",
+          "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/4816110 (households with public-school children)"
+        }
+      }
     }
   ]
 }
