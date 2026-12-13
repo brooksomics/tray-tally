@@ -1,6 +1,33 @@
 {
   "schemaVersion": 1,
   "recipes": {
+    "1": {
+      "fetchedAt": "2026-12-12",
+      "record": {
+        "recipeID": 1,
+        "recipeServingID": 1,
+        "recipeCategoryDescription": "IW (individually wrapped)",
+        "servingSize": "Each",
+        "calories": 210,
+        "caloriesUOM": "kcals",
+        "sugar": 11,
+        "sugarUOM": "g",
+        "addedSugar": 9,
+        "addedSugarUOM": "g",
+        "saturatedFat": 1.5,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3,
+        "dietaryFiberUOM": "g",
+        "protein": 4,
+        "proteinUOM": "g",
+        "sodium": 260,
+        "sodiumUOM": "mg",
+        "calcium": 30,
+        "calciumUOM": "mg",
+        "iron": 1.44,
+        "ironUOM": "mg"
+      }
+    },
     "8": {
       "fetchedAt": "2026-11-28",
       "record": {
@@ -1001,7 +1028,7 @@
       }
     },
     "275": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-12",
       "record": {
         "recipeID": 274,
         "recipeServingID": 275,
@@ -1595,7 +1622,7 @@
       }
     },
     "464": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-12",
       "record": {
         "recipeID": 462,
         "recipeServingID": 464,
@@ -1622,7 +1649,7 @@
       }
     },
     "465": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-12",
       "record": {
         "recipeID": 463,
         "recipeServingID": 465,
@@ -1676,7 +1703,7 @@
       }
     },
     "472": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-12",
       "record": {
         "recipeID": 470,
         "recipeServingID": 472,

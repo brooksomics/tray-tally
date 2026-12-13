@@ -88,6 +88,46 @@
       "field": "calcium",
       "from": 90,
       "to": 288
+    },
+    {
+      "date": "2026-12-12",
+      "recipeID": 254316,
+      "recipeServingID": 254316,
+      "field": "calories",
+      "from": 284,
+      "to": 344
+    },
+    {
+      "date": "2026-12-12",
+      "recipeID": 254316,
+      "recipeServingID": 254316,
+      "field": "protein",
+      "from": 12.75,
+      "to": 22.75
+    },
+    {
+      "date": "2026-12-12",
+      "recipeID": 254316,
+      "recipeServingID": 254316,
+      "field": "sodium",
+      "from": 732.34,
+      "to": 1102.34
+    },
+    {
+      "date": "2026-12-12",
+      "recipeID": 254316,
+      "recipeServingID": 254316,
+      "field": "calcium",
+      "from": 262.08,
+      "to": 272.08
+    },
+    {
+      "date": "2026-12-12",
+      "recipeID": 254316,
+      "recipeServingID": 254316,
+      "field": "iron",
+      "from": 1.6,
+      "to": 2
     }
   ]
 }
