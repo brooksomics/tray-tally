@@ -119,7 +119,7 @@ open http://localhost:8000/dashboard/
 It has views for added sugar per item, weekly distance to the 2027 rule, AB 1264's "high amounts" share (milk left out) with a path to zero by 2032, fiber per entrée per 1,000 kcal, sodium per 1,000 kcal of the menu (lunch and breakfast, against US K-5 and Japan limits), and the worst offenders. Under them, "Meets every line" lists the items that pass every line on the page, with a plain guide to what the lines mean, and "The high bar" sets out what good school food looks like in law elsewhere, with sources. A "By day" section at the bottom draws the weekly charts per school day. Weekly dots sit on their week's Monday. Menus are elementary breakfast and lunch, which TK eats too; preschool menus aren't tracked. You can filter by district, meal and dates. Districts are labelled with their free/reduced-meal % and median household income, so ticking two of them compares richer and poorer side by side.
 - Charts use Observable Plot 0.6.17 and d3 7.9.0, copied from npm into `dashboard/vendor/` (integrity-checked) so the page loads no outside scripts. Only change: plot.umd.min.js had three invisible characters (U+00AD twice, U+200B once, all inside string literals) rewritten as `\u` escapes, which the blog's hidden-Unicode test requires.
 - `?data=<url>` points the page at another `summary.json`.
-- To deploy, serve `dashboard/` and `data/summary.json` next to each other from any static host.
+- To deploy, serve `dashboard/` and `data/summary.json` next to each other from any static host. `.github/workflows/pages.yml` does this on GitHub Pages after every fetch.
 
 ## License
 
