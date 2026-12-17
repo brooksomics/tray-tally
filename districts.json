@@ -34,13 +34,13 @@
           "source": "CDE Free or Reduced-Price Meal data 2025-26 (frpm2526.xlsx): FRPM count / enrollment, K-12, non-charter schools"
         },
         "medianHouseholdIncome": {
-          "value": 87874,
-          "year": "2019-23",
+          "value": 95871,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0612880 (all households)"
         },
         "parentsMedianHouseholdIncome": {
-          "value": 94086,
-          "year": "2019-23",
+          "value": 103315,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0612880 (households with public-school children)"
         }
       },
@@ -145,13 +145,13 @@
           "source": "CDE Free or Reduced-Price Meal data 2025-26 (frpm2526.xlsx): FRPM count / enrollment, K-12, non-charter schools"
         },
         "medianHouseholdIncome": {
-          "value": 98076,
-          "year": "2019-23",
+          "value": 102381,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0634320 (all households)"
         },
         "parentsMedianHouseholdIncome": {
-          "value": 106907,
-          "year": "2019-23",
+          "value": 111844,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0634320 (households with public-school children)"
         }
       }
@@ -193,13 +193,13 @@
           "source": "CDE Free or Reduced-Price Meal data 2025-26 (frpm2526.xlsx): FRPM count / enrollment, K-12, non-charter schools"
         },
         "medianHouseholdIncome": {
-          "value": 196101,
-          "year": "2019-23",
+          "value": 202821,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0610740 (all households)"
         },
         "parentsMedianHouseholdIncome": {
           "value": 250001,
-          "year": "2019-23",
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0610740 (households with public-school children; 250,001 is the ACS top-code, i.e. $250,000 or more)"
         }
       },
@@ -251,13 +251,13 @@
           "source": "NCES Common Core of Data 2024-25 (educationdata.urban.org, leaid 4808940): students eligible for free or reduced-price lunch / enrollment (pre-K included), non-charter schools reporting both (117 of 123)"
         },
         "medianHouseholdIncome": {
-          "value": 90340,
-          "year": "2019-23",
+          "value": 92946,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/4808940 (all households)"
         },
         "parentsMedianHouseholdIncome": {
-          "value": 114439,
-          "year": "2019-23",
+          "value": 119728,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/4808940 (households with public-school children)"
         }
       }
@@ -300,13 +300,13 @@
           "source": "NCES Common Core of Data 2024-25 (educationdata.urban.org, leaid 4823640): students eligible for free or reduced-price lunch / enrollment (pre-K included), non-charter schools reporting both (266 of 267). 9 schools report as many eligible students as enrolled, so this may run high"
         },
         "medianHouseholdIncome": {
-          "value": 65626,
-          "year": "2019-23",
+          "value": 67518,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/4823640 (all households)"
         },
         "parentsMedianHouseholdIncome": {
-          "value": 59734,
-          "year": "2019-23",
+          "value": 61505,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/4823640 (households with public-school children)"
         }
       },
@@ -350,13 +350,13 @@
           "source": "NCES Common Core of Data 2024-25 (educationdata.urban.org, leaid 0803360): students eligible for free or reduced-price lunch / enrollment (pre-K included), non-charter schools reporting both (all 145)"
         },
         "medianHouseholdIncome": {
-          "value": 91681,
-          "year": "2019-23",
+          "value": 94718,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0803360 (all households)"
         },
         "parentsMedianHouseholdIncome": {
-          "value": 98891,
-          "year": "2019-23",
+          "value": 103118,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/0803360 (households with public-school children)"
         }
       }
@@ -398,13 +398,13 @@
           "source": "NCES Common Core of Data 2024-25 (educationdata.urban.org, leaid 1201110): students eligible for free or reduced-price lunch / enrollment (pre-K included), non-charter schools reporting both (45 of 51)"
         },
         "medianHouseholdIncome": {
-          "value": 65074,
-          "year": "2019-23",
+          "value": 66287,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/1201110 (all households)"
         },
         "parentsMedianHouseholdIncome": {
-          "value": 89426,
-          "year": "2019-23",
+          "value": 92268,
+          "year": "2020-24",
           "source": "NCES ACS-ED district dashboard (ACS 5-year), nces.ed.gov/Programs/Edge/ACSDashboard/1201110 (households with public-school children)"
         }
       }
