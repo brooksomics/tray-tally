@@ -1459,6 +1459,33 @@
         "ironUOM": "mg"
       }
     },
+    "4725": {
+      "fetchedAt": "2026-12-19",
+      "record": {
+        "recipeID": 4782,
+        "recipeServingID": 4725,
+        "recipeCategoryDescription": "FRUIT",
+        "servingSize": "EACH",
+        "calories": 99,
+        "caloriesUOM": "kcals",
+        "sugar": 25,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 0,
+        "proteinUOM": "g",
+        "sodium": 15,
+        "sodiumUOM": "mg",
+        "calcium": 0,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
     "4729": {
       "fetchedAt": "2026-11-28",
       "record": {
@@ -2756,7 +2783,7 @@
       }
     },
     "4979": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 5035,
         "recipeServingID": 4979,
@@ -3485,7 +3512,7 @@
       }
     },
     "5135": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 5191,
         "recipeServingID": 5135,

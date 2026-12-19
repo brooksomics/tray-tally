@@ -164,7 +164,7 @@
       }
     },
     "156793": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 156793,
         "recipeServingID": 156793,
@@ -407,7 +407,7 @@
       }
     },
     "156826": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 156826,
         "recipeServingID": 156826,
@@ -704,7 +704,7 @@
       }
     },
     "157218": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 157218,
         "recipeServingID": 157218,
@@ -1325,7 +1325,7 @@
       }
     },
     "175128": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 175128,
         "recipeServingID": 175128,
@@ -1352,7 +1352,7 @@
       }
     },
     "175129": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 175129,
         "recipeServingID": 175129,
@@ -1406,7 +1406,7 @@
       }
     },
     "175136": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 175136,
         "recipeServingID": 175136,
@@ -1811,7 +1811,7 @@
       }
     },
     "188471": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 188471,
         "recipeServingID": 188471,
@@ -1838,7 +1838,7 @@
       }
     },
     "190523": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 190523,
         "recipeServingID": 190523,
@@ -2027,7 +2027,7 @@
       }
     },
     "205628": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 205628,
         "recipeServingID": 205628,
@@ -2729,7 +2729,7 @@
       }
     },
     "238931": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 238931,
         "recipeServingID": 238931,
@@ -2918,7 +2918,7 @@
       }
     },
     "238938": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 238938,
         "recipeServingID": 238938,
@@ -3211,13 +3211,13 @@
       }
     },
     "251388": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 251388,
         "recipeServingID": 251388,
         "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
         "servingSize": null,
-        "calories": 443,
+        "calories": 454,
         "caloriesUOM": "kcals",
         "sugar": 16.86,
         "sugarUOM": "g",
@@ -3225,11 +3225,11 @@
         "addedSugarUOM": "g",
         "saturatedFat": 2.4,
         "saturatedFatUOM": "g",
-        "dietaryFiber": 3.16,
+        "dietaryFiber": 3.27,
         "dietaryFiberUOM": "g",
-        "protein": 19.86,
+        "protein": 20.06,
         "proteinUOM": "g",
-        "sodium": 781.92,
+        "sodium": 782.23,
         "sodiumUOM": "mg",
         "calcium": 12,
         "calciumUOM": "mg",
@@ -3292,7 +3292,7 @@
       }
     },
     "252305": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252305,
         "recipeServingID": 252305,
@@ -3396,7 +3396,7 @@
       }
     },
     "252887": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252887,
         "recipeServingID": 252887,
@@ -3423,7 +3423,7 @@
       }
     },
     "252888": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252888,
         "recipeServingID": 252888,
@@ -3442,11 +3442,15 @@
         "protein": 11,
         "proteinUOM": "g",
         "sodium": 660,
-        "sodiumUOM": "mg"
+        "sodiumUOM": "mg",
+        "calcium": 180,
+        "calciumUOM": "mg",
+        "iron": 2.3,
+        "ironUOM": "mg"
       }
     },
     "252889": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252889,
         "recipeServingID": 252889,
@@ -3473,7 +3477,7 @@
       }
     },
     "252890": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252890,
         "recipeServingID": 252890,
@@ -3500,7 +3504,7 @@
       }
     },
     "252891": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252891,
         "recipeServingID": 252891,
@@ -3527,7 +3531,7 @@
       }
     },
     "252892": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252892,
         "recipeServingID": 252892,
@@ -3554,7 +3558,7 @@
       }
     },
     "252893": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252893,
         "recipeServingID": 252893,
@@ -3631,7 +3635,7 @@
       }
     },
     "252896": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 252896,
         "recipeServingID": 252896,
@@ -3658,7 +3662,7 @@
       }
     },
     "253689": {
-      "fetchedAt": "2026-10-27",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 253689,
         "recipeServingID": 253689,
@@ -3712,7 +3716,7 @@
       }
     },
     "254360": {
-      "fetchedAt": "2026-11-07",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 254360,
         "recipeServingID": 254360,
@@ -3980,6 +3984,60 @@
         "iron": 0,
         "ironUOM": "mg"
       }
+    },
+    "256868": {
+      "fetchedAt": "2026-12-19",
+      "record": {
+        "recipeID": 256868,
+        "recipeServingID": 256868,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 367,
+        "caloriesUOM": "kcals",
+        "sugar": 1,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 10.5,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1,
+        "dietaryFiberUOM": "g",
+        "protein": 17,
+        "proteinUOM": "g",
+        "sodium": 699,
+        "sodiumUOM": "mg",
+        "calcium": 255,
+        "calciumUOM": "mg",
+        "iron": 2,
+        "ironUOM": "mg"
+      }
+    },
+    "256870": {
+      "fetchedAt": "2026-12-19",
+      "record": {
+        "recipeID": 256870,
+        "recipeServingID": 256870,
+        "recipeCategoryDescription": "MEAT/MEAT ALTERNATE & GRAINS",
+        "servingSize": null,
+        "calories": 399,
+        "caloriesUOM": "kcals",
+        "sugar": 5.7,
+        "sugarUOM": "g",
+        "addedSugar": 2,
+        "addedSugarUOM": "g",
+        "saturatedFat": 7.32,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 3.58,
+        "dietaryFiberUOM": "g",
+        "protein": 25.12,
+        "proteinUOM": "g",
+        "sodium": 1125.23,
+        "sodiumUOM": "mg",
+        "calcium": 155.92,
+        "calciumUOM": "mg",
+        "iron": 2.1,
+        "ironUOM": "mg"
+      }
     }
   },
   "ingredients": {
@@ -4012,7 +4070,7 @@
       "ingredients": "Sweet Potato Waffle Fries 26-27"
     },
     "156800": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Milk 1% 26-27"
     },
     "156801": {
@@ -4203,6 +4261,10 @@
       "fetchedAt": "2026-10-22",
       "ingredients": "Turkey Barbacoa 26-27; Small Whole Wheat Tortilla 26-27"
     },
+    "185637": {
+      "fetchedAt": "2026-12-19",
+      "ingredients": "Croissant Sandwich, Egg & Cheese, IW 26-27"
+    },
     "185644": {
       "fetchedAt": "2026-10-22",
       "ingredients": "White Creamy Cheese Sauce 26-27; Penne Pasta 26-27; Chicken Fajita Strips 26-27"
@@ -4240,7 +4302,7 @@
       "ingredients": "Mashed Potatoes 26-27; Dressing, Country Gravy 26-27 (Boiling Water 26-27 ; Cold Water 26-27; Peppered Gravy Dressing 26-27); Fajita Blend Seasoning 26-27"
     },
     "205628": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Apple Juice 26-27"
     },
     "205629": {
@@ -4384,7 +4446,7 @@
       "ingredients": "Applesauce Cup (C) 26-27"
     },
     "251385": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Milk, Whole Half Pint 50/cs 26-27"
     },
     "251386": {
@@ -4410,6 +4472,10 @@
     "252885": {
       "fetchedAt": "2026-10-22",
       "ingredients": "Beef Fingers 26-27"
+    },
+    "252886": {
+      "fetchedAt": "2026-12-19",
+      "ingredients": "Dried Cranberries 26-27"
     },
     "252887": {
       "fetchedAt": "2026-10-27",

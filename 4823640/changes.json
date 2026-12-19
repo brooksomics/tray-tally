@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "changes": [
+    {
+      "date": "2026-12-19",
+      "recipeID": 251388,
+      "recipeServingID": 251388,
+      "field": "calories",
+      "from": 443,
+      "to": 454
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 251388,
+      "recipeServingID": 251388,
+      "field": "dietaryFiber",
+      "from": 3.16,
+      "to": 3.27
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 251388,
+      "recipeServingID": 251388,
+      "field": "protein",
+      "from": 19.86,
+      "to": 20.06
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 251388,
+      "recipeServingID": 251388,
+      "field": "sodium",
+      "from": 781.92,
+      "to": 782.23
+    }
+  ]
+}

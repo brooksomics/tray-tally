@@ -8,6 +8,118 @@
       "field": "addedSugar",
       "from": 10,
       "to": 0
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 192135,
+      "recipeServingID": 192135,
+      "field": "calories",
+      "from": 19,
+      "to": 32
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 192135,
+      "recipeServingID": 192135,
+      "field": "sugar",
+      "from": 0.59,
+      "to": 1
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 192135,
+      "recipeServingID": 192135,
+      "field": "dietaryFiber",
+      "from": 1.78,
+      "to": 3
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 192135,
+      "recipeServingID": 192135,
+      "field": "protein",
+      "from": 1.78,
+      "to": 3
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 192135,
+      "recipeServingID": 192135,
+      "field": "sodium",
+      "from": 42.01,
+      "to": 50.99
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "calories",
+      "from": 445,
+      "to": 223
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "sugar",
+      "from": 18.72,
+      "to": 9.36
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "addedSugar",
+      "from": 18.72,
+      "to": 9.36
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "saturatedFat",
+      "from": 5.01,
+      "to": 2.51
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "dietaryFiber",
+      "from": 3.4,
+      "to": 1.7
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "protein",
+      "from": 20.85,
+      "to": 10.43
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "sodium",
+      "from": 612.79,
+      "to": 306.4
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "calcium",
+      "from": 94.29,
+      "to": 47.15
+    },
+    {
+      "date": "2026-12-19",
+      "recipeID": 242562,
+      "recipeServingID": 242562,
+      "field": "iron",
+      "from": 3.35,
+      "to": 1.68
     }
   ]
 }

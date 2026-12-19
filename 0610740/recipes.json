@@ -29,7 +29,7 @@
       }
     },
     "146822": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 146822,
         "recipeServingID": 146822,
@@ -461,7 +461,7 @@
       }
     },
     "161397": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 161397,
         "recipeServingID": 161397,
@@ -596,7 +596,7 @@
       }
     },
     "166979": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 166979,
         "recipeServingID": 166979,
@@ -1109,7 +1109,7 @@
       }
     },
     "194630": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 194630,
         "recipeServingID": 194630,
@@ -1136,7 +1136,7 @@
       }
     },
     "201554": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 201554,
         "recipeServingID": 201554,
@@ -1433,7 +1433,7 @@
       }
     },
     "226707": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 226707,
         "recipeServingID": 226707,
@@ -1622,7 +1622,7 @@
       }
     },
     "236358": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 236358,
         "recipeServingID": 236358,
@@ -1703,7 +1703,7 @@
       }
     },
     "237437": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 237437,
         "recipeServingID": 237437,
@@ -2540,7 +2540,7 @@
       }
     },
     "256259": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 256259,
         "recipeServingID": 256259,
@@ -2729,7 +2729,7 @@
       }
     },
     "256266": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 256266,
         "recipeServingID": 256266,
@@ -2756,7 +2756,7 @@
       }
     },
     "256267": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 256267,
         "recipeServingID": 256267,
@@ -2810,7 +2810,7 @@
       }
     },
     "256269": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 256269,
         "recipeServingID": 256269,
@@ -2837,7 +2837,7 @@
       }
     },
     "256270": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 256270,
         "recipeServingID": 256270,
@@ -2864,7 +2864,7 @@
       }
     },
     "256271": {
-      "fetchedAt": "2026-11-14",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 256271,
         "recipeServingID": 256271,
@@ -2974,7 +2974,7 @@
   },
   "ingredients": {
     "146817": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Milk, chocolate, fat free, Hollandia"
     },
     "146824": {
@@ -2994,11 +2994,11 @@
       "ingredients": "Chicken Patty, Breaded, FC; Bun, Hamburger, 3.5\""
     },
     "146835": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Milk, white, low fat, Hollandia"
     },
     "146841": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Baby Carrots, 2.6oz bags"
     },
     "146844": {
@@ -3010,7 +3010,7 @@
       "ingredients": "Corn, Canned, LS; Oil, Vegetable, USDA; Salt, table; Spice, Garlic Powder; Spices, Black Pepper, ground; Spices, Paprika"
     },
     "146856": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Buttermilk Ranch Dressing Cups, Marzetti, 1oz"
     },
     "146861": {
@@ -3030,7 +3030,7 @@
       "ingredients": "BBQ Sauce Cups, Low Sodium"
     },
     "161405": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Yogurt Cup with Granola (Yogurt, Raspberry Rainbow, Trix, 4oz ; Yogurt, Strawberry Banana, Trix, 4oz; Yogurt, Triple Cherry, Trix, 4oz; Chocolate Granola); Yogurt, Greek, Strawberry, Nonfat, Cups, Chobani; String Cheese, 1oz, Land-O-Lakes; Goldfish Cracker, Cheddar, WG, 0.75oz"
     },
     "161407": {
@@ -3062,7 +3062,7 @@
       "ingredients": "Banana, raw, medium"
     },
     "170173": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Tangerine, raw, small"
     },
     "172212": {
@@ -3104,6 +3104,10 @@
     "192385": {
       "fetchedAt": "2026-10-31",
       "ingredients": "Kiwi, green, raw"
+    },
+    "194630": {
+      "fetchedAt": "2026-12-19",
+      "ingredients": "Syrup, Packets, Four in One Brand"
     },
     "201554": {
       "fetchedAt": "2026-11-14",
@@ -3162,7 +3166,7 @@
       "ingredients": "Apricots, Diced, Cups, Frozen, USDA"
     },
     "233879": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Pears, Asian, Rall, 2-1/4\" high, 2-1/2\" diameter"
     },
     "236356": {
@@ -3246,7 +3250,7 @@
       "ingredients": "Romaine Lettuce, raw; Whole Grain Lavash Bread 8\"x10\", Atoria's; Reduced Fat Shredded Mozzarella; Cheese, Mild Cheddar, Shredded, USDA; Turkey Ham, Turkey Combo Pack FC Sliced; Turkey Salami, Turkey Combo Pack FC Sliced; Turkey Bologna, Turkey Combo Pack FC Sliced"
     },
     "243528": {
-      "fetchedAt": "2026-10-28",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Romaine Lettuce, raw; Carrots, raw, grated; Cucumber, with peel, raw, slices"
     },
     "243529": {
@@ -3254,7 +3258,7 @@
       "ingredients": "Cheddar Cheese Stick; Cocoa Puffs Cereal Bar; Golden Grahams Cereal Bar; Trix Cereal Bar"
     },
     "243530": {
-      "fetchedAt": "2026-10-31",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Italian Dressing, FF, Gallon Size"
     },
     "243531": {
@@ -3285,6 +3289,10 @@
       "fetchedAt": "2026-10-23",
       "ingredients": "Sandwich Bread, WG, Sliced; Cheese, American, Sliced, Bongards; Queso Blanco; Butterbuds"
     },
+    "256259": {
+      "fetchedAt": "2026-12-19",
+      "ingredients": "Premium Cheddar Cheese Sauce; Tortilla Chips, 2oz, 100ct/cs"
+    },
     "256260": {
       "fetchedAt": "2026-11-21",
       "ingredients": "Seasoned Potato Wedges, McCain, 6/5LB; Hawaiian Rolls, 2oz; Pulled Chicken; Cheese, American, Sliced, Bongards; Old West Barbeque Sauce, Rich-In-All, 4/1GAL; Salt, table; Spice, Garlic Powder; Spices, Chili Powder, 5lb; Spices, Paprika"
@@ -3308,6 +3316,10 @@
     "256267": {
       "fetchedAt": "2026-12-11",
       "ingredients": "Corn, Canned, LS; Butter Buds Granules; Sugar, Brown, packed; Salt, table; Spices, Black Pepper, ground"
+    },
+    "256269": {
+      "fetchedAt": "2026-12-19",
+      "ingredients": "Chicken Tenders, FC, Tyson; Waffle, Eggoji"
     }
   }
 }

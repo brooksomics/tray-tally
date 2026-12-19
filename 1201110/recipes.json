@@ -461,7 +461,7 @@
       }
     },
     "147742": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 147742,
         "recipeServingID": 147742,
@@ -785,7 +785,7 @@
       }
     },
     "147797": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 147797,
         "recipeServingID": 147797,
@@ -1055,7 +1055,7 @@
       }
     },
     "149862": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 149862,
         "recipeServingID": 149862,
@@ -1676,7 +1676,7 @@
       }
     },
     "179078": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 179078,
         "recipeServingID": 179078,
@@ -1703,7 +1703,7 @@
       }
     },
     "179080": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 179080,
         "recipeServingID": 179080,
@@ -1757,7 +1757,7 @@
       }
     },
     "179087": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 179087,
         "recipeServingID": 179087,
@@ -1784,7 +1784,7 @@
       }
     },
     "179088": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 179088,
         "recipeServingID": 179088,
@@ -1811,7 +1811,7 @@
       }
     },
     "179094": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 179094,
         "recipeServingID": 179094,
@@ -1838,7 +1838,7 @@
       }
     },
     "179096": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 179096,
         "recipeServingID": 179096,
@@ -1865,25 +1865,25 @@
       }
     },
     "192135": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 192135,
         "recipeServingID": 192135,
         "recipeCategoryDescription": "VEGETABLE",
         "servingSize": null,
-        "calories": 19,
+        "calories": 32,
         "caloriesUOM": "kcals",
-        "sugar": 0.59,
+        "sugar": 1,
         "sugarUOM": "g",
         "addedSugar": 0,
         "addedSugarUOM": "g",
         "saturatedFat": 0,
         "saturatedFatUOM": "g",
-        "dietaryFiber": 1.78,
+        "dietaryFiber": 3,
         "dietaryFiberUOM": "g",
-        "protein": 1.78,
+        "protein": 3,
         "proteinUOM": "g",
-        "sodium": 42.01,
+        "sodium": 50.99,
         "sodiumUOM": "mg",
         "calcium": 0,
         "calciumUOM": "mg",
@@ -1919,7 +1919,7 @@
       }
     },
     "210271": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 210271,
         "recipeServingID": 210271,
@@ -1973,7 +1973,7 @@
       }
     },
     "210274": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 210274,
         "recipeServingID": 210274,
@@ -2027,7 +2027,7 @@
       }
     },
     "210286": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 210286,
         "recipeServingID": 210286,
@@ -2054,7 +2054,7 @@
       }
     },
     "210299": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 210299,
         "recipeServingID": 210299,
@@ -2081,7 +2081,7 @@
       }
     },
     "210315": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 210315,
         "recipeServingID": 210315,
@@ -2216,7 +2216,7 @@
       }
     },
     "233999": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 233999,
         "recipeServingID": 233999,
@@ -2243,7 +2243,7 @@
       }
     },
     "242551": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242551,
         "recipeServingID": 242551,
@@ -2270,7 +2270,7 @@
       }
     },
     "242552": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242552,
         "recipeServingID": 242552,
@@ -2324,7 +2324,7 @@
       }
     },
     "242555": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242555,
         "recipeServingID": 242555,
@@ -2351,7 +2351,7 @@
       }
     },
     "242556": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242556,
         "recipeServingID": 242556,
@@ -2378,34 +2378,34 @@
       }
     },
     "242562": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242562,
         "recipeServingID": 242562,
         "recipeCategoryDescription": "ENTREE",
         "servingSize": null,
-        "calories": 445,
+        "calories": 223,
         "caloriesUOM": "kcals",
-        "sugar": 18.72,
+        "sugar": 9.36,
         "sugarUOM": "g",
-        "addedSugar": 18.72,
+        "addedSugar": 9.36,
         "addedSugarUOM": "g",
-        "saturatedFat": 5.01,
+        "saturatedFat": 2.51,
         "saturatedFatUOM": "g",
-        "dietaryFiber": 3.4,
+        "dietaryFiber": 1.7,
         "dietaryFiberUOM": "g",
-        "protein": 20.85,
+        "protein": 10.43,
         "proteinUOM": "g",
-        "sodium": 612.79,
+        "sodium": 306.4,
         "sodiumUOM": "mg",
-        "calcium": 94.29,
+        "calcium": 47.15,
         "calciumUOM": "mg",
-        "iron": 3.35,
+        "iron": 1.68,
         "ironUOM": "mg"
       }
     },
     "242564": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242564,
         "recipeServingID": 242564,
@@ -2432,7 +2432,7 @@
       }
     },
     "242565": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242565,
         "recipeServingID": 242565,
@@ -2459,7 +2459,7 @@
       }
     },
     "242567": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242567,
         "recipeServingID": 242567,
@@ -2540,7 +2540,7 @@
       }
     },
     "242572": {
-      "fetchedAt": "2026-10-23",
+      "fetchedAt": "2026-12-19",
       "record": {
         "recipeID": 242572,
         "recipeServingID": 242572,
@@ -3082,11 +3082,11 @@
   },
   "ingredients": {
     "147698": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "1% White Milk (Low Fat Milk, Vitamin A palmitate, Vitamin D3)"
     },
     "147699": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Chocolate Milk (Grade A skim milk, liquid sucrose (sugar, water), cocoa (processed with alkali, corn starch, salt, carrageenan, guar gum, natural flavor, vitamin A palmitate, vitamin D3)"
     },
     "147701": {
@@ -3110,11 +3110,11 @@
       "ingredients": "Mixed Fruit (Peaches, Pears, Grapes, Water, White Grape Juice Concentrate, Ascorbic Acid (100% Vitamin C), Citric Acid)"
     },
     "147719": {
-      "fetchedAt": "2026-11-21",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Assorted 100% Juice"
     },
     "147720": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Strawberry Milk (Grade A Skim Milk, Liquid Sucrose (Sugar, Water), Natural Flavor, Beet Juice Powder Guar Gum, Carrageenan, Vitamin A Palmitate, Vitamin D3)"
     },
     "147723": {
@@ -3126,11 +3126,11 @@
       "ingredients": "Strawberry Pop-Tart (Whole wheat flour, corn syrup, enriched flour (wheat flour, niacin, iron, vitamin B1 [thiamin mononitrate], vitamin B2 [riboflavin], folic acid), sugar, dextrose, soybean and palm oil, polydextrose, bleached wheat flour, glycerin, fructose. Contains 2% or less of wheat starch, calcium carbonate, leavening (sodium acid pyrophosphate, baking soda), vegetable juice for color, dried pears, dried apples, salt, dried strawberries, sodium stearoyl lactylate, citric acid, DATEM, gelatin, modified wheat starch, xanthan gum, paprika for color, vitamin A palmitate, niacinamide, iron, vitamin B6 (pyridoxine hydrochloride), vitamin B2 (riboflavin), vitamin B1 (thiamin hydrochloride), soy lecithin)"
     },
     "147728": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Frozen Strawberry Cup  (U.S. Grade A diced strawberries packed in an extra light syrup)"
     },
     "147731": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "BBQ Sauce (Distilled White Vinegar, Sugar, Tomato Paste, Water, Blackstrap Molasses, Modified Food Starch, Salt, Contains Less Than 2% of Pineapple Juice Concentrate, Natural Smoke Flavor, Spices, Molasses, Tamarind Extract, Sodium Benzoate (Preservative), Onion Powder, Garlic Powder.)"
     },
     "147733": {
@@ -3166,7 +3166,7 @@
       "ingredients": "Corn (U.S. Grade B whole kernel corn that is canned with no added salt); Salt (Salt, potassium iodide, dextrose, sodium bicarbonate and yellow prussiate of soda); Black Pepper (Ground black pepper)"
     },
     "147775": {
-      "fetchedAt": "2026-11-21",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Green Beans (U.S. Grade B or better cut green beans that are low-sodium.); Ham Base (Smoked Ham [Cured With Water, Salt, Sodium Lactate, Natural Hickory Smoke Flavor, Corn Syrup, Dextrose, Sodium Phosphates, Sugar, Sodium Diacetate, Sodium Erythorbate, Sodium Nitrite], Salt, Dextrose, Sugar, Yeast Extract, Whey, Xanthan Gum, Spice Extractive); Black Pepper (Ground black pepper)"
     },
     "147780": {
@@ -3178,31 +3178,31 @@
       "ingredients": "Mini Cinnamon Bagel (Whole Wheat Flour, Enriched Flour (wheat flour, malted barley flour, niacin, iron, thiamin mononitrate, riboflavin, folic acid), Water, Neufchatel Cheese (milk, cream, cultures, salt, carob bean gum), Sugar, Maltodextrin, Soybean Oil. Contains 2% or less of: Whey, Yeast, Modified Food Starch, Salt, Cinnamon, Corn Starch, Methylcellulose, Guar Gum, Monk Fruit Extract)"
     },
     "147790": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Honey Mustard (Soybean oil, yellow mustard (distilled vinegar, water, mustard seed, salt, turmeric, paprika, spice), distilled vinegar, sugar, water, egg yolk, honey, contains less than 2% of salt, xanthan gum, spice, oleoresin paprika (color), oleoresin turmeric (color))"
     },
     "147791": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Ranch Dressing (Cultured buttermilk, water, vegetable oil (soybean and/or canola), distilled vinegar, egg yolk, contains less than 2% of salt, corn starch, sugar, disodium inosinate and disodium guanylate, nonfat milk powder, onion, xanthan gum, nonfat milk solids, sorbic acid (preservative), lactic acid, spice, cream, garlic, whey, vinegar powder, mustard flour, guar gum, sour cream powder, milk, dipotassium phosphate, natural flavor, citric acid)"
     },
     "147792": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Ketchup (Tomato Concentrate From Red Ripe Tomatoes, Distilled Vinegar, High Fructose Corn Syrup, Corn Syrup, Salt, Spice, Onion Powder, Natural Flavoring)"
     },
     "147793": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Mayonnaise (Water, Soybean Oil, Vinegar, Modified Food Starch, Egg Yolks, Contains Less Than 2% of Salt, Eggs, Natural Flavor, Mustard Flour, Potassium Sorbate And Calcium Disodium Edta (As Preservatives), Phosphoric Acid, Oleoresin Paprika)"
     },
     "147794": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Mustard (Water, Distilled White Vinegar, Mustard Seed, Salt, Turmeric, Spices)"
     },
     "147797": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Blue Raspberry & Lemon Cup (Fruit Juice (Water, White Grape and Pear Juice Concentrate), Less than 2% of Citric Acid, Natural and Artificial Flavors, Tricalcium Phosphate, Ascorbic Acid (Vitamin C), Salt, Turmeric (for Color), Vitamin A Palmitate, Spirulina (Color), Guar Gum, Carob Bean Gum, Xanthan Gum)"
     },
     "147799": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Boom Boom Sauce (Soybean Oil, Water, Distilled Vinegar, Sugar, Egg Yolk, Aged Cayenne Red Pepper, Salt, Contains Less Than 2% Of Garlic, Red Bell Pepper, Chili Pepper, Chili De Arbol Pepper, Plum, Rice Vinegar, Mustard Seed, Shallots, Potassium Sorbate And Sodium Benzoate And Sodium Metabisulfite (Preservatives), Modified Corn Starch, Paprika, Spice, Oleoresin Paprika (Color), Annatto And Turmeric (Color), Xanthan Gum, Citric Acid, Turmeric (Color), Calcium Disodium EDTA (To Protect Flavor), Tartaric Acid, Mustard Oil, Sulfiting Agents)"
     },
     "147804": {
@@ -3214,15 +3214,15 @@
       "ingredients": "Baby Carrots (Carrots)"
     },
     "147815": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Golden Delicious Apple (Apple)"
     },
     "147816": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Red Apple (Red delicious apple)"
     },
     "147817": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Banana (Banana)"
     },
     "147820": {
@@ -3230,7 +3230,7 @@
       "ingredients": "Smile Fries (Potatoes, Vegetable Oil (Contains One Or More Of The Following Oils: Canola, Soybean, Cottonseed, Sunflower, Corn), Dehydrated Potato Flakes (Potatoes, Mono- and Diglycerides, Sodium Acid Pyrophosphate (to maintain color), Citric Acid (to maintain freshness)). Contains 2% or less of Dextrose, Natural Flavors, Potassium Chloride, Potato Starch- Modified, Salt, Sodium Acid Pyrophosphate Added To Maintain Color)"
     },
     "147840": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Hot Sauce (WATER, PEPPERS (ARBOL & PIQUIN), SALT, VINEGAR, GARLIC POWDER. SPICES, XANTHAN GUM)"
     },
     "147841": {
@@ -3254,7 +3254,7 @@
       "ingredients": "Cranberry Sauce (Cranberries,High Fructose Corn Syrup,Filtered Water,Corn Syrup,Citric Acid)"
     },
     "163712": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Satsuma (Satsuma)"
     },
     "163715": {
@@ -3278,7 +3278,7 @@
       "ingredients": "Lasagna (Low Fat Ricotta Cheese (Pasteurized Whey, Pasteurized Milk, Pasteurized Cream, Vinegar, Carrageenan, Xanthan Gum), Ultragrain Durum Semolina Blend (Whole Wheat Flour, Semolina [Niacin, Ferrous Sulfate, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Low Moisture Part Skim Mozzarella Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes, Cellulose Powder To Prevent Caking, Natamycin To Inhibit Mold), Whey Protein Isolate, Sodium Caseinate, Romano Cheese (Pasteurized Cow's Milk, Cheese Cultures, Salt, Enzymes), Modified Food Starch, Sugar, Salt, Garlic Powder, Ascorbic Acid (To Promote Color Retention)); Marinara Sauce (Tomato Concentrate (Water, Tomato Paste), Diced Tomatoes in Juice, Less Than 2% Of: Sugar, Soybean Oil, Natural Flavor, Onion Powder, Garlic Powder, Spice, Salt,, Olive Oil, Citric Acid); Shredded Mozzarella Cheese (Cultured Pasteurized Part-Skim Milk, Salt, Enzymes, Anticaking Blend (potato starch, cellulose), Natamycin (natural mold inhibitor))"
     },
     "167500": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Granny Smith Apple (Apple)"
     },
     "170182": {
@@ -3294,7 +3294,7 @@
       "ingredients": "Cereal, Cinnamon Toast Crunch 2 oz Cup (Whole Grain Wheat, Sugar, Rice Flour, Canola and/or Sunflower Oil, Maltodextrin, Polydextrose, Dextrose, Salt, Cinnamon, Trisodium Phosphate, Soy Lecithin, Rosemary Extract. BHT Added to Preserve Freshness. Vitamins and Minerals: Calcium Carbonate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin mononitrate), Vitamin A (palmitate),, Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3)"
     },
     "173518": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Red grapes (Red grapes)"
     },
     "173522": {
@@ -3302,7 +3302,7 @@
       "ingredients": "Trix Cereal (Whole Grain Corn, Rice Flour, Sugar, Corn Syrup, Canola and/or Sunflower Oil, Color (vegetable and fruit juice, annatto extract, turmeric extract), Salt, Trisodium Phosphate, Natural Flavor, Citric Acid, Malic Acid, Rosemary, Extract. Vitamins and Minerals: Calcium Carbonate, Tricalcium Phosphate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin, mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3)"
     },
     "179059": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Lactose-Free Milk (Fat Free Milk, Lactase Enzyme, Vitamin A Palmitate, Vitamin D3)"
     },
     "179063": {
@@ -3330,11 +3330,11 @@
       "ingredients": "Mashed Potatoes (Potatoes, Water.  Contains 2% or less of Cream Cheese (Pasteurized Milk and Cream, Cheese Culture, Salt, Locust Bean Gum), Creamer (Whey, Milk Protein Concentrate), Modified Cellulose, Salt, Sodium Acid Pyrophosphate Added To Maintain Color, Spices, Vegetable Oil (Soybean And/Or Canola Oil), Whole Milk Powder (Pasteurized Skim Milk, Cream))"
     },
     "179078": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Pulled Chicken  (Chicken Meat, Water, Seasoning (Salt, Sugar, Sodium Tripolyphosphate, Modified Corn Starch, Dextrose, Onion Powder, Hydrolyzed Corn Protein, Yeast Extract, Natural Flavors, Chicken Fat, Disodium Inosinate, Disodium Guanylate).); Teriyaki sauce (Water, sugar, soy sauce (water, wheat, soybeans, salt), dextrose, distilled vinegar, modified food starch, ginger puree, salt, caramel color, xanthan gum, garlic puree, spice)"
     },
     "179080": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Corn Dog (Turkey Frank, Natural Hickory Smoke Flavor Added: Mechanically Separated Turkey, water, corn syrup, Contains 2% or less: Flavorings, salt, dextrose, potassium lactate, sodium diacetate, ascorbic acid (Vitamin C), Natural Hickory Smoke Flavoring, Extractives of paprika, Sodium Nitrite. Batter: Water, Enriched flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), Sugar, Whole Grain Corn Meal, Whole Grain Wheat Flour, Contains 2% or less: leavening (sodium acid pyrophosphate, sodium bicarbonate), modified wheat starch, soybean oil, salt, dried whole egg, soy lecithin, natural and artificial flavor, sweetener (honey, wheat starch), nonfat dry milk. Cooked in Vegetable Oil.)"
     },
     "179081": {
@@ -3390,7 +3390,7 @@
       "ingredients": "Pancake & Sausage Sandwich (Whole Wheat Mini Maple Pancakes: Whole Wheat Flour, Water, Buttermilk, Sugar, Dextrose, Soybean Oil, Baking Powder, Whole Eggs, Natural Maple Flavor (WONF) [Natural Flavors, Molasses, Malt Extract, Natural Alcohol, Natural Glycerine and Pure Maple Syrup], Salt. Fully Cooked Maple Breakfast Seasoned Beef Patty: Ground Beef, Water, Seasoning (Salt, Sugar, Spices), Mountain Maple Bark Solid Extract (Invert Sugar, Mountain Maple Bark Extract, Propylene Glycol), Sugar, Salt)"
     },
     "210315": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Apple Slices (Apples, calcium ascorbate (to maintain freshness and color))"
     },
     "225262": {
@@ -3418,8 +3418,12 @@
       "ingredients": "PB & Honey Sandwich (PEANUT BUTTER: PEANUTS, SUGAR, CONTAINS 2% OR LESS OF: MOLASSES, FULLY HYDROGENATED VEGETABLE OILS (RAPESEED AND SOYBEAN), MONO AND DIGLYCERIDES, SALT. BREAD: UNBLEACHED WHOLE WHEAT FLOUR, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, FERROUS SULFATE, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, SUGAR, YEAST, CONTAINS 2% OR LESS OF: WHEAT GLUTEN, SOYBEAN OIL, SALT, DOUGH CONDITIONER (MONO AND DIGLYCERIDES, SODIUM STEAROYL LACTYLATE, DATEM, ASCORBIC ACID, ENZYMES, CALCIUM PEROXIDE). HONEY SPREAD: SUGAR, WATER, HONEY, CONTAINS 2% OR LESS OF: PECTIN, CITRIC ACID, POTASSIUM SORBATE (PRESERVATIVE), NATURAL FLAVOR, CALCIUM CHLORIDE.)"
     },
     "242552": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Strawberries (Strawberries)"
+    },
+    "242554": {
+      "fetchedAt": "2026-12-19",
+      "ingredients": "Sweet Potato Waffle Fries (Sweet Potatoes, Vegetable Oil (Contains One Or More Of The Following Oils: Canola, Soybean, Cottonseed, Sunflower, Corn), Corn Starch - Modified, Potato Starch - Modified. Contains 2% or less of Brown Sugar, Corn Fiber, Dextrin, Extractive of Paprika (color), Extractive of Turmeric (color), Leavening (Sodium Acid Pyrophosphate, Sodium Bicarbonate), Pea Fiber, Rice Flour, Salt, Sodium Acid Pyrophosphate Added To Maintain Color, Sugar, Xanthan Gum.); Brown Sugar (Brown cane sugar); Cinnamon (Ground cinnamon)"
     },
     "242555": {
       "fetchedAt": "2026-10-28",
@@ -3450,7 +3454,7 @@
       "ingredients": "Chicken Drumstick (Chicken Drumsticks, Water, Contains 2% or less of Onion Powder, Garlic Powder, Yeast Extract, Dextrose, Maltodextrin, Salt, Sugar, Chicken Broth, Disodium Inosinate and Disodium Guanylate, Spices, Soybean Oil, Caramelized Sugar, Sodium Phosphates, Spice Extractive, Modified Food Starch, Rice Starch, Rice Flour, Corn Starch)"
     },
     "242572": {
-      "fetchedAt": "2026-10-22",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Yakisoba noodles (FLOUR BLEND (WHOLE WHEAT FLOUR, ENRICHED FLOUR [WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID]), WATER, WHEAT GLUTEN, CONTAINS 2% OR LESS OF: VEGETABLE OIL (CANOLA OIL), CORN STARCH, SEA SALT); Water; Teriyaki sauce (Water, sugar, soy sauce (water, wheat, soybeans, salt), dextrose, distilled vinegar, modified food starch, ginger puree, salt, caramel color, xanthan gum, garlic puree, spice)"
     },
     "242575": {
@@ -3478,7 +3482,7 @@
       "ingredients": "Pear (Pear)"
     },
     "250585": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Orange (Orange)"
     },
     "250586": {
@@ -3502,7 +3506,7 @@
       "ingredients": "Rib Patty (Ground Pork (Not More Than 20% Fat), Water, Textured Soy Protein Concentrate, Contains 2% or less of Sugar, Salt, Sodium Phosphates, Brown Sugar, Dehydrated Tomato, Dextrose, Citric Acid, Disodium Inosinate And Disodium Guanylate, Flavorings, Maltodextrin, Natural Smoke Flavor, Sodium Diacetate, Spices, Yeast Extract. SAUCED WITH: BBQ Sauce (Water, Tomato Paste, Sugar, Honey Powder (Refinery Syrup, Honey), Distilled Vinegar, Molasses, Mustard (Distilled Vinegar And Water, Mustard Seed, Salt, Turmeric, Paprika, Spice, Garlic Powder), Worcestershire Sauce (Water, Vinegar, Salt, Sugar, Caramel Color, Malic Acid, Molasses, Citric Acid, Onion And Garlic, Food Gums {Arabic, Xanthan, Guar, Cellulose}, Dextrose, Spices, Chili Pepper, Spice Extractives, And Smoke Flavor), Smoke Flavor (Maltodextrin Powder, Natural Hickory Smoke Flavor, Silicon Dioxide), Modified Corn Starch, Caramel Color, Onion Powder, Spices, Sodium Benzoate, Xanthan Gum, Lemon Juice Powder (Corn Syrup Solids, Lemon Juice, Lemon Oil)))"
     },
     "254043": {
-      "fetchedAt": "2026-12-12",
+      "fetchedAt": "2026-12-19",
       "ingredients": "Bartlett Pear (Pear)"
     },
     "256218": {
