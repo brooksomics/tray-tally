@@ -99,7 +99,7 @@ The lookups below use the same API as SchoolCafé's own web app, at `https://web
    DATA_DIR=../smt-check npm run fetch -- <a date in the current or last school week> <NCES id>
    ```
 
-   That fetches one Mon-Fri week for your district only, into `../smt-check` instead of `data/`. You want `<NCES id>: <n> items; recipes asked <a>, got <g>; <c> changes` and no `FAILED`. It's a real run, so run it once. When last checked, SchoolCafé served no menus from before October 1, so older weeks come back empty.
+   That fetches one Mon-Fri week for your district only, into `../smt-check` instead of `data/`. You want `<NCES id>: <n> items; recipes asked <a>, got <g>; <c> changes` and no `FAILED`. It's a real run, so run it once. SchoolCafé serves only recent menus: on 2026-12-11 it no longer served October, and four of five districts had already dropped Monday, November 30 by Saturday, December 5. Expect only the current month's weeks to come back.
 
 8. **Look at it on the dashboard.**
 
