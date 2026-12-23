@@ -1,6 +1,33 @@
 {
   "schemaVersion": 1,
   "recipes": {
+    "19856": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 19856,
+        "recipeServingID": 19856,
+        "recipeCategoryDescription": "LUNCH ENTREE",
+        "servingSize": null,
+        "calories": 271,
+        "caloriesUOM": "kcals",
+        "sugar": 5.02,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 3.52,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 5.02,
+        "dietaryFiberUOM": "g",
+        "protein": 10.05,
+        "proteinUOM": "g",
+        "sodium": 411.94,
+        "sodiumUOM": "mg",
+        "calcium": 150.71,
+        "calciumUOM": "mg",
+        "iron": 1.81,
+        "ironUOM": "mg"
+      }
+    },
     "19859": {
       "fetchedAt": "2026-12-23",
       "record": {
@@ -676,6 +703,60 @@
         "ironUOM": "mg"
       }
     },
+    "26978": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 26978,
+        "recipeServingID": 26978,
+        "recipeCategoryDescription": "VEGETABLE",
+        "servingSize": null,
+        "calories": 211,
+        "caloriesUOM": "kcals",
+        "sugar": 0.23,
+        "sugarUOM": "g",
+        "addedSugar": 0.17,
+        "addedSugarUOM": "g",
+        "saturatedFat": 1.01,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 2.4,
+        "dietaryFiberUOM": "g",
+        "protein": 4.64,
+        "proteinUOM": "g",
+        "sodium": 503.43,
+        "sodiumUOM": "mg",
+        "calcium": 54.56,
+        "calciumUOM": "mg",
+        "iron": 0.72,
+        "ironUOM": "mg"
+      }
+    },
+    "26984": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 26984,
+        "recipeServingID": 26984,
+        "recipeCategoryDescription": "CONDIMENT",
+        "servingSize": null,
+        "calories": 56,
+        "caloriesUOM": "kcals",
+        "sugar": 0,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 3.04,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 3.54,
+        "proteinUOM": "g",
+        "sodium": 91.12,
+        "sodiumUOM": "mg",
+        "calcium": 101.25,
+        "calciumUOM": "mg",
+        "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
     "28190": {
       "fetchedAt": "2026-12-23",
       "record": {
@@ -943,6 +1024,33 @@
         "calcium": 212.32,
         "calciumUOM": "mg",
         "iron": 4.05,
+        "ironUOM": "mg"
+      }
+    },
+    "44118": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 44118,
+        "recipeServingID": 44118,
+        "recipeCategoryDescription": "VEGETABLE",
+        "servingSize": null,
+        "calories": 25,
+        "caloriesUOM": "kcals",
+        "sugar": 1.16,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 2.35,
+        "dietaryFiberUOM": "g",
+        "protein": 1.23,
+        "proteinUOM": "g",
+        "sodium": 113.52,
+        "sodiumUOM": "mg",
+        "calcium": 24.21,
+        "calciumUOM": "mg",
+        "iron": 0.85,
         "ironUOM": "mg"
       }
     },
@@ -1378,6 +1486,60 @@
         "ironUOM": "mg"
       }
     },
+    "68172": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 68172,
+        "recipeServingID": 68172,
+        "recipeCategoryDescription": "GRAIN",
+        "servingSize": null,
+        "calories": 220,
+        "caloriesUOM": "kcals",
+        "sugar": 6.13,
+        "sugarUOM": "g",
+        "addedSugar": 3.98,
+        "addedSugarUOM": "g",
+        "saturatedFat": 2.73,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 1.28,
+        "dietaryFiberUOM": "g",
+        "protein": 6.06,
+        "proteinUOM": "g",
+        "sodium": 297.06,
+        "sodiumUOM": "mg",
+        "calcium": 53.97,
+        "calciumUOM": "mg",
+        "iron": 4.2,
+        "ironUOM": "mg"
+      }
+    },
+    "74539": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 74539,
+        "recipeServingID": 74539,
+        "recipeCategoryDescription": "LUNCH ENTREE",
+        "servingSize": null,
+        "calories": 494,
+        "caloriesUOM": "kcals",
+        "sugar": 6.75,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 8.2,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 6.39,
+        "dietaryFiberUOM": "g",
+        "protein": 30.47,
+        "proteinUOM": "g",
+        "sodium": 870.82,
+        "sodiumUOM": "mg",
+        "calcium": 83.68,
+        "calciumUOM": "mg",
+        "iron": 4.7,
+        "ironUOM": "mg"
+      }
+    },
     "84488": {
       "fetchedAt": "2026-12-23",
       "record": {
@@ -1402,6 +1564,33 @@
         "calcium": 20,
         "calciumUOM": "mg",
         "iron": 0.4,
+        "ironUOM": "mg"
+      }
+    },
+    "85212": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 85212,
+        "recipeServingID": 85212,
+        "recipeCategoryDescription": "LUNCH ENTREE",
+        "servingSize": null,
+        "calories": 199,
+        "caloriesUOM": "kcals",
+        "sugar": 0.76,
+        "sugarUOM": "g",
+        "addedSugar": 0.68,
+        "addedSugarUOM": "g",
+        "saturatedFat": 4.67,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0.22,
+        "dietaryFiberUOM": "g",
+        "protein": 21.22,
+        "proteinUOM": "g",
+        "sodium": 963.3,
+        "sodiumUOM": "mg",
+        "calcium": 6.14,
+        "calciumUOM": "mg",
+        "iron": 0.45,
         "ironUOM": "mg"
       }
     },
@@ -1456,6 +1645,33 @@
         "calcium": 0,
         "calciumUOM": "mg",
         "iron": 0,
+        "ironUOM": "mg"
+      }
+    },
+    "85232": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 85232,
+        "recipeServingID": 85232,
+        "recipeCategoryDescription": "VEGETABLE",
+        "servingSize": null,
+        "calories": 177,
+        "caloriesUOM": "kcals",
+        "sugar": 9.46,
+        "sugarUOM": "g",
+        "addedSugar": 8.27,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 7.09,
+        "dietaryFiberUOM": "g",
+        "protein": 9.46,
+        "proteinUOM": "g",
+        "sodium": 165.46,
+        "sodiumUOM": "mg",
+        "calcium": 65,
+        "calciumUOM": "mg",
+        "iron": 2.36,
         "ironUOM": "mg"
       }
     },
@@ -1564,6 +1780,60 @@
         "calcium": 21,
         "calciumUOM": "mg",
         "iron": 1,
+        "ironUOM": "mg"
+      }
+    },
+    "130578": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 130578,
+        "recipeServingID": 130578,
+        "recipeCategoryDescription": "CONDIMENT",
+        "servingSize": null,
+        "calories": 60,
+        "caloriesUOM": "kcals",
+        "sugar": 13.15,
+        "sugarUOM": "g",
+        "addedSugar": 12.8,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0.01,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0.06,
+        "dietaryFiberUOM": "g",
+        "protein": 0.03,
+        "proteinUOM": "g",
+        "sodium": 24.55,
+        "sodiumUOM": "mg",
+        "calcium": 1.19,
+        "calciumUOM": "mg",
+        "iron": 0.02,
+        "ironUOM": "mg"
+      }
+    },
+    "140848": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 140848,
+        "recipeServingID": 140848,
+        "recipeCategoryDescription": "FRUIT",
+        "servingSize": null,
+        "calories": 60,
+        "caloriesUOM": "kcals",
+        "sugar": 11,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0,
+        "dietaryFiberUOM": "g",
+        "protein": 0,
+        "proteinUOM": "g",
+        "sodium": 15,
+        "sodiumUOM": "mg",
+        "calcium": 0,
+        "calciumUOM": "mg",
+        "iron": 0,
         "ironUOM": "mg"
       }
     },
@@ -1999,6 +2269,33 @@
         "ironUOM": "mg"
       }
     },
+    "226384": {
+      "fetchedAt": "2026-12-23",
+      "record": {
+        "recipeID": 226384,
+        "recipeServingID": 226384,
+        "recipeCategoryDescription": "VEGETABLE",
+        "servingSize": null,
+        "calories": 13,
+        "caloriesUOM": "kcals",
+        "sugar": 0.48,
+        "sugarUOM": "g",
+        "addedSugar": 0,
+        "addedSugarUOM": "g",
+        "saturatedFat": 0,
+        "saturatedFatUOM": "g",
+        "dietaryFiber": 0.82,
+        "dietaryFiberUOM": "g",
+        "protein": 0.87,
+        "proteinUOM": "g",
+        "sodium": 12.25,
+        "sodiumUOM": "mg",
+        "calcium": 15.65,
+        "calciumUOM": "mg",
+        "iron": 0.24,
+        "ironUOM": "mg"
+      }
+    },
     "229168": {
       "fetchedAt": "2026-12-23",
       "record": {
@@ -2297,9 +2594,17 @@
       "fetchedAt": "2026-12-23",
       "ingredients": "BABY CARROTS, 100/3 OZ/CS, DOD"
     },
+    "26978": {
+      "fetchedAt": "2026-12-23",
+      "ingredients": "PD MASHED POTATOES & POULTRY GRAVY (THANKSGIVING). 48/BASKET (MASHED POTATOES -  Idahoan (12/25.2oz) - NEW 8/24; POULTRY GRAVY (THANKSGIVING) (WATER; MARGARINE, ZERO TRANS; CHICKEN BASE, LOW SODIUM; ONION POWDER; GARLIC POWDER; POULTRY SEASONING (THYME, SAGE, MARJORAM, ROSEMARY, BLACK PEPPER, AND NUTMEG.); SALT, FOOD GRADE - FPC; BLACK PEPPER, GROUND - BULK; PARSLEY, DRIED); BUTTER BUDS,DRY; SALT, FOOD GRADE - FPC; BLACK PEPPER, GROUND - BULK)"
+    },
     "26984": {
       "fetchedAt": "2026-12-23",
       "ingredients": "CHEDDAR CHEESE, SHREDDED (4/5 LB/CS)"
+    },
+    "28190": {
+      "fetchedAt": "2026-12-23",
+      "ingredients": "BEEF FRANK ; HOT DOG BUN (16 EA)"
     },
     "31725": {
       "fetchedAt": "2026-12-23",
@@ -2316,6 +2621,10 @@
     "32626": {
       "fetchedAt": "2026-12-23",
       "ingredients": "FPC - PD DINNER ROLL, 70/LUG (DINNER WHEAT ROLLS - BATCH (WHITE WHOLE WHEAT FLOUR - ARDENT MILLS; BREAD FLOUR; ICE CUBES; WATER; BUTTER, UNSALTED ; GRANULATED SUGAR; DAIRY BLEND - DAIRYAMERICA; EGGS, PASTEURIZED, FRZ, COMMODITY; ICE CUBES; YEAST, INSTANT; SALT, FOOD GRADE - FPC; ICE CUBES; WATER; WATER; DOUGH CONDITIONER))"
+    },
+    "44118": {
+      "fetchedAt": "2026-12-23",
+      "ingredients": "PD GREEN BEANS, 48/BASKET (GREEN BEANS - HANOVER (6 NO 10 CAN/CS); GARLIC POWDER; ONION POWDER; BLACK PEPPER, GROUND - BULK)"
     },
     "44130": {
       "fetchedAt": "2026-12-23",
@@ -2341,9 +2650,17 @@
       "fetchedAt": "2026-12-23",
       "ingredients": "CEREAL, CINNAMON TOAST CRUNCH, red sugar"
     },
+    "68172": {
+      "fetchedAt": "2026-12-23",
+      "ingredients": "WHITE DINNER ROLL, IND (WHITE ROLLS BATCH (THANKSGIVING) (BREAD FLOUR; ICE CUBES; WATER; MARGARINE, ZERO TRANS; GRANULATED SUGAR; DAIRY BLEND - DAIRYAMERICA; EGGS, PASTEURIZED, FRZ, COMMODITY; YEAST, INSTANT; ICE CUBES; SALT, FOOD GRADE - FPC; DOUGH CONDITIONER))"
+    },
     "74539": {
       "fetchedAt": "2026-12-23",
       "ingredients": "FPC - PD FRITO PIE CHILI, 16/BASKET (CHILI SAUCE - PEPPERS 2025 use (BEEF, FINE, GROUND, 85/15, USDA; WATER; TOMATO PASTE; DEHYDRATED CHOPPED ONION; PAPRIKA; SALT, FOOD GRADE - FPC; CHILI POWDER; GROUND CUMIN; GRANULATED GARLIC; BLACK PEPPER, GROUND - BULK; CAYENNE PEPPER)); FRITOS, IND, 1 OZ"
+    },
+    "85212": {
+      "fetchedAt": "2026-12-23",
+      "ingredients": "PD TURKEY & GRAVY (POULTRY GRAVY (THANKSGIVING) (WATER; MARGARINE, ZERO TRANS; CHICKEN BASE, LOW SODIUM; ONION POWDER; GARLIC POWDER; POULTRY SEASONING (THYME, SAGE, MARJORAM, ROSEMARY, BLACK PEPPER, AND NUTMEG.); SALT, FOOD GRADE - FPC; BLACK PEPPER, GROUND - BULK; PARSLEY, DRIED); TURKEY ROAST, COOKED)"
     },
     "85217": {
       "fetchedAt": "2026-12-23",
@@ -2364,6 +2681,10 @@
     "109732": {
       "fetchedAt": "2026-12-23",
       "ingredients": "BREAKFAST BAR - ZEE ZEES BIRTHDAY CAKE or Cinnamon"
+    },
+    "130578": {
+      "fetchedAt": "2026-12-23",
+      "ingredients": "WATER; BROWN SUGAR; GRANULATED SUGAR; ORANGE JUICE - CANNNED; CORNSTARCH; VANILLA, Flavor; CINNAMON; SALT, FOOD GRADE - FPC; NUTMEG, GROUND"
     },
     "140848": {
       "fetchedAt": "2026-12-23",
@@ -2404,6 +2725,10 @@
     "221014": {
       "fetchedAt": "2026-12-23",
       "ingredients": "SPICY CHICKEN CHUNKS, GOLD CREEK"
+    },
+    "226381": {
+      "fetchedAt": "2026-12-23",
+      "ingredients": "Mango & Papaya Fruit Cup"
     },
     "226384": {
       "fetchedAt": "2026-12-23",

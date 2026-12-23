@@ -45,7 +45,7 @@
       "calciumMg": 0,
       "ironMg": 0,
       "flags": [],
-      "ingredients": null
+      "ingredients": "JUICE, APPLE, 4 OZ 75 ct"
     },
     {
       "district": "4816110",
@@ -87,7 +87,7 @@
       "calciumMg": 21,
       "ironMg": 1,
       "flags": [],
-      "ingredients": null
+      "ingredients": "BREAKFAST BAR - ZEE ZEES BIRTHDAY CAKE or Cinnamon"
     },
     {
       "district": "4816110",
@@ -108,7 +108,7 @@
       "calciumMg": 200,
       "ironMg": 8.1,
       "flags": [],
-      "ingredients": null
+      "ingredients": "CEREAL, CINNAMON TOAST CRUNCH, red sugar"
     },
     {
       "district": "4816110",
@@ -129,7 +129,7 @@
       "calciumMg": 200,
       "ironMg": 5.6,
       "flags": [],
-      "ingredients": null
+      "ingredients": "COCOA PUFFS, 2 OZ CUP 25%"
     },
     {
       "district": "4816110",
@@ -192,7 +192,7 @@
       "calciumMg": 150,
       "ironMg": 5.4,
       "flags": [],
-      "ingredients": null
+      "ingredients": "HONEY CHEERIOS 2 OZ BOWL PACK"
     },
     {
       "district": "4816110",
@@ -276,7 +276,7 @@
       "calciumMg": 160,
       "ironMg": 4.9,
       "flags": [],
-      "ingredients": null
+      "ingredients": "Cereal, Trix, less sugar, 2 oz cup"
     },
     {
       "district": "4816110",
@@ -318,7 +318,7 @@
       "calciumMg": 39,
       "ironMg": 2,
       "flags": [],
-      "ingredients": null
+      "ingredients": "YOGURT, FLAVORED, DANIMALS, STRAWBERRY, 4 OZ; GRANOLA, 2 OZ"
     },
     {
       "district": "4816110",
@@ -435,17 +435,15 @@
       "sourceId": "74539",
       "servingSize": null,
       "kcal": 494,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 6.75,
+      "addedSugarG": 0,
       "saturatedFatG": 8.2,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 6.39,
+      "proteinG": 30.47,
       "sodiumMg": 870.82,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 83.68,
+      "ironMg": 4.7,
+      "flags": [],
       "ingredients": "FPC - PD FRITO PIE CHILI, 16/BASKET (CHILI SAUCE - PEPPERS 2025 use (BEEF, FINE, GROUND, 85/15, USDA; WATER; TOMATO PASTE; DEHYDRATED CHOPPED ONION; PAPRIKA; SALT, FOOD GRADE - FPC; CHILI POWDER; GROUND CUMIN; GRANULATED GARLIC; BLACK PEPPER, GROUND - BULK; CAYENNE PEPPER)); FRITOS, IND, 1 OZ"
     },
     {
@@ -521,17 +519,15 @@
       "sourceId": "19856",
       "servingSize": null,
       "kcal": 271,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 5.02,
+      "addedSugarG": 0,
       "saturatedFatG": 3.52,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 5.02,
+      "proteinG": 10.05,
       "sodiumMg": 411.94,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 150.71,
+      "ironMg": 1.81,
+      "flags": [],
       "ingredients": "MINI CORN DOGS"
     },
     {
@@ -565,17 +561,15 @@
       "sourceId": "85232",
       "servingSize": null,
       "kcal": 177,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 9.46,
+      "addedSugarG": 8.27,
       "saturatedFatG": 0,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 7.09,
+      "proteinG": 9.46,
       "sodiumMg": 165.46,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 65,
+      "ironMg": 2.36,
+      "flags": [],
       "ingredients": "FPC - PD BAKED BEANS, 48/BASKET (BAKED BEANS, #10 CAN)"
     },
     {
@@ -588,17 +582,15 @@
       "sourceId": "193625",
       "servingSize": null,
       "kcal": 111,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.26,
+      "addedSugarG": 0,
       "saturatedFatG": 1.8,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.18,
+      "proteinG": 0.81,
       "sodiumMg": 154.07,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 5.73,
+      "ironMg": 0.06,
+      "flags": [],
       "ingredients": "Pizza Ranch (MAYO ; WATER; TOMATO PASTE; PARMESAN CHEESE, BLEND; RANCH DRESSING SEASONING MIX; BUTTERMILK BLEND; FRESH LEMON JUICE, bulk; WHITE DISTILLED VINEGAR; WORCESTERSHIRE SAUCE; ONION POWDER; GARLIC POWDER; SPICE, DRIED BASIL; BLACK PEPPER, GROUND - BULK; OREGANO; SALT, FOOD GRADE - FPC)"
     },
     {
@@ -611,17 +603,15 @@
       "sourceId": "26984",
       "servingSize": null,
       "kcal": 56,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0,
+      "addedSugarG": 0,
       "saturatedFatG": 3.04,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0,
+      "proteinG": 3.54,
       "sodiumMg": 91.12,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 101.25,
+      "ironMg": 0,
+      "flags": [],
       "ingredients": "CHEDDAR CHEESE, SHREDDED (4/5 LB/CS)"
     },
     {
@@ -718,17 +708,15 @@
       "sourceId": "226384",
       "servingSize": null,
       "kcal": 13,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.48,
+      "addedSugarG": 0,
       "saturatedFatG": 0,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.82,
+      "proteinG": 0.87,
       "sodiumMg": 12.25,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 15.65,
+      "ironMg": 0.24,
+      "flags": [],
       "ingredients": "Broccoli, Florets, Raw, Local (4/3lb)"
     },
     {
@@ -741,17 +729,15 @@
       "sourceId": "140848",
       "servingSize": null,
       "kcal": 60,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 11,
+      "addedSugarG": 0,
       "saturatedFatG": 0,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0,
+      "proteinG": 0,
       "sodiumMg": 15,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 0,
+      "ironMg": 0,
+      "flags": [],
       "ingredients": "TX FRUIT SLUSH"
     },
     {
