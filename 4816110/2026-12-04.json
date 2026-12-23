@@ -45,7 +45,7 @@
       "calciumMg": 0,
       "ironMg": 0,
       "flags": [],
-      "ingredients": null
+      "ingredients": "JUICE, APPLE, 4 OZ 75 ct"
     },
     {
       "district": "4816110",
@@ -87,7 +87,7 @@
       "calciumMg": 21,
       "ironMg": 1,
       "flags": [],
-      "ingredients": null
+      "ingredients": "BREAKFAST BAR - ZEE ZEES BIRTHDAY CAKE or Cinnamon"
     },
     {
       "district": "4816110",
@@ -108,7 +108,7 @@
       "calciumMg": 200,
       "ironMg": 8.1,
       "flags": [],
-      "ingredients": null
+      "ingredients": "CEREAL, CINNAMON TOAST CRUNCH, red sugar"
     },
     {
       "district": "4816110",
@@ -129,7 +129,7 @@
       "calciumMg": 200,
       "ironMg": 5.6,
       "flags": [],
-      "ingredients": null
+      "ingredients": "COCOA PUFFS, 2 OZ CUP 25%"
     },
     {
       "district": "4816110",
@@ -192,7 +192,7 @@
       "calciumMg": 150,
       "ironMg": 5.4,
       "flags": [],
-      "ingredients": null
+      "ingredients": "HONEY CHEERIOS 2 OZ BOWL PACK"
     },
     {
       "district": "4816110",
@@ -297,7 +297,7 @@
       "calciumMg": 160,
       "ironMg": 4.9,
       "flags": [],
-      "ingredients": null
+      "ingredients": "Cereal, Trix, less sugar, 2 oz cup"
     },
     {
       "district": "4816110",
@@ -318,7 +318,7 @@
       "calciumMg": 39,
       "ironMg": 2,
       "flags": [],
-      "ingredients": null
+      "ingredients": "YOGURT, FLAVORED, DANIMALS, STRAWBERRY, 4 OZ; GRANOLA, 2 OZ"
     },
     {
       "district": "4816110",
@@ -393,18 +393,16 @@
       "sourceId": "164270",
       "servingSize": null,
       "kcal": 115,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 16.25,
+      "addedSugarG": 15.28,
       "saturatedFatG": 1,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.49,
+      "proteinG": 0.09,
       "sodiumMg": 467.81,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 2.04,
+      "ironMg": 0.34,
+      "flags": [],
+      "ingredients": "NEW FPC BBQ SAUCE (KETCHUP, #10 CAN; TOMATO SAUCE; CORN SYRUP; BROWN SUGAR; MARGARINE, ZERO TRANS; LIQUID SMOKE, GAL; BALSAMIC VINEGAR; WORCESTERSHIRE SAUCE; CORNSTARCH; SALT, FOOD GRADE - FPC; GARLIC POWDER; PAPRIKA; MUSTARD BULK; BLACK PEPPER, GROUND - BULK; CAYENNE PEPPER)"
     },
     {
       "district": "4816110",
@@ -416,18 +414,16 @@
       "sourceId": "219963",
       "servingSize": null,
       "kcal": 239,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.89,
+      "addedSugarG": 0.89,
       "saturatedFatG": 1.77,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 2.66,
+      "proteinG": 19.5,
       "sodiumMg": 434.34,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 17.73,
+      "ironMg": 1.24,
+      "flags": [],
+      "ingredients": "Chicken Chunks, Commodity"
     },
     {
       "district": "4816110",
@@ -439,18 +435,16 @@
       "sourceId": "20415",
       "servingSize": null,
       "kcal": 238,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 6.99,
+      "addedSugarG": 4.94,
       "saturatedFatG": 3.2,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.46,
+      "proteinG": 0.21,
       "sodiumMg": 302,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 3.64,
+      "ironMg": 0.28,
+      "flags": [],
+      "ingredients": "CY-FAIR SAUCE, GALLON (MAYO ; NEW FPC BBQ SAUCE (KETCHUP, #10 CAN; TOMATO SAUCE; CORN SYRUP; BROWN SUGAR; MARGARINE, ZERO TRANS; LIQUID SMOKE, GAL; BALSAMIC VINEGAR; WORCESTERSHIRE SAUCE; CORNSTARCH; SALT, FOOD GRADE - FPC; GARLIC POWDER; PAPRIKA; MUSTARD BULK; BLACK PEPPER, GROUND - BULK; CAYENNE PEPPER); WATER; MUSTARD BULK; HONEY, PURE, 60 LB; FRESH LEMON JUICE, bulk; PAPRIKA; GARLIC POWDER; ONION POWDER; WHITE DISTILLED VINEGAR)"
     },
     {
       "district": "4816110",
@@ -504,17 +498,15 @@
       "sourceId": "85217",
       "servingSize": null,
       "kcal": 20,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 4,
+      "addedSugarG": 4,
       "saturatedFatG": 0,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0,
+      "proteinG": 0,
       "sodiumMg": 180,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 0,
+      "ironMg": 0,
+      "flags": [],
       "ingredients": "KETCHUP, PKT- Heinz"
     },
     {
@@ -527,18 +519,16 @@
       "sourceId": "44130",
       "servingSize": null,
       "kcal": 107,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.83,
+      "addedSugarG": 0,
       "saturatedFatG": 0.85,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.97,
+      "proteinG": 1.9,
       "sodiumMg": 229.26,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 21.65,
+      "ironMg": 0.29,
+      "flags": [],
+      "ingredients": "PD MASHED POTATOES & GRAVY - DEHYDRATED (WATER; CREAM GRAVY FOR PD (WATER; PEPPERED GRAVY MIX); MASHED POTATOES -  Idahoan (12/25.2oz) - NEW 8/24; BUTTER BUDS,DRY; BLACK PEPPER, GROUND - BULK)"
     },
     {
       "district": "4816110",
@@ -550,18 +540,16 @@
       "sourceId": "44134",
       "servingSize": null,
       "kcal": 127,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 27.56,
+      "addedSugarG": 18.81,
       "saturatedFatG": 0.01,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 1.88,
+      "proteinG": 0.64,
       "sodiumMg": 7.54,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 5.42,
+      "ironMg": 0.53,
+      "flags": [],
+      "ingredients": "FPC - PD PEACH COBBLER, 48/BASKET (COBBLER, PEACH, FILLING (PEACHES, SLICED, 6/#10 CAN, USDA; GRANULATED SUGAR; CORNSTARCH; ORANGE JUICE - CANNNED; CINNAMON))"
     },
     {
       "district": "4816110",
@@ -573,17 +561,15 @@
       "sourceId": "196935",
       "servingSize": null,
       "kcal": 283,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.02,
+      "addedSugarG": 0,
       "saturatedFatG": 4.18,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.05,
+      "proteinG": 0.38,
       "sodiumMg": 351.35,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 10.12,
+      "ironMg": 0.04,
+      "flags": [],
       "ingredients": "RANCH DRESSING, FPC (MAYO ; WATER; RANCH DRESSING SEASONING MIX; BUTTERMILK BLEND; FRESH LEMON JUICE, bulk; WHITE DISTILLED VINEGAR; WORCESTERSHIRE SAUCE; GARLIC POWDER; BLACK PEPPER, GROUND - BULK; SALT, FOOD GRADE - FPC; ONION POWDER; PARSLEY, DRIED; CHIVES, FREEZE DRIED; DILL WEED, DRIED, SPICES)"
     },
     {
@@ -638,18 +624,16 @@
       "sourceId": "221014",
       "servingSize": null,
       "kcal": 210,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 1,
+      "addedSugarG": 1,
       "saturatedFatG": 1,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 2,
+      "proteinG": 19,
       "sodiumMg": 380,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 0,
+      "ironMg": 1.8,
+      "flags": [],
+      "ingredients": "SPICY CHICKEN CHUNKS, GOLD CREEK"
     },
     {
       "district": "4816110",
@@ -661,18 +645,16 @@
       "sourceId": "19860",
       "servingSize": null,
       "kcal": 230,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0,
+      "addedSugarG": 0,
       "saturatedFatG": 5,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 2,
+      "proteinG": 18,
       "sodiumMg": 330,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 27,
+      "ironMg": 3,
+      "flags": [],
+      "ingredients": "Steak Fingers"
     },
     {
       "district": "4816110",
@@ -705,18 +687,16 @@
       "sourceId": "32626",
       "servingSize": null,
       "kcal": 183,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 5.44,
+      "addedSugarG": 3.56,
       "saturatedFatG": 2.62,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 2.54,
+      "proteinG": 5.93,
       "sodiumMg": 214.98,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 52.27,
+      "ironMg": 3.57,
+      "flags": [],
+      "ingredients": "FPC - PD DINNER ROLL, 70/LUG (DINNER WHEAT ROLLS - BATCH (WHITE WHOLE WHEAT FLOUR - ARDENT MILLS; BREAD FLOUR; ICE CUBES; WATER; BUTTER, UNSALTED ; GRANULATED SUGAR; DAIRY BLEND - DAIRYAMERICA; EGGS, PASTEURIZED, FRZ, COMMODITY; ICE CUBES; YEAST, INSTANT; SALT, FOOD GRADE - FPC; ICE CUBES; WATER; WATER; DOUGH CONDITIONER))"
     },
     {
       "district": "4816110",
@@ -728,18 +708,16 @@
       "sourceId": "20398",
       "servingSize": null,
       "kcal": 420,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 23,
+      "addedSugarG": 15,
       "saturatedFatG": 4,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 4,
+      "proteinG": 17,
       "sodiumMg": 325,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
-      "ingredients": null
+      "calciumMg": 239,
+      "ironMg": 2,
+      "flags": [],
+      "ingredients": "YOGURT, FLAVORED, DANIMALS, STRAWBERRY, 4 OZ; GRANOLA, 2 OZ; STRING CHEESE, MOZZARELLA"
     }
   ]
 }

@@ -45,7 +45,7 @@
       "calciumMg": 0,
       "ironMg": 0,
       "flags": [],
-      "ingredients": null
+      "ingredients": "JUICE, APPLE, 4 OZ 75 ct"
     },
     {
       "district": "4816110",
@@ -66,7 +66,7 @@
       "calciumMg": 21,
       "ironMg": 1,
       "flags": [],
-      "ingredients": null
+      "ingredients": "BREAKFAST BAR - ZEE ZEES BIRTHDAY CAKE or Cinnamon"
     },
     {
       "district": "4816110",
@@ -87,7 +87,7 @@
       "calciumMg": 200,
       "ironMg": 8.1,
       "flags": [],
-      "ingredients": null
+      "ingredients": "CEREAL, CINNAMON TOAST CRUNCH, red sugar"
     },
     {
       "district": "4816110",
@@ -108,7 +108,7 @@
       "calciumMg": 200,
       "ironMg": 5.6,
       "flags": [],
-      "ingredients": null
+      "ingredients": "COCOA PUFFS, 2 OZ CUP 25%"
     },
     {
       "district": "4816110",
@@ -171,7 +171,7 @@
       "calciumMg": 150,
       "ironMg": 5.4,
       "flags": [],
-      "ingredients": null
+      "ingredients": "HONEY CHEERIOS 2 OZ BOWL PACK"
     },
     {
       "district": "4816110",
@@ -276,7 +276,7 @@
       "calciumMg": 160,
       "ironMg": 4.9,
       "flags": [],
-      "ingredients": null
+      "ingredients": "Cereal, Trix, less sugar, 2 oz cup"
     },
     {
       "district": "4816110",
@@ -297,7 +297,7 @@
       "calciumMg": 39,
       "ironMg": 2,
       "flags": [],
-      "ingredients": null
+      "ingredients": "YOGURT, FLAVORED, DANIMALS, STRAWBERRY, 4 OZ; GRANOLA, 2 OZ"
     },
     {
       "district": "4816110",
@@ -393,17 +393,15 @@
       "sourceId": "32623",
       "servingSize": null,
       "kcal": 180,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 2.63,
+      "addedSugarG": 2.44,
       "saturatedFatG": 0.57,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 2.9,
+      "proteinG": 5.37,
       "sodiumMg": 409.32,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 13.37,
+      "ironMg": 1.67,
+      "flags": [],
       "ingredients": "FPC BREADSTICKS, 50/LUG (BREADSTICKS - BATCH (WHITE WHOLE WHEAT FLOUR - ARDENT MILLS; BREAD FLOUR; WATER; OIL, SALAD; GRANULATED SUGAR; YEAST, INSTANT; Breadstick Topping (PARMESAN CHEESE, BLEND; ONION POWDER; GARLIC POWDER; SALT, FOOD GRADE - FPC; PARSLEY, DRIED; SPICE, DRIED BASIL; ITALIAN SEASONING, DRIED); SALT, FOOD GRADE - FPC; DOUGH CONDITIONER))"
     },
     {
@@ -521,17 +519,15 @@
       "sourceId": "52284",
       "servingSize": null,
       "kcal": 15,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 2.13,
+      "addedSugarG": 0,
       "saturatedFatG": 0.02,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.97,
+      "proteinG": 0.71,
       "sodiumMg": 4.04,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 8.08,
+      "ironMg": 0.22,
+      "flags": [],
       "ingredients": "FPC PD GRAPE TOMATO MEDLEY/24 BSK (GRAPE TOMATOES bulk)"
     },
     {
@@ -544,17 +540,15 @@
       "sourceId": "85217",
       "servingSize": null,
       "kcal": 20,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 4,
+      "addedSugarG": 4,
       "saturatedFatG": 0,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0,
+      "proteinG": 0,
       "sodiumMg": 180,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 0,
+      "ironMg": 0,
+      "flags": [],
       "ingredients": "KETCHUP, PKT- Heinz"
     },
     {
@@ -567,17 +561,15 @@
       "sourceId": "19948",
       "servingSize": null,
       "kcal": 38,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 3.17,
+      "addedSugarG": 0.17,
       "saturatedFatG": 0.07,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 2.11,
+      "proteinG": 1.11,
       "sodiumMg": 155.23,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 5.9,
+      "ironMg": 0.88,
+      "flags": [],
       "ingredients": "MARINARA SAUCE (CRUSHED TOMATOES, CANNED; WATER; FRESH GARLIC, PEELED; FRESH BASIL; OLIVE OIL, EXTRA VIRGIN; CORNSTARCH; SALT, FOOD GRADE - FPC; GRANULATED SUGAR; GARLIC POWDER; ONION POWDER; SPICE, DRIED BASIL; ITALIAN SEASONING, DRIED; BLACK PEPPER, GROUND - BULK; CRUSHED RED PEPPER)"
     },
     {
@@ -590,17 +582,15 @@
       "sourceId": "85218",
       "servingSize": null,
       "kcal": 60,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0,
+      "addedSugarG": 0,
       "saturatedFatG": 1.5,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0,
+      "proteinG": 0,
       "sodiumMg": 60,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 0,
+      "ironMg": 0,
+      "flags": [],
       "ingredients": "MAYONNAISE, PKT (9 gm)"
     },
     {
@@ -613,17 +603,15 @@
       "sourceId": "19884",
       "servingSize": null,
       "kcal": 4,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.15,
+      "addedSugarG": 0,
       "saturatedFatG": 0.01,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.17,
+      "proteinG": 0.22,
       "sodiumMg": 64.9,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 4.36,
+      "ironMg": 0.1,
+      "flags": [],
       "ingredients": "MUSTARD PKT"
     },
     {
@@ -636,17 +624,15 @@
       "sourceId": "44136",
       "servingSize": null,
       "kcal": 63,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 12.46,
+      "addedSugarG": 0,
       "saturatedFatG": 0.02,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 3.2,
+      "proteinG": 1.25,
       "sodiumMg": 0,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 53.3,
+      "ironMg": 0.13,
+      "flags": [],
       "ingredients": "FPC - PD ORANGE SMILES, 48/BASKET (ORANGES, 138 CT)"
     },
     {
@@ -659,17 +645,15 @@
       "sourceId": "19912",
       "servingSize": null,
       "kcal": 0,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0,
+      "addedSugarG": 0,
       "saturatedFatG": 0,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0,
+      "proteinG": 0,
       "sodiumMg": 150,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 0,
+      "ironMg": 0,
+      "flags": [],
       "ingredients": "PICKLES, SLICED"
     },
     {
@@ -682,17 +666,15 @@
       "sourceId": "193625",
       "servingSize": null,
       "kcal": 111,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.26,
+      "addedSugarG": 0,
       "saturatedFatG": 1.8,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.18,
+      "proteinG": 0.81,
       "sodiumMg": 154.07,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 5.73,
+      "ironMg": 0.06,
+      "flags": [],
       "ingredients": "Pizza Ranch (MAYO ; WATER; TOMATO PASTE; PARMESAN CHEESE, BLEND; RANCH DRESSING SEASONING MIX; BUTTERMILK BLEND; FRESH LEMON JUICE, bulk; WHITE DISTILLED VINEGAR; WORCESTERSHIRE SAUCE; ONION POWDER; GARLIC POWDER; SPICE, DRIED BASIL; BLACK PEPPER, GROUND - BULK; OREGANO; SALT, FOOD GRADE - FPC)"
     },
     {
@@ -705,17 +687,15 @@
       "sourceId": "196935",
       "servingSize": null,
       "kcal": 283,
-      "sugarG": null,
-      "addedSugarG": null,
+      "sugarG": 0.02,
+      "addedSugarG": 0,
       "saturatedFatG": 4.18,
-      "fiberG": null,
-      "proteinG": null,
+      "fiberG": 0.05,
+      "proteinG": 0.38,
       "sodiumMg": 351.35,
-      "calciumMg": null,
-      "ironMg": null,
-      "flags": [
-        "missing_added_sugar"
-      ],
+      "calciumMg": 10.12,
+      "ironMg": 0.04,
+      "flags": [],
       "ingredients": "RANCH DRESSING, FPC (MAYO ; WATER; RANCH DRESSING SEASONING MIX; BUTTERMILK BLEND; FRESH LEMON JUICE, bulk; WHITE DISTILLED VINEGAR; WORCESTERSHIRE SAUCE; GARLIC POWDER; BLACK PEPPER, GROUND - BULK; SALT, FOOD GRADE - FPC; ONION POWDER; PARSLEY, DRIED; CHIVES, FREEZE DRIED; DILL WEED, DRIED, SPICES)"
     },
     {
